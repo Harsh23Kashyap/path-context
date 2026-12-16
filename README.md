@@ -9,3 +9,5 @@ The proposed application will help reviewers distinguish a reported bug, a rejec
 Upstream source: [PLSysSec/sys](https://github.com/PLSysSec/sys/tree/d28277b592dab6c28a649caa3fa78c364012945b), GPL-2.0. The workflow downloads upstream code and retains its license. It does not distribute a modified checker or claim to reproduce the paper's unavailable `26d7c7af` revision. The released defaults differ from some printed paper settings; those differences will remain explicit.
 
 Independent work by Harsh Kashyap. No affiliation or endorsement implied.
+
+The first compatibility attempt (`49699998819`) stopped before compilation because Bullseye security packages had moved off the live Debian mirror. Its failed log is retained. The follow-up uses Debian's official archive, with package signature verification retained. The source pin, solver pin and authored fixture remain unchanged.

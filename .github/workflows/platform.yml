@@ -15,12 +15,16 @@ jobs:
     steps:
       - name: Install container build dependencies
         run: |
+          cp /etc/apt/sources.list /tmp/path-context-original-sources.list
+          printf 'deb http://archive.debian.org/debian bullseye main\ndeb http://archive.debian.org/debian-security bullseye-security main\n' > /etc/apt/sources.list
           apt-get update
           apt-get install -y --no-install-recommends ca-certificates git build-essential cmake curl wget python3 llvm-9 llvm-9-dev libclang-9-dev haskell-stack libgmp-dev libtinfo5 zlib1g-dev libffi-dev pkg-config
       - uses: actions/checkout@v4
       - name: Record environment and pinned sources
         run: |
           mkdir -p platform-evidence
+          cp /tmp/path-context-original-sources.list platform-evidence/original-apt-sources.list
+          cp /etc/apt/sources.list platform-evidence/used-apt-sources.list
           uname -a > platform-evidence/platform.txt
           dpkg-query -W > platform-evidence/installed-packages.txt
           stack --version > platform-evidence/stack-version.txt
