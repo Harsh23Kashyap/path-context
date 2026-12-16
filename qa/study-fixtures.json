@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "authored_jobs": 69,
+  "authored_files": 23,
+  "known_complete_primary_lost1_costplus5_checked": true,
+  "zero_candidate_stop_and_long_chain_loss_checked": true,
+  "same_site_different_path_collapsed": true,
+  "one_unresolved_job_invalidates_full_primary": true,
+  "rehashed_raw_outcome_tamper_rejected": true,
+  "missing_worker_and_malformed_events_checked": true,
+  "released_scientific_inputs_executed": false
+}

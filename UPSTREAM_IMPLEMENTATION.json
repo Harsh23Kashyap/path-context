@@ -1,0 +1,38 @@
+{
+  "source_head": "d28277b592dab6c28a649caa3fa78c364012945b",
+  "protected_checker_and_symbolic_files": {
+    "src/Checkers/UAFSymbolic.hs": "57d3d3d3406ec29711af502c467597122166f10b7c2a486a209ef075a9fb0b54",
+    "src/Checkers/ConcreteOOBStatic.hs": "07fb978bf64f1d0e34141d76bf63cde2128021894c1d95209a7c061e33cefc2d",
+    "src/Checkers/HeapOOBSymbolic.hs": "d7005304de20b3ed2054021a925f8914754f0637fbac0539cea748d593dcc57e",
+    "src/Checkers/ConcreteOOBSymbolic.hs": "bca38c5ccaf4bd297b5353ff81c6c03e1079eec82c5ffb4c1cfc5ddfae6f9258",
+    "src/Checkers/Attack.hs": "efe4a94576684672ba67ad365b2721a93e1ebdce8ba2f937942d214357791e59",
+    "src/Checkers/UninitStatic.hs": "c1ecccb44a4ae7e8de84fc576d92768128a6e02d773e0d66dc6ee96a33d81c9b",
+    "src/Checkers/UninitSymbolic.hs": "4d4a3eefb57986c8d862ae8c762440c7b60b4c8a05ef616c4e2dfceb2ad9ba67",
+    "src/Checkers/UAFStatic.hs": "f4527e628706ac83150a82993cb6ac28fb6d7c2e0b00cc2f87a7bda305ba3376",
+    "src/Checkers/UserInputStatic.hs": "c727d4d2e2716455b7e7615815b532db8563c1e817a1f33174557afefb660960",
+    "src/Checkers/HeapOOBStatic.hs": "46de5359e5cc42fc80667fb49accf9df50814d7135e2eb7b8f0e78fdb7b0fe1e",
+    "src/Checkers/UserInputSymbolic.hs": "32188ee26307ca2c2ea143708bffddfc73f49be1b0d67303dc5c03add49343d8",
+    "src/Checkers/SymexConfigs/CheckerConfigs.hs": "5777b84cef0beb8c393de147323581db60c95f32888e90ca2100e064bd5d0a36",
+    "src/Checkers/Utils/SymexUtils.hs": "6d89d0bc3721e27e1126fa4f31e36a7104f891e62afee9acb256ef50d2414fe7",
+    "src/Checkers/Utils/StaticUtils.hs": "c16cf4f7372a24e10da9aa768a98c016b57fdb6466a57d1e63db5abab889a99d",
+    "src/Checkers/StaticConfigs/CheckerConfigs.hs": "4562cadc3086673482862144b97c239f8e5de8b7a57fb74bab58e9a67e3ad2aa",
+    "src/Symex/Symex.hs": "57061576b7f1f0219fcc8fd047d26ee9b78a5d6392745a7c5a922ce372fb91a7",
+    "src/Symex/CheckerConfigDef.hs": "22029e42d220598fac076ccb90e861ca60fcaac99b2311f864277fe2e4f91ba9",
+    "src/Symex/Name.hs": "637487bc48fece774ddddee9b083a6fb6861e9f692d143a6e50c0a22d566ca24",
+    "src/Symex/Constant.hs": "fd9b38135bd5862b70ab8437d3212252952c2ddecd2c241058de913a5d5bb666",
+    "src/Symex/IntegerPredicate.hs": "2a4d13e0c7d056b606ca184d5213c679a84e8c9adff98fe773d15ecdc504b8d2",
+    "src/Symex/Operand.hs": "61c1e1426ebc6e420d268c4f7fdaf027477553dfb4d949b2cec8e43394e17a29",
+    "src/Symex/Symex/Operations.hs": "e57ab8c65979b572a696a88865349b9a8939b42aa4f21dacc7cc9882dfab9073",
+    "src/Symex/Symex/Symex.hs": "e8322330b01bd93359a4b4673f8971e38b2f21fb784acf0de0c6cd4775386695",
+    "src/Symex/Symex/Boolector.hs": "7030f74f015c198df24921d0517348a3181250aec15db9891482f975c18d4116",
+    "src/Symex/Symex/Memory.hs": "c47a73d8bee0e63295f315c81cb50e6f264b40fb64025be51a6a41275a83e58b",
+    "src/Symex/Symex/Utils.hs": "8250f332ba3bee90b03b8ffc02a6930712d40343003b1f8c9c06a7d6c7c86085",
+    "src/Symex/Symex/SymexState.hs": "0920ec0c489c4e4a86a7749e74ffd83124688b1aa169addb3ab8535bf8cf3853",
+    "src/Symex/Symex/Variable.hs": "b94396ffdf07cdbf580cad2de3b517d62576456c8905b44ac21a15db1737e9f0"
+  },
+  "changed_library_files": [
+    "src/Lib.hs",
+    "src/Static/Check.hs"
+  ],
+  "change_scope": "Observation hooks before unexpected worker exceptions rethrow; intentionalThreadKilled unchanged; allcheckerpredicatesandshadowsemantics unchanged"
+}

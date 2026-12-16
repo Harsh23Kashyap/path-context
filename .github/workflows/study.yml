@@ -1,0 +1,116 @@
+name: Execute frozen Path Context released-regression study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    container:
+      image: debian@sha256:c0a2ad73611131275b0e9a2e7544cfe3725f4268d4085d8c6f61fdd55aef7917
+    env:
+      DEBIAN_FRONTEND: noninteractive
+      STACK_ROOT: /tmp/path-context-stack
+    steps:
+      - name: Install container build dependencies
+        run: |
+          cp /etc/apt/sources.list /tmp/path-context-original-sources.list
+          printf 'deb http://archive.debian.org/debian bullseye main\ndeb http://archive.debian.org/debian-security bullseye-security main\n' > /etc/apt/sources.list
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git build-essential cmake curl wget python3 llvm-9 llvm-9-dev libclang-9-dev haskell-stack libgmp-dev libtinfo5 zlib1g-dev libffi-dev pkg-config
+      - uses: actions/checkout@v4
+      - name: Record environment and pinned sources
+        run: |
+          mkdir -p platform-evidence
+          cp /tmp/path-context-original-sources.list platform-evidence/original-apt-sources.list
+          cp /etc/apt/sources.list platform-evidence/used-apt-sources.list
+          uname -a > platform-evidence/platform.txt
+          dpkg-query -W > platform-evidence/installed-packages.txt
+          stack --version > platform-evidence/stack-version.txt
+          git clone https://github.com/PLSysSec/sys.git upstream
+          git -C upstream checkout d28277b592dab6c28a649caa3fa78c364012945b
+          git -C upstream rev-parse HEAD > platform-evidence/source-head.txt
+          cp upstream/LICENSE platform-evidence/SYS_LICENSE.txt
+          git clone https://github.com/Boolector/boolector.git boolector
+          git -C boolector checkout 0884f3ef0a8f47fa98e3df36e8466916584c8302
+          git -C boolector rev-parse HEAD > platform-evidence/solver-head.txt
+          cp boolector/COPYING platform-evidence/BOOLECTOR_COPYING.txt
+      - name: Build pinned solver and source-selected SAT dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd boolector
+          ./contrib/setup-btor2tools.sh > ../platform-evidence/btor-build.txt 2>&1
+          ./contrib/setup-lingeling.sh > ../platform-evidence/lingeling-build.txt 2>&1
+          ./configure.sh --shared --prefix /usr/local > ../platform-evidence/solver-configure.txt 2>&1
+          cmake --build build --parallel 2 > ../platform-evidence/solver-build.txt 2>&1
+          cmake --install build > ../platform-evidence/solver-install.txt 2>&1
+          ldconfig
+      - name: Build Sys without executing research tests
+        shell: bash
+        env:
+          LLVM_CONFIG: /usr/bin/llvm-config-9
+        run: |
+          set -euo pipefail
+          mkdir -p "$STACK_ROOT"
+          cp stack-index.yaml "$STACK_ROOT/config.yaml"
+          cp stack-index.yaml platform-evidence/stack-index.yaml
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          llvm-config --version > platform-evidence/llvm-config-version.txt
+          cd upstream
+          stack build --jobs 2 --no-terminal --extra-include-dirs=/usr/local/include/boolector --extra-lib-dirs=/usr/local/lib > ../platform-evidence/sys-build.txt 2>&1
+          stack path --local-install-root > ../platform-evidence/local-install-root.txt
+          stack exec -- which sys > ../platform-evidence/executable.txt
+      - name: Start only the authored empty-function fixture
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd upstream
+          timeout 60 stack exec sys -- -c uninit -e ll -d ../smoke.ll +RTS -N2 -RTS > ../platform-evidence/startup.stdout 2> ../platform-evidence/startup.stderr
+          printf '%s\n' 'Build and authored startup fixture completed. Research corpus not executed.' > ../platform-evidence/compatibility-complete.txt
+      - name: Build observation driver after original startup check
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          original_root=$(cd upstream && stack path --local-install-root)
+          cp "$original_root/bin/sys" /tmp/path-context-original-sys
+          python3 instrument_source.py
+          cd upstream
+          stack build adverse:exe:path-context --jobs 2 --no-terminal --extra-include-dirs=/usr/local/include/boolector --extra-lib-dirs=/usr/local/lib > ../platform-evidence/driver-build.txt 2>&1
+      - name: Check authored parity and failure fixtures only
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          python3 run_fixture_comparison.py
+      - name: Check frozen study files before source workloads
+        run: |
+          python3 - <<'PYFREEZE'
+          import hashlib,json
+          from pathlib import Path
+          for name,digest in json.loads(Path('FREEZE.json').read_text())['files'].items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest()==digest,name
+          PYFREEZE
+      - name: Execute all69 registered file-bound jobs once
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          python3 run_study.py first-results
+      - name: Analyze all terminal observations and completeness
+        run: python3 analysis.py first-results
+      - name: Independently check raw event streams and replay accounting
+        run: python3 verify_study.py first-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: path-context-first-study
+          retention-days: 90
+          path: |
+            platform-evidence/
+            first-results/
+            FREEZE.json
+            WORKLOAD.json
+            PROTOCOL.md
