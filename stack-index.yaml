@@ -11,3 +11,5 @@ package-indices:
     - fe331502606802feac15e514d9b9ea83fee8b6ffef71335479a2e68d84adc6b0
     key-threshold: 3
     ignore-expiry: false
+# The original cache hostname has no DNS record; use the official replacement.
+casa-repo-prefix: https://casa.stackage.org

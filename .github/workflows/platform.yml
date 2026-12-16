@@ -56,6 +56,8 @@ jobs:
           mkdir -p "$STACK_ROOT"
           cp stack-index.yaml "$STACK_ROOT/config.yaml"
           cp stack-index.yaml platform-evidence/stack-index.yaml
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          llvm-config --version > platform-evidence/llvm-config-version.txt
           cd upstream
           stack build --jobs 2 --no-terminal > ../platform-evidence/sys-build.txt 2>&1
           stack path --local-install-root > ../platform-evidence/local-install-root.txt
