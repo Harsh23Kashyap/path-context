@@ -78,7 +78,7 @@ jobs:
           cp "$original_root/bin/sys" /tmp/path-context-original-sys
           python3 instrument_source.py
           cd upstream
-          stack build path-context --jobs 2 --no-terminal --extra-include-dirs=/usr/local/include/boolector --extra-lib-dirs=/usr/local/lib > ../platform-evidence/driver-build.txt 2>&1
+          stack build adverse:exe:path-context --jobs 2 --no-terminal --extra-include-dirs=/usr/local/include/boolector --extra-lib-dirs=/usr/local/lib > ../platform-evidence/driver-build.txt 2>&1
       - name: Check authored parity and failure fixtures only
         shell: bash
         run: |
