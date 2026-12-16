@@ -69,6 +69,22 @@ jobs:
           cd upstream
           timeout 60 stack exec sys -- -c uninit -e ll -d ../smoke.ll +RTS -N2 -RTS > ../platform-evidence/startup.stdout 2> ../platform-evidence/startup.stderr
           printf '%s\n' 'Build and authored startup fixture completed. Research corpus not executed.' > ../platform-evidence/compatibility-complete.txt
+      - name: Build observation driver after original startup check
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          original_root=$(cd upstream && stack path --local-install-root)
+          cp "$original_root/bin/sys" /tmp/path-context-original-sys
+          python3 instrument_source.py
+          cd upstream
+          stack build path-context --jobs 2 --no-terminal > ../platform-evidence/driver-build.txt 2>&1
+      - name: Check authored parity and failure fixtures only
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="/usr/lib/llvm-9/bin:$PATH"
+          python3 run_fixture_comparison.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
