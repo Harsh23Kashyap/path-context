@@ -1,0 +1,88 @@
+{
+  "path": "test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 12,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p",
+    "12",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 0.3178228809999837,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p",
+        "static_block_bound": 12,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 1
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 1,
+        "elapsed_ns": 34695915
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 1,
+    "result_count": 1,
+    "counts": {
+      "sat": 1,
+      "unsat": 0,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p",
+          "function": "Name \"silk_NLSF2A\"",
+          "instruction_index": 7,
+          "variable": "Name \"silk_NLSF2A_173\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 16",
+            "UnName 168"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 11727383
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "10-b12.stdout": "eb7feea937b2a4000ebce1247a8acfb947f2ae626315fcb0fc630caf15bffd83",
+    "10-b12.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,194 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 70185    0 70185    0     0   187k      0 --:--:-- --:--:-- --:--:--  187k
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/.clang-format
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/.gitignore
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/AUTHORS
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/LICENSE.txt
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/README.md
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/VERSION
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/configure.sh
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/.gitignore
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/count2.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/count4.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/factorial4even.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/noninitstate.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/ponylink-slaveTXlen-sat.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/recount4.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/run-examples.sh
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/twocount2.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/twocount2c.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/examples/btorsim/twocount32.btor2
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/makefile.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/mksrcrelease.sh
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btor2parser/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btor2parser/btor2parser.c
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btor2parser/btor2parser.h
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btorsim/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btorsim/btorsim.c
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btorsim/btorsimbv.c
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btorsim/btorsimbv.h
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btorsim/btorsimrng.c
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/btorsim/btorsimrng.h
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/catbtor.c
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/util/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/util/btor2mem.h
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/src/util/btor2stack.h
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/run-coverage-tests.sh
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/runtests.sh
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/.gitignore
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/aa.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/aa.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/addnlafterfirstarg.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/addnlafterfirstarg.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/addnospaceafterfirstarg.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/addnospaceafterfirstarg.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/allop2s.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/allop2s.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andargmismatch.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andargmismatch.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andlenospace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andlenospace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andonesone.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andonesone.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andoutmismatch.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andoutmismatch.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andtrailspace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/andtrailspace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/argidlarger.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/argidlarger.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/array.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/array.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/arrayasbv.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/arrayasbv.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/arraynospaceaftersort.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/arraynospaceaftersort.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/empty.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/empty.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/emptytag.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/emptytag.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/gap.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/gap.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/ii.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/ii.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/implies2ndargundef.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/implies2ndargundef.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/input.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/input.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/inputemptysym.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/inputemptysym.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/inputeofinsym.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/inputeofinsym.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/inputsymspace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/inputsymspace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidargid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidargid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidid0.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidid0.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidtag.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/invalidtag.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/ll.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/ll.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/maxid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/maxid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/maxlen.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/maxlen.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/mm.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/mm.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nlnlnl.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nlnlnl.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nn.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nn.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nondigitid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nondigitid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nondigitlen.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nondigitlen.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nonewlinecomment.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nonewlinecomment.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nor2ndargnospace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nor2ndargnospace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nospaceafterid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/nospaceafterid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/onesnospace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/onesnospace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/oo.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/oo.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/samearg.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/samearg.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarray.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarray.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs1.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs1.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs2.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs2.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs3.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs3.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs4.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarrayargs4.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarraywarrayarg.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortarraywarrayarg.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortasarg.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortasarg.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortbitvec.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortbitvec.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortbvnobw.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortbvnobw.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortnotag.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/sortnotag.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/space.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/space.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/ss.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/ss.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/state.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/state.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/statenospace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/statenospace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/tab.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/tab.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/tagnospace.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/tagnospace.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/undefinedargid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/undefinedargid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/unordered.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/unordered.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/uu.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/uu.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/vv.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/vv.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/xx.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/xx.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zero1.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zero1.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zero32.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zero32.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zeroid.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zeroid.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zerolen.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zerolen.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zerowitharg.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zerowitharg.out
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zz.in
+btor2tools-1df768d75adfb13a8f922f5ffdd1d58e80cb1cc2/test/tests/zz.out
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG
+makefile generated
+mkdir -p build
+mkdir -p bin
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o build/btor2parser.o -c src/btor2parser/btor2parser.c -Isrc
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o build/btorsimrng.o -c src/btorsim/btorsimrng.c -Isrc/btorsim
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o build/btorsimbv.o -c src/btorsim/btorsimbv.c -Isrc
+ar rc build/libbtor2parser.a build/btor2parser.o
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o build/catbtor.o -c src/catbtor.c -Isrc
+ranlib build/libbtor2parser.a
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o build/btorsim.o -c src/btorsim/btorsim.c -Ibtorsim -Isrc
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o bin/catbtor build/catbtor.o -Lbuild -lbtor2parser
+gcc -W -Wall -Wextra -Wredundant-decls -std=gnu99 -fPIC -O3 -DNDEBUG -o bin/btorsim build/btorsim.o build/btorsimbv.o build/btorsimrng.o -Lbuild -lbtor2parser

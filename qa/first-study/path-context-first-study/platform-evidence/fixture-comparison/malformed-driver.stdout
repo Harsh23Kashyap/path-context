@@ -1,0 +1,2 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/fixtures/malformed.ll","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"driver_failure","error":"ParseFailureException \"<string>:1:1: error: expected top-level entity\\nThis deliberately invalid LLVM is an acquisition/parser failure fixture.\\n^\\n\""}

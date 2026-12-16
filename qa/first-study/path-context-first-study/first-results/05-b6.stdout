@@ -1,0 +1,5 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":1,"elapsed_ns":49491247}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p","function":"Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj\"","instruction_index":0,"variable":"Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj_92\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 6","UnName 19","UnName 25","UnName 91","UnName 94"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":7156038}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":1}

@@ -1,0 +1,9 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":3,"elapsed_ns":458418451}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p","function":"Name \"MOZ_PNG_push_read_IDAT\"","instruction_index":1,"variable":"Name \"MOZ_PNG_push_read_IDAT_12\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}","path":["UnName 1","UnName 11","UnName 18","UnName 33","UnName 48"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":8291826}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":1,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p","function":"Name \"MOZ_APNG_ensure_seqno\"","instruction_index":1,"variable":"Name \"MOZ_APNG_ensure_seqno_4\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}","path":["UnName 2","UnName 7","UnName 32"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":1,"state":"sat","detail":"","elapsed_ns":3648461}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":2,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p","function":"Name \"MOZ_PNG_push_read_chunk\"","instruction_index":1,"variable":"Name \"MOZ_PNG_push_read_chunk_13\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}","path":["UnName 2","UnName 12","UnName 19","UnName 34","UnName 49"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":2,"state":"sat","detail":"","elapsed_ns":8471213}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":3}

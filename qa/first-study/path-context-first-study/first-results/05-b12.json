@@ -1,0 +1,145 @@
+{
+  "path": "test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+  "source_label": "released_bug_regression",
+  "bound": 12,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+    "12",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 0.41665024999997513,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+        "static_block_bound": 12,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 3
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 3,
+        "elapsed_ns": 99226867
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 3,
+    "result_count": 3,
+    "counts": {
+      "sat": 1,
+      "unsat": 2,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+          "function": "Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj\"",
+          "instruction_index": 0,
+          "variable": "Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj_92\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 19",
+            "UnName 21",
+            "UnName 34",
+            "UnName 25",
+            "UnName 91",
+            "UnName 94"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 7624156
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+          "function": "Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj\"",
+          "instruction_index": 0,
+          "variable": "Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj_92\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 19",
+            "UnName 21",
+            "UnName 34",
+            "UnName 34",
+            "UnName 25",
+            "UnName 91",
+            "UnName 94"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 4381736
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+          "function": "Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj\"",
+          "instruction_index": 0,
+          "variable": "Name \"_ZN4llvm19ComputeEditDistanceIcEEjNS_8ArrayRefIT_EES3_bj_92\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 19",
+            "UnName 25",
+            "UnName 91",
+            "UnName 94"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 6786776
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "05-b12.stdout": "c34bb1eced152c31c8ce7c1ebd33356379d0f3d1304a9e8ecad91b25bbe57fab",
+    "05-b12.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

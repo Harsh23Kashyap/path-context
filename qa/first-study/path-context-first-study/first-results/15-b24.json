@@ -1,0 +1,702 @@
+{
+  "path": "test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 24,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+    "24",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": -15,
+  "whole_job_timeout": true,
+  "runner_error": null,
+  "wall_seconds": 180.118502369,
+  "observation": {
+    "driver_completed": false,
+    "fully_resolved": false,
+    "returncode": -15,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+        "static_block_bound": 24,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 876,
+        "elapsed_ns": 13917631606
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 16,
+    "result_count": 15,
+    "counts": {
+      "sat": 0,
+      "unsat": 15,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8952627939
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8839286132
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12217248820
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12250499362
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11054562834
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11092053147
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 6,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 6,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8937917089
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 7,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 7,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8897203985
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 8,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 8,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10993136298
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 9,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 9,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11181071761
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 10,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 10,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9174091462
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 11,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 11,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9180453140
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 12,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 12,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11883325407
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 13,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 13,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12116106655
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 14,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 14,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11650791387
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 15,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 9",
+            "UnName 13",
+            "UnName 17",
+            "UnName 23",
+            "UnName 36",
+            "UnName 42",
+            "UnName 47",
+            "UnName 51",
+            "UnName 56",
+            "UnName 60",
+            "UnName 65",
+            "UnName 36",
+            "UnName 47",
+            "UnName 56",
+            "UnName 65",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": null
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "15-b24.stdout": "1961ea539b39c122aeaa0a054339f4752bedc2e8e2b8e820725ff385bc35dc03",
+    "15-b24.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

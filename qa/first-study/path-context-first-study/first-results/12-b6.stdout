@@ -1,0 +1,5 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":1,"elapsed_ns":20924733}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p","function":"Name \"vpx_post_proc_down_and_across_mb_row_c\"","instruction_index":8,"variable":"Name \"vpx_post_proc_down_and_across_mb_row_c_187\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}","path":["UnName 7","UnName 11","UnName 24","UnName 97","UnName 182"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":21901641}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":1}

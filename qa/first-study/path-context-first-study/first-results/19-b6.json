@@ -1,0 +1,138 @@
+{
+  "path": "test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+  "source_label": "released_bug_regression",
+  "bound": 6,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+    "6",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 1.2703097700000399,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+        "static_block_bound": 6,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 3
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 3,
+        "elapsed_ns": 458418451
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 3,
+    "result_count": 3,
+    "counts": {
+      "sat": 3,
+      "unsat": 0,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+          "function": "Name \"MOZ_PNG_push_read_IDAT\"",
+          "instruction_index": 1,
+          "variable": "Name \"MOZ_PNG_push_read_IDAT_12\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 1",
+            "UnName 11",
+            "UnName 18",
+            "UnName 33",
+            "UnName 48"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 8291826
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+          "function": "Name \"MOZ_APNG_ensure_seqno\"",
+          "instruction_index": 1,
+          "variable": "Name \"MOZ_APNG_ensure_seqno_4\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 2",
+            "UnName 7",
+            "UnName 32"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 3648461
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+          "function": "Name \"MOZ_PNG_push_read_chunk\"",
+          "instruction_index": 1,
+          "variable": "Name \"MOZ_PNG_push_read_chunk_13\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 2",
+            "UnName 12",
+            "UnName 19",
+            "UnName 34",
+            "UnName 49"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 8471213
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "19-b6.stdout": "3366a26aafae8013b020ac75b34378892aaeb96101d0f239ba5a29d0ad3f655b",
+    "19-b6.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

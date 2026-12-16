@@ -1,0 +1,29 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","static_block_bound":12,"symbolic_path_length":5}
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":7,"elapsed_ns":57440473}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":4747703}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":1,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.end.i\"","Name \"if.else.i\"","Name \"if.end51.i\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":1,"state":"unsat","detail":"","elapsed_ns":2920567}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":2,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.end.i\"","Name \"if.else.i\"","Name \"if.end51.i\"","Name \"if.then55.i\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":2,"state":"unsat","detail":"","elapsed_ns":3547192}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":3,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.end.i\"","Name \"if.else.i\"","Name \"if.end51.i\"","Name \"if.then55.i\"","Name \"if.end63.i\"","Name \"xdrmbuf_inline.exit\"","Name \"xdrmbuf_inline.exit.if.else_crit_edge\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":3,"state":"unsat","detail":"","elapsed_ns":5257659}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":4,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.end.i\"","Name \"if.then1.i\"","Name \"cond.end44.i\"","Name \"if.end51.i\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":4,"state":"unsat","detail":"","elapsed_ns":3289679}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":5,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.end.i\"","Name \"if.then1.i\"","Name \"cond.end44.i\"","Name \"if.end51.i\"","Name \"if.then55.i\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":5,"state":"unsat","detail":"","elapsed_ns":3761023}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":6,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p","function":"Name \"xdrmbuf_getlong\"","instruction_index":0,"variable":"Name \"xdrmbuf_getlong_t\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["Name \"entry\"","Name \"if.end.i\"","Name \"if.then1.i\"","Name \"land.lhs.true.i\"","Name \"cond.false32.i\"","Name \"cond.end39.i\"","Name \"cond.end44.i\"","Name \"if.end51.i\"","Name \"if.else\"","Name \"while.body.i\"","Name \"if.end.loopexit\"","Name \"if.end\""]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":6,"state":"unsat","detail":"","elapsed_ns":5774599}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":7}

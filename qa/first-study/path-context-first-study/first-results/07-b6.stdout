@@ -1,0 +1,3 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/tls_cbc.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":0,"elapsed_ns":28172595}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":0}

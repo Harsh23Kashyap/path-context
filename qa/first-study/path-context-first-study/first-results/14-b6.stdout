@@ -1,0 +1,9 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":3,"elapsed_ns":140077761}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p","function":"Name \"ps_unicodes_init\"","instruction_index":5,"variable":"Name \"ps_unicodes_init_130\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 6","UnName 21","UnName 106","UnName 128"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"unsat","detail":"","elapsed_ns":8649086}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":1,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p","function":"Name \"ps_unicodes_init\"","instruction_index":5,"variable":"Name \"ps_unicodes_init_141\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 6","UnName 21","UnName 106","UnName 134","UnName 139"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":1,"state":"unsat","detail":"","elapsed_ns":8186468}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":2,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p","function":"Name \"ps_unicodes_init\"","instruction_index":5,"variable":"Name \"ps_unicodes_init_152\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 6","UnName 21","UnName 106","UnName 134","UnName 145","UnName 150"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":2,"state":"unsat","detail":"","elapsed_ns":8471233}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":3}

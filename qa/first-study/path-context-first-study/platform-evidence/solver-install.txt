@@ -1,0 +1,12 @@
+-- Install configuration: "Release"
+-- Installing: /usr/local/lib/cmake/Boolector/BoolectorConfig.cmake
+-- Installing: /usr/local/lib/cmake/Boolector/BoolectorConfigVersion.cmake
+-- Installing: /usr/local/lib/libboolector.so
+-- Installing: /usr/local/lib/cmake/Boolector/BoolectorTargets.cmake
+-- Installing: /usr/local/lib/cmake/Boolector/BoolectorTargets-release.cmake
+-- Installing: /usr/local/include/boolector/boolector.h
+-- Installing: /usr/local/include/boolector/btortypes.h
+-- Installing: /usr/local/bin/boolector
+-- Set runtime path of "/usr/local/bin/boolector" to ""
+-- Installing: /usr/local/bin/btormc
+-- Set runtime path of "/usr/local/bin/btormc" to ""

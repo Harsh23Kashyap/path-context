@@ -1,0 +1,22 @@
+{
+  "name": "Dawson Engler",
+  "aliases_reviewed": [
+    "Dawson Engler",
+    "Dawson R. Engler",
+    "Dawson R Engler",
+    "engler@stanford.edu"
+  ],
+  "current_role": "Associate Professor of Computer Science and Electrical Engineering",
+  "official_source": "https://www.cs.stanford.edu/people/dawson-engler",
+  "personal_source": "https://web.stanford.edu/~engler/",
+  "checked_date": "2026-12-16",
+  "original294_engler_matches": [],
+  "prior178_engler_matches": [],
+  "recruiting_availability": "Not assumed; personal homepage has old undated recruiting wording and old publication framing",
+  "no_gmail_used": true,
+  "no_outreach_sent": true,
+  "selected_paper": "Sys: A Static/Symbolic Tool for Finding Good Bugs in Good (Browser) Code",
+  "publication_year": 2020,
+  "selection_limit": "Not called a2026paper. Officialfacultyrolecurrent; DBLP lists2020Sys as most recent indexed publication checked, not proof of no later work.",
+  "related_project": "Deian Stefan existing project uses2026CargoScan, differentpaper/study; do not reuse that research as newSys results."
+}

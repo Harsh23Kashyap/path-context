@@ -1,0 +1,24 @@
+adverse-0.0.0.1: unregistering (components added: exe:path-context)
+Building all executables for `adverse' once. After a successful build of all of them, only specified executables will be rebuilt.
+adverse> configure (lib + exe)
+Configuring adverse-0.0.0.1...
+adverse> build (lib + exe)
+Preprocessing library for adverse-0.0.0.1..
+Building library for adverse-0.0.0.1..
+[48 of 49] Compiling Static.Check
+[49 of 49] Compiling Lib
+Preprocessing executable 'sys' for adverse-0.0.0.1..
+Building executable 'sys' for adverse-0.0.0.1..
+[1 of 2] Compiling Main [Lib changed]
+[2 of 2] Compiling Paths_adverse
+Linking .stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/build/sys/sys ...
+Preprocessing executable 'path-context' for adverse-0.0.0.1..
+Building executable 'path-context' for adverse-0.0.0.1..
+[1 of 2] Compiling Main
+[2 of 2] Compiling Paths_adverse
+Linking .stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/build/path-context/path-context ...
+adverse> copy/register
+Installing library in /__w/path-context/path-context/upstream/.stack-work/install/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/adverse-0.0.0.1-8OpQWnI8CptBIFknhXSwPz
+Installing executable sys in /__w/path-context/path-context/upstream/.stack-work/install/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/bin
+Installing executable path-context in /__w/path-context/path-context/upstream/.stack-work/install/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/bin
+Registering library for adverse-0.0.0.1..

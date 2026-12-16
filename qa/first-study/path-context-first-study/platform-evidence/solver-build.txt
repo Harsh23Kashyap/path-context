@@ -1,0 +1,104 @@
+Scanning dependencies of target boolector
+[  3%] Building C object src/CMakeFiles/boolector.dir/boolector.c.o
+[  3%] Building C object src/CMakeFiles/boolector.dir/aigprop.c.o
+[  3%] Building C object src/CMakeFiles/boolector.dir/boolectormc.c.o
+[  5%] Building C object src/CMakeFiles/boolector.dir/btorabort.c.o
+[  7%] Building C object src/CMakeFiles/boolector.dir/btoraig.c.o
+[  7%] Building C object src/CMakeFiles/boolector.dir/btoraigvec.c.o
+[  8%] Building C object src/CMakeFiles/boolector.dir/btorass.c.o
+[  8%] Building C object src/CMakeFiles/boolector.dir/btorbeta.c.o
+[ 10%] Building C object src/CMakeFiles/boolector.dir/btorbv.c.o
+[ 12%] Building C object src/CMakeFiles/boolector.dir/btorchkclone.c.o
+[ 12%] Building C object src/CMakeFiles/boolector.dir/btorchkmodel.c.o
+[ 14%] Building C object src/CMakeFiles/boolector.dir/btorchkfailed.c.o
+[ 14%] Building C object src/CMakeFiles/boolector.dir/btorclone.c.o
+[ 15%] Building C object src/CMakeFiles/boolector.dir/btorcore.c.o
+[ 17%] Building C object src/CMakeFiles/boolector.dir/btordbg.c.o
+[ 17%] Building C object src/CMakeFiles/boolector.dir/btordcr.c.o
+[ 19%] Building C object src/CMakeFiles/boolector.dir/btorexp.c.o
+[ 21%] Building C object src/CMakeFiles/boolector.dir/btorlsutils.c.o
+[ 21%] Building C object src/CMakeFiles/boolector.dir/btormc.c.o
+[ 22%] Building C object src/CMakeFiles/boolector.dir/btormodel.c.o
+[ 22%] Building C object src/CMakeFiles/boolector.dir/btormsg.c.o
+[ 24%] Building C object src/CMakeFiles/boolector.dir/btornode.c.o
+[ 26%] Building C object src/CMakeFiles/boolector.dir/btoropt.c.o
+[ 26%] Building C object src/CMakeFiles/boolector.dir/btorparse.c.o
+[ 28%] Building C object src/CMakeFiles/boolector.dir/btorprintmodel.c.o
+[ 28%] Building C object src/CMakeFiles/boolector.dir/btorproputils.c.o
+[ 29%] Building C object src/CMakeFiles/boolector.dir/btorrewrite.c.o
+[ 31%] Building C object src/CMakeFiles/boolector.dir/btorrwcache.c.o
+[ 31%] Building C object src/CMakeFiles/boolector.dir/btorsat.c.o
+[ 33%] Building C object src/CMakeFiles/boolector.dir/btorslsutils.c.o
+[ 35%] Building C object src/CMakeFiles/boolector.dir/btorslvaigprop.c.o
+[ 35%] Building C object src/CMakeFiles/boolector.dir/btorslvfun.c.o
+[ 36%] Building C object src/CMakeFiles/boolector.dir/btorslvprop.c.o
+[ 36%] Building C object src/CMakeFiles/boolector.dir/btorslvquant.c.o
+[ 38%] Building C object src/CMakeFiles/boolector.dir/btorslvsls.c.o
+[ 40%] Building C object src/CMakeFiles/boolector.dir/btorsort.c.o
+[ 40%] Building C object src/CMakeFiles/boolector.dir/btorsubst.c.o
+[ 42%] Building C object src/CMakeFiles/boolector.dir/btorsynth.c.o
+[ 43%] Building C object src/CMakeFiles/boolector.dir/btortrapi.c.o
+[ 43%] Building C object src/CMakeFiles/boolector.dir/dumper/btordumpaig.c.o
+[ 45%] Building C object src/CMakeFiles/boolector.dir/dumper/btordumpbtor.c.o
+[ 45%] Building C object src/CMakeFiles/boolector.dir/dumper/btordumpsmt.c.o
+[ 47%] Building C object src/CMakeFiles/boolector.dir/parser/btorbtor.c.o
+[ 49%] Building C object src/CMakeFiles/boolector.dir/parser/btorbtor2.c.o
+[ 49%] Building C object src/CMakeFiles/boolector.dir/parser/btorsmt.c.o
+[ 50%] Building C object src/CMakeFiles/boolector.dir/parser/btorsmt2.c.o
+[ 50%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorpputils.c.o
+[ 52%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorack.c.o
+[ 54%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorder.c.o
+[ 54%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorelimapplies.c.o
+[ 56%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorelimslices.c.o
+[ 57%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorembed.c.o
+[ 57%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorextract.c.o
+[ 59%] Building C object src/CMakeFiles/boolector.dir/preprocess/btormerge.c.o
+[ 59%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorminiscope.c.o
+[ 61%] Building C object src/CMakeFiles/boolector.dir/preprocess/btornormadd.c.o
+[ 63%] Building C object src/CMakeFiles/boolector.dir/preprocess/btornormquant.c.o
+[ 63%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorpreprocess.c.o
+[ 64%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorskel.c.o
+[ 64%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorskolemize.c.o
+[ 66%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorunconstrained.c.o
+[ 68%] Building C object src/CMakeFiles/boolector.dir/preprocess/btorvarsubst.c.o
+[ 68%] Building C object src/CMakeFiles/boolector.dir/sat/btorcadical.c.o
+[ 70%] Building CXX object src/CMakeFiles/boolector.dir/sat/btorcms.cc.o
+[ 71%] Building C object src/CMakeFiles/boolector.dir/sat/btorlgl.c.o
+[ 71%] Building CXX object src/CMakeFiles/boolector.dir/sat/btorminisat.cc.o
+[ 73%] Building C object src/CMakeFiles/boolector.dir/sat/btorpicosat.c.o
+[ 73%] Building C object src/CMakeFiles/boolector.dir/utils/boolectornodemap.c.o
+[ 75%] Building C object src/CMakeFiles/boolector.dir/utils/btoraigmap.c.o
+[ 77%] Building C object src/CMakeFiles/boolector.dir/utils/btorhashint.c.o
+[ 77%] Building C object src/CMakeFiles/boolector.dir/utils/btorhashptr.c.o
+[ 78%] Building C object src/CMakeFiles/boolector.dir/utils/btormem.c.o
+[ 80%] Building C object src/CMakeFiles/boolector.dir/utils/btornodeiter.c.o
+[ 80%] Building C object src/CMakeFiles/boolector.dir/utils/btornodemap.c.o
+[ 82%] Building C object src/CMakeFiles/boolector.dir/utils/btoroptparse.c.o
+[ 82%] Building C object src/CMakeFiles/boolector.dir/utils/btorpartgen.c.o
+[ 84%] Building C object src/CMakeFiles/boolector.dir/utils/btorrng.c.o
+[ 85%] Building C object src/CMakeFiles/boolector.dir/utils/btorunionfind.c.o
+[ 85%] Building C object src/CMakeFiles/boolector.dir/utils/btorutil.c.o
+[ 87%] Linking CXX shared library ../lib/libboolector.so
+[ 87%] Built target boolector
+Scanning dependencies of target btoruntrace
+Scanning dependencies of target btorimc
+[ 89%] Building C object src/CMakeFiles/btoruntrace.dir/btoruntrace.c.o
+[ 89%] Building CXX object src/CMakeFiles/btorimc.dir/btoribv.cc.o
+[ 89%] Linking C executable ../bin/btoruntrace
+[ 89%] Built target btoruntrace
+Scanning dependencies of target btormbt
+[ 89%] Building C object src/CMakeFiles/btormbt.dir/btormbt.c.o
+[ 91%] Linking C executable ../bin/btormbt
+[ 91%] Built target btormbt
+[ 92%] Building CXX object src/CMakeFiles/btorimc.dir/btorimc.cc.o
+Scanning dependencies of target btormc
+[ 92%] Building C object src/CMakeFiles/btormc.dir/btormcmain.c.o
+[ 94%] Linking C executable ../bin/btormc
+[ 94%] Built target btormc
+Scanning dependencies of target boolector-bin
+[ 94%] Building C object src/CMakeFiles/boolector-bin.dir/boolectormain.c.o
+[ 96%] Building C object src/CMakeFiles/boolector-bin.dir/btormain.c.o
+[ 98%] Linking C executable ../bin/boolector
+[ 98%] Built target boolector-bin
+[100%] Linking CXX executable ../bin/btorimc
+[100%] Built target btorimc

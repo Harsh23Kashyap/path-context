@@ -1,0 +1,13 @@
+# Path Context — the strict primary is incomplete
+
+All69registered file-bound jobs were attempted once. Only57jobs completed with every candidate resolved, spanning17of23files complete at all three bounds. The strict primary therefore remains **incomplete / null**. Workflow success means collection/analysis completed; it does not make unresolved symbolic execution complete.
+
+The observed diagnostics contain28long-bound reported site projections,27retained by the registered escalation replay and1lost. Replay recorded5,405candidate events versus8,473foralways24. These are partial observed event/report diagnostics, not complete vulnerability recall, exact attempted solver cost or a certified speedup. They must not replace the registered joint primary or be averaged only over successful files. Five jobs hit the whole-job time cap; additional incompleteness remains visible in the per-job records. No bound or runtime budget was tuned and no failed scientific job rerun.
+
+The lost observed projection is in the released Chrome SkScan_AAAPath regression: function `_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb`, final block UnName740, instruction5. “Site” is the declared printed function/block/instruction projection, not a newly verified vulnerability. Source labels describe released file provenance; files under False are not treated as a universal per-site ground-truth oracle.
+
+The source-checker platform gate and actual first science outputs are retained separately. Both cloud and local independent validators reparsed all69rawoutputs and checked all23site/replay/cost identities without importing the primary parser or analysis. They agree that the primary completeness gate fails. The17completefiles do not silently become the target cohort.
+
+This is a prospective fixed-corpus bounded-context diagnostic of pinned Sys source, not an exact reproduction of the paper's unavailable historical commit or an improved bug detector. The source symbolic heap bound/pathLength5,20secondsolverlimit and array200parameters stayed fixed; only the static reverse-block bound6/12/24varied. A known authored zero-candidate short-bound miss was recorded before execution and remains an explicit limitation of the escalation rule.
+
+A practical review tool can expose each file's three saved bounds, completion/unresolved evidence, projected SATsites and the exact replay route. A source-bound export would let a reviewer decide which incomplete checks require follow-up. It must preserve unknowns and cannot turn an unobserved diagnostic into a proved-safe result. Further independent reruns or alternative escalation policies are unrun proposals requiring a new prospective protocol.

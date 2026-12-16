@@ -1,0 +1,82 @@
+-- The C compiler identification is GNU 10.2.1
+-- The CXX compiler identification is GNU 10.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- LIB directory is '/__w/path-context/path-context/boolector/build/lib'
+-- BIN directory is '/__w/path-context/path-context/boolector/build/bin'
+-- Performing Test HAVE_FLAG_std_gnu99
+-- Performing Test HAVE_FLAG_std_gnu99 - Success
+-- Configuring with C flag '-std=gnu99'
+-- Configuring with CXX flag '-std=gnu++11'
+-- Performing Test HAVE_FLAG_W
+-- Performing Test HAVE_FLAG_W - Success
+-- Configuring with C flag '-W'
+-- Configuring with CXX flag '-W'
+-- Performing Test HAVE_FLAG_Wall
+-- Performing Test HAVE_FLAG_Wall - Success
+-- Configuring with C flag '-Wall'
+-- Configuring with CXX flag '-Wall'
+-- Performing Test HAVE_FLAG_Wextra
+-- Performing Test HAVE_FLAG_Wextra - Success
+-- Configuring with C flag '-Wextra'
+-- Configuring with CXX flag '-Wextra'
+-- Performing Test HAVE_FLAG_Wredundant_decls
+-- Performing Test HAVE_FLAG_Wredundant_decls - Success
+-- Configuring with C flag '-Wredundant-decls'
+-- Configuring with CXX flag '-Wredundant-decls'
+-- No build type set, options are: Debug;Release
+-- Building Release build
+-- Performing Test HAVE_FLAG_O3
+-- Performing Test HAVE_FLAG_O3 - Success
+-- Configuring with C flag '-O3'
+-- Configuring with CXX flag '-O3'
+-- Performing Test HAVE_SIGNALS
+-- Performing Test HAVE_SIGNALS - Success
+-- Performing Test HAVE_TIME_UTILS
+-- Performing Test HAVE_TIME_UTILS - Success
+-- Performing Test HAVE_NO_EXPORT_DYNAMIC
+-- Performing Test HAVE_NO_EXPORT_DYNAMIC - Success
+-- Found Btor2Tools: /__w/path-context/path-context/boolector/deps/install/include  
+-- Found Btor2Tools library: /__w/path-context/path-context/boolector/deps/install/lib/libbtor2parser.a
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE  
+-- Found Lingeling: /__w/path-context/path-context/boolector/deps/install/include  
+-- Found Lingeling library: /__w/path-context/path-context/boolector/deps/install/lib/liblgl.a
+-- Could NOT find CaDiCaL (missing: CaDiCaL_INCLUDE_DIR CaDiCaL_LIBRARIES) 
+-- Could NOT find CryptoMiniSat (missing: CryptoMiniSat_INCLUDE_DIR CryptoMiniSat_LIBRARIES) 
+-- Could NOT find PicoSAT (missing: PicoSAT_INCLUDE_DIR PicoSAT_LIBRARIES) 
+-- Could NOT find MiniSat (missing: MiniSat_INCLUDE_DIR MiniSat_LIBRARIES) 
+-- Found Git: /usr/bin/git (found version "2.30.2") 
+-- [34mBuild type: [32mRelease[m
+-- [34mShared build: [32myes[m
+-- [34mASAN support: [32mno[m
+-- [34mUBSAN support: [32mno[m
+-- [34mAssertions enabled: [32mno[m
+-- [34mTesting: [32mno[m
+-- [34mgcov support: [32mno[m
+-- [34mgprof support: [32mno[m
+-- [34mLogging support: [32mno[m
+-- [34mPython bindings: [32mno[m
+-- [34mTime statistics: [32mno[m
+-- [34mCaDiCaL: [32mno[m
+-- [34mCryptoMiniSat: [32mno[m
+-- [34mLingeling: [32myes[m
+-- [34mMiniSat: [32mno[m
+-- [34mPicoSAT: [32mno[m
+-- [34mGMP: [32mno[m
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /__w/path-context/path-context/boolector/build

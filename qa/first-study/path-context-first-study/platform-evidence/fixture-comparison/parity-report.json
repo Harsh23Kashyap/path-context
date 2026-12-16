@@ -1,0 +1,924 @@
+{
+  "scope": "Authored semantic/parity fixtures only; scientific regression corpus not executed",
+  "checks": [
+    {
+      "fixture": "uninitialized",
+      "fixture_sha256": "3c69553fe6b0f9b557e829ed79deadef8b8ea00ee3509bac0a3dd4325d1c2153",
+      "original_returncode": 0,
+      "original_sat_reports": 1,
+      "expected_original_sat": 1,
+      "driver_bounds": [
+        {
+          "bound": 6,
+          "expected_sat": 1,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/uninitialized.ll",
+                "static_block_bound": 6,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 716314
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 1,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/uninitialized.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 2,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "sat",
+                  "detail": "",
+                  "elapsed_ns": 2342323
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 12,
+          "expected_sat": 1,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/uninitialized.ll",
+                "static_block_bound": 12,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 713488
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 1,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/uninitialized.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 2,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "sat",
+                  "detail": "",
+                  "elapsed_ns": 2047109
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 24,
+          "expected_sat": 1,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/uninitialized.ll",
+                "static_block_bound": 24,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 715482
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 1,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/uninitialized.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 2,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "sat",
+                  "detail": "",
+                  "elapsed_ns": 2343975
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "initialized",
+      "fixture_sha256": "85a3bf14fd771d14aae13edb950a62a3411ce555e421b9ffe9c8107dce2cf7d7",
+      "original_returncode": 0,
+      "original_sat_reports": 0,
+      "expected_original_sat": 0,
+      "driver_bounds": [
+        {
+          "bound": 6,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/initialized.ll",
+                "static_block_bound": 6,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 778841
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 12,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/initialized.ll",
+                "static_block_bound": 12,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 821040
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 24,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/initialized.ll",
+                "static_block_bound": 24,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 722766
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "infeasible",
+      "fixture_sha256": "dc712db4dc57817a43c4673f7a385e4c68bbae5ce3ec2248a74f9eb7e7037432",
+      "original_returncode": 0,
+      "original_sat_reports": 0,
+      "expected_original_sat": 0,
+      "driver_bounds": [
+        {
+          "bound": 6,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/infeasible.ll",
+                "static_block_bound": 6,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 790894
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 0,
+              "unsat": 1,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/infeasible.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 1,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\"",
+                    "Name \"read\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "unsat",
+                  "detail": "",
+                  "elapsed_ns": 1483693
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 12,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/infeasible.ll",
+                "static_block_bound": 12,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 793017
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 0,
+              "unsat": 1,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/infeasible.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 1,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\"",
+                    "Name \"read\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "unsat",
+                  "detail": "",
+                  "elapsed_ns": 1234195
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 24,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/infeasible.ll",
+                "static_block_bound": 24,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 786986
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 0,
+              "unsat": 1,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/infeasible.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 1,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\"",
+                    "Name \"read\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "unsat",
+                  "detail": "",
+                  "elapsed_ns": 1440612
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "skipped-call",
+      "fixture_sha256": "796889533ee33f312bfb58f41e2beb489a5509cb5ad248ff39c0917ed5f513eb",
+      "original_returncode": 0,
+      "original_sat_reports": 0,
+      "expected_original_sat": 0,
+      "driver_bounds": [
+        {
+          "bound": 6,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/skipped-call.ll",
+                "static_block_bound": 6,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 1117917
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 12,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/skipped-call.ll",
+                "static_block_bound": 12,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 1030332
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 24,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/skipped-call.ll",
+                "static_block_bound": 24,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 1142653
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        }
+      ]
+    },
+    {
+      "fixture": "long-chain",
+      "fixture_sha256": "523d00919d35f43c270647c8654a78711cb270d865225354f624778df888b4ab",
+      "original_returncode": 0,
+      "original_sat_reports": 0,
+      "expected_original_sat": 0,
+      "driver_bounds": [
+        {
+          "bound": 6,
+          "expected_sat": 0,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/long-chain.ll",
+                "static_block_bound": 6,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 0
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 0,
+                "elapsed_ns": 763171
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 0,
+            "result_count": 0,
+            "counts": {
+              "sat": 0,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 12,
+          "expected_sat": 1,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/long-chain.ll",
+                "static_block_bound": 12,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 899066
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 1,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/long-chain.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 1,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\"",
+                    "Name \"b1\"",
+                    "Name \"b2\"",
+                    "Name \"b3\"",
+                    "Name \"b4\"",
+                    "Name \"b5\"",
+                    "Name \"b6\"",
+                    "Name \"b7\"",
+                    "Name \"b8\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "sat",
+                  "detail": "",
+                  "elapsed_ns": 2047731
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        },
+        {
+          "bound": 24,
+          "expected_sat": 1,
+          "observation": {
+            "driver_completed": true,
+            "fully_resolved": true,
+            "returncode": 0,
+            "start": [
+              {
+                "event": "start",
+                "file": "/__w/path-context/path-context/fixtures/long-chain.ll",
+                "static_block_bound": 24,
+                "symbolic_path_length": 5
+              }
+            ],
+            "terminal": [
+              {
+                "event": "terminal",
+                "candidates": 1
+              }
+            ],
+            "static": [
+              {
+                "event": "static_finished",
+                "candidates": 1,
+                "elapsed_ns": 908895
+              }
+            ],
+            "execution_errors": [],
+            "driver_failures": [],
+            "candidate_count": 1,
+            "result_count": 1,
+            "counts": {
+              "sat": 1,
+              "unsat": 0,
+              "solver_failed": 0,
+              "exception": 0,
+              "driver_timeout": 0
+            },
+            "candidates": [
+              {
+                "candidate": {
+                  "event": "candidate",
+                  "candidate_id": 0,
+                  "file": "/__w/path-context/path-context/fixtures/long-chain.ll",
+                  "function": "Name \"example\"",
+                  "instruction_index": 1,
+                  "variable": "Name \"example_x\"",
+                  "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+                  "path": [
+                    "Name \"entry\"",
+                    "Name \"b1\"",
+                    "Name \"b2\"",
+                    "Name \"b3\"",
+                    "Name \"b4\"",
+                    "Name \"b5\"",
+                    "Name \"b6\"",
+                    "Name \"b7\"",
+                    "Name \"b8\""
+                  ]
+                },
+                "result": {
+                  "event": "result",
+                  "candidate_id": 0,
+                  "state": "sat",
+                  "detail": "",
+                  "elapsed_ns": 2089891
+                }
+              }
+            ],
+            "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+          }
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "malformed": {
+    "driver_completed": false,
+    "fully_resolved": false,
+    "returncode": 1,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/fixtures/malformed.ll",
+        "static_block_bound": 6,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [],
+    "static": [],
+    "execution_errors": [],
+    "driver_failures": [
+      {
+        "event": "driver_failure",
+        "error": "ParseFailureException \"<string>:1:1: error: expected top-level entity\\nThis deliberately invalid LLVM is an acquisition/parser failure fixture.\\n^\\n\""
+      }
+    ],
+    "candidate_count": 0,
+    "result_count": 0,
+    "counts": {
+      "sat": 0,
+      "unsat": 0,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  }
+}

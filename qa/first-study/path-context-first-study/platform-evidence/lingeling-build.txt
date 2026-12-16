@@ -1,0 +1,71 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 13106    0 13106    0     0  24091      0 --:--:-- --:--:-- --:--:-- 24091100  239k    0  239k    0     0   433k      0 --:--:-- --:--:-- --:--:-- 22.1M
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/.gitignore
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/COPYING
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/README
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/VERSION
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/blimc.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/configure.sh
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/getgitid
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/ilingeling.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglbnr.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglconst.h
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglddtrace.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lgldimacs.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lgldimacs.h
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglib.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglib.h
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglmain.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglmbt.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lgloptl.h
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglopts.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lglopts.h
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/lgluntrace.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/makefile.in
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/mkconfig.sh
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/plingeling.c
+lingeling-7d5db72420b95ab356c98ca7f7a4681ed2c59c70/treengeling.c
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lglib.c
+rm -f lglcflags.h
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lgldimacs.c
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lglopts.c
+echo '#define LGL_CC "gcc (Debian 10.2.1-6) 10.2.1 20210110"' >> lglcflags.h
+echo '#define LGL_CFLAGS "-W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA"' >> lglcflags.h
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lglmain.c
+lglib.c: In function 'lgldrupligaddclsaux':
+lglib.c:3055:49: warning: unused parameter 'red' [-Wunused-parameter]
+ 3055 | static void lgldrupligaddclsaux (LGL * lgl, int red, const int * c) {
+      |                                             ~~~~^~~
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c plingeling.c
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c ilingeling.c
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c treengeling.c
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lglmbt.c
+lglmbt.c: In function 'main':
+lglmbt.c:733:20: warning: taking the absolute value of unsigned type 'unsigned int' has no effect [-Wabsolute-value]
+  733 |  prev = env.seed = abs (env.seed) >> 1;
+      |                    ^~~
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lgluntrace.c
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lglddtrace.c
+rm -f lglcfg.h
+./mkconfig.sh > lglcfg.h
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -c lglbnr.c
+lglib.c: In function 'lglocsaux':
+lglib.c:22694:29: warning: unused parameter 'lgl' [-Wunused-parameter]
+22694 | static int lglocsaux (LGL * lgl, int hitlim) {
+      |                       ~~~~~~^~~
+lglib.c:22694:38: warning: unused parameter 'hitlim' [-Wunused-parameter]
+22694 | static int lglocsaux (LGL * lgl, int hitlim) {
+      |                                  ~~~~^~~~~~
+ar rc liblgl.a lglib.o lglbnr.o lgldimacs.o lglopts.o 
+ranlib liblgl.a
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -o lingeling lglmain.o -L. -llgl -lm
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -pthread -o plingeling plingeling.o -L. -llgl -lm
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -pthread -o ilingeling ilingeling.o -L. -llgl -lm
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -pthread -o treengeling treengeling.o -L. -llgl -lm
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -o lglmbt lglmbt.o -L. -llgl -lm
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -o lgluntrace lgluntrace.o -L. -llgl -lm
+gcc -W -Wall -O3 -fPIC -DNLGLOG -DNDEBUG -DNCHKSOL -DNLGLDRUPLIG -DNLGLYALSAT -DNLGLFILES -DNLGLDEMA -o lglddtrace lglddtrace.o -L. -llgl -lm

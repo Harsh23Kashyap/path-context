@@ -1,0 +1,5 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p","static_block_bound":24,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":1,"elapsed_ns":1704808118}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p","function":"Name \"silk_NLSF2A\"","instruction_index":7,"variable":"Name \"silk_NLSF2A_173\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 4","UnName 16","UnName 168"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":11167732}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":1}

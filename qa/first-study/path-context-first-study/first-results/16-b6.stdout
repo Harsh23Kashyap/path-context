@@ -1,0 +1,5 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/validationES1.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":1,"elapsed_ns":66135498}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/validationES1.ll-O2_p","function":"Name \"_ZN2gl18ValidateMaterialxvEPNS_7ContextEjNS_17MaterialParameterEPKi\"","instruction_index":1,"variable":"Name \"_ZN2gl18ValidateMaterialxvEPNS_7ContextEjNS_17MaterialParameterEPKi_10\"","variable_type":"PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}","path":["UnName 4","UnName 9","UnName 15","UnName 18","UnName 19"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":12131095}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":1}

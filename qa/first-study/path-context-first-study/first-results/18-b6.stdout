@@ -1,0 +1,5 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/jdmarker.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":1,"elapsed_ns":63059061}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/jdmarker.ll-O2_p","function":"Name \"get_interesting_appn\"","instruction_index":2,"variable":"Name \"get_interesting_appn_3\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}","path":["UnName 1","UnName 17","UnName 34","UnName 73","UnName 81"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":172847625}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":1}

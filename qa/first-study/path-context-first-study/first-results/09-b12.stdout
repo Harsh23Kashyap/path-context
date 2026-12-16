@@ -1,0 +1,3 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/IntermNode.ll-O2_p","static_block_bound":12,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":0,"elapsed_ns":1601764198}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":0}

@@ -1,0 +1,225 @@
+{
+  "path": "test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 24,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+    "24",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 4.9270736219998525,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+        "static_block_bound": 24,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 6
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 6,
+        "elapsed_ns": 3920573588
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 6,
+    "result_count": 6,
+    "counts": {
+      "sat": 4,
+      "unsat": 2,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+          "function": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib_164\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 8",
+            "UnName 43",
+            "UnName 65",
+            "UnName 66",
+            "UnName 118",
+            "UnName 157",
+            "UnName 118",
+            "UnName 157",
+            "UnName 160"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11376763
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+          "function": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib_164\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 8",
+            "UnName 43",
+            "UnName 65",
+            "UnName 66",
+            "UnName 118",
+            "UnName 157",
+            "UnName 160"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 211695308
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+          "function": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib_164\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 8",
+            "UnName 43",
+            "UnName 65",
+            "UnName 160"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 65380707
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+          "function": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib_164\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 8",
+            "UnName 43",
+            "UnName 69",
+            "UnName 70",
+            "UnName 73",
+            "UnName 115",
+            "UnName 73",
+            "UnName 115",
+            "UnName 160"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10550453
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+          "function": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib_164\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 8",
+            "UnName 43",
+            "UnName 69",
+            "UnName 70",
+            "UnName 73",
+            "UnName 115",
+            "UnName 160"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 209009750
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+          "function": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZNK5angle12_GLOBAL__N_19ETC2Block7packBC1EPvPKiS4_PKNS_8R8G8B8A8Emiib_164\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 8",
+            "UnName 43",
+            "UnName 69",
+            "UnName 160"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 63658696
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "13-b24.stdout": "12bab5db0d7428f40c5de1bed9426f750773c17a73b6094e2b4d118b0c82b277",
+    "13-b24.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

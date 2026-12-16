@@ -1,0 +1,7 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/serial.ll-O2_p","static_block_bound":24,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":2,"elapsed_ns":337106869}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/serial.ll-O2_p","function":"Name \"serial_read_packet_client\"","instruction_index":3,"variable":"Name \"serial_read_packet_client_329\"","variable_type":"PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.msgpack_zone\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}","path":["UnName 3","UnName 327"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":5755122}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":1,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/serial.ll-O2_p","function":"Name \"serial_read_mp_array\"","instruction_index":3,"variable":"Name \"serial_read_mp_array_73\"","variable_type":"PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.msgpack_zone\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}","path":["UnName 4","UnName 71"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":1,"state":"sat","detail":"","elapsed_ns":4931919}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":2}

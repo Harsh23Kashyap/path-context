@@ -1,0 +1,545 @@
+{
+  "path": "test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 12,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+    "12",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 0.5170195460000286,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+        "static_block_bound": 12,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 16
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 16,
+        "elapsed_ns": 46983227
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 16,
+    "result_count": 16,
+    "counts": {
+      "sat": 1,
+      "unsat": 15,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 68",
+            "UnName 75",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 18717320
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 68",
+            "UnName 92",
+            "UnName 28",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10874232
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 68",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 16549215
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 92",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10349999
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 92",
+            "UnName 28",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10285588
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13783128
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 6,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 6,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10205248
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 7,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 7,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10063803
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 8,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 28",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 8,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9373138
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 9,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 9,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11359383
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 10,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 92",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 68",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 10,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10435509
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 11,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 92",
+            "UnName 28",
+            "UnName 51",
+            "UnName 61",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 11,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10476095
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 12,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 92",
+            "UnName 28",
+            "UnName 51",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 12,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9315600
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 13,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 92",
+            "UnName 28",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 13,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8019409
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 14,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 28",
+            "UnName 92",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 14,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8243008
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 15,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+          "function": "Name \"vpx_post_proc_down_and_across_mb_row_c\"",
+          "instruction_index": 8,
+          "variable": "Name \"vpx_post_proc_down_and_across_mb_row_c_187\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 7",
+            "UnName 11",
+            "UnName 24",
+            "UnName 97",
+            "UnName 182"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 15,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 21196189
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "12-b12.stdout": "a0caa8f71cee9566ff7d8a93e193ff2645423c57e54c7f5e6e806c55f96d6c88",
+    "12-b12.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

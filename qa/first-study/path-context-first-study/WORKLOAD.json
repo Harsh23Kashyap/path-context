@@ -1,0 +1,180 @@
+{
+  "upstream_head": "d28277b592dab6c28a649caa3fa78c364012945b",
+  "files": [
+    {
+      "path": "test/Bugs/Uninit/BSD/ar5212_reset.ll-O2_p",
+      "sha256": "9a780eda8343332c5429a5f53c674795b263f6a98d0727ef8c20dd7cf01b9881",
+      "bytes": 279416,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/BSD/subr_mchain.ll-O2_p",
+      "sha256": "fee3cfb709ed3b82507dcdbc217a4f9013c9bf57f7431afcc170c80349858261",
+      "bytes": 192417,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+      "sha256": "d7c41ae74315979662cde41394d853dc9f6d6b3e0afe5720735cf580df7e7b26",
+      "bytes": 64501,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Chrome/SkOTUtils.ll-O2_p",
+      "sha256": "2d9ac95f77e8f93ae0180dce4e9e645ea4e5e0b2eb410c06d2709dd04d868b63",
+      "bytes": 62081,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+      "sha256": "d4d424a9a88dc04f5b1a7d4a9b9a49739d4fba0574ff84c9971915f6f5b745db",
+      "bytes": 807341,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Chrome/StringRef.ll-Os_p",
+      "sha256": "d222656195ddecf23a315bab146cbe99062b6bca743b6fb5b77ad46a3bbf7f11",
+      "bytes": 124917,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Chrome/imgconvert.ll-O2_p",
+      "sha256": "fbce1ae8befc944016273dd590972a8f57df710ed5049dc642dca3fd6b3a415d",
+      "bytes": 39640,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Chrome/tls_cbc.ll-O2_p",
+      "sha256": "345571ad4ef9d748af2e506c9aa76f302d5dd2f9ca2524c59dcc68719884fffc",
+      "bytes": 52218,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+      "sha256": "560d21ae68d66cf41879893db436da81c200ba91a8cf638d06e6a6a8ee3dd82d",
+      "bytes": 307639,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/IntermNode.ll-O2_p",
+      "sha256": "3bcfc1e24e343339b86b8155cc8fb4717b19b53751c7aeca0d27e7397eb0cbe5",
+      "bytes": 1144292,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/NLSF2A.ll-O2_p",
+      "sha256": "758f4da7f6c6a8732627f4f42686dcb61319fca4ed344ec8a74d5443abbd730d",
+      "bytes": 25442,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/channel_receive.ll-O2_p",
+      "sha256": "44fb74d7cd9d9443b65c7eae52e7d7e53f5133c5c6a41614c6a4f74744657859",
+      "bytes": 284016,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/deblock.ll-O2_p",
+      "sha256": "f872a250d1be20e193a97b4d1532cef274748151d26ea25634e933818a361cdd",
+      "bytes": 34273,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/loadimage_etc.ll-O2_p",
+      "sha256": "0a0d2cdea232eeac7b39ca617bbc0a89108703359f3de1c81acab3611f4c3181",
+      "bytes": 228758,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+      "sha256": "9c7a871555b23ef3f7dda4d99cb55a7467ac4b3476b68695132f98cdb6401bb0",
+      "bytes": 211985,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+      "sha256": "54c5cb15e8591d78f132e085cfba4ac66d6c3b54a4b094b91a5222e2b645b481",
+      "bytes": 210876,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Chrome/validationES1.ll-O2_p",
+      "sha256": "6c97053acc8a6b585b826f68fef1ab30dc41f36e398444ffe81b40ee9ff758bb",
+      "bytes": 234172,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+      "sha256": "cdef2deb42579ab1ad24f9c35d45b38a7c3c3ae8d4922827db1dabc78da43d54",
+      "bytes": 539216,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/False/Firefox/jdmarker.ll-O2_p",
+      "sha256": "20ccfce5a9347c72d256176300e1d28f7aa3b04cff1dbc4114fd17e93ce7b70e",
+      "bytes": 204848,
+      "source_label": "released_false_report_example",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Firefox/Unified_c_media_libpng0.ll-O2_p",
+      "sha256": "6e884b7de244e7aec4899ca4516c859c6eb3c24e777c5e6c3ad49ccaead6e085",
+      "bytes": 1273166,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Firefox/client.ll-O2_p",
+      "sha256": "65ac8c109e9a9a1a8186ed91d3921af0496609cf19cc0df7ca592a18abcc5b68",
+      "bytes": 47596,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Firefox/rapl.ll-O2_p",
+      "sha256": "97c40cc5c49aa2632f529383a1bb47380701b948833faa33580636e835bd196c",
+      "bytes": 94898,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    },
+    {
+      "path": "test/Bugs/Uninit/Firefox/serial.ll-O2_p",
+      "sha256": "0722dc1d44c105e38b5b084d554e32a066208a1be9224595c2d77e6d0ce197f8",
+      "bytes": 84361,
+      "source_label": "released_bug_regression",
+      "label_scope": "File provenance only, not a per-site ground-truth verdict."
+    }
+  ],
+  "static_bounds": [
+    6,
+    12,
+    24
+  ],
+  "loop_bound": 2,
+  "symbolic_path_length": 5,
+  "source_solver_timeout_seconds": 20,
+  "candidate_outer_timeout_seconds": 120,
+  "whole_job_timeout_seconds": 180,
+  "haskell_heap_cap": "3G",
+  "RTS_threads": 2,
+  "execution_order": "lexicographic source-relative file, then bounds6/12/24",
+  "scientific_inputs_executed": false
+}

@@ -1,0 +1,1999 @@
+Cabal file info not found for set-extra-1.4.1, updating
+Selected mirror https://hackage.haskell.org/
+Downloading root
+Waiting to acquire cache lock on /tmp/path-context-stack/pantry/hackage/hackage-security-lock
+Acquired cache lock on /tmp/path-context-stack/pantry/hackage/hackage-security-lock
+Released cache lock on /tmp/path-context-stack/pantry/hackage/hackage-security-lock
+Selected mirror https://hackage.haskell.org/
+Downloading timestamp
+Downloading snapshot
+Downloading mirrors
+Cannot update index (no local copy)
+Downloading index
+Waiting to acquire cache lock on /tmp/path-context-stack/pantry/hackage/hackage-security-lock
+Acquired cache lock on /tmp/path-context-stack/pantry/hackage/hackage-security-lock
+Released cache lock on /tmp/path-context-stack/pantry/hackage/hackage-security-lock
+Updated package index downloaded
+Calculating hashes to check for hackage-security rebases or filesystem changes
+No old cache found, populating cache from scratch
+Populating cache from file size 1067394560, hash 6bde9c3253a610df417163445041cbeb3569312fa48fb42e0ba2a4845e2f4cdf
+Populating package index cache ...
+Processed 400 cabal files
+Processed 800 cabal files
+Processed 1200 cabal files
+Processed 1600 cabal files
+Processed 2000 cabal files
+Processed 2400 cabal files
+Processed 2800 cabal files
+Processed 3200 cabal files
+Processed 3600 cabal files
+Processed 4000 cabal files
+Processed 4400 cabal files
+Processed 4800 cabal files
+Processed 5200 cabal files
+Processed 5600 cabal files
+Processed 6000 cabal files
+Processed 6400 cabal files
+Processed 6800 cabal files
+Processed 7200 cabal files
+Processed 7600 cabal files
+Processed 8000 cabal files
+Processed 8400 cabal files
+Processed 8800 cabal files
+Processed 9200 cabal files
+Processed 9600 cabal files
+Processed 10000 cabal files
+Processed 10400 cabal files
+Processed 10800 cabal files
+Processed 11200 cabal files
+Processed 11600 cabal files
+Processed 12000 cabal files
+Processed 12400 cabal files
+Processed 12800 cabal files
+Processed 13200 cabal files
+Processed 13600 cabal files
+Processed 14000 cabal files
+Processed 14400 cabal files
+Processed 14800 cabal files
+Processed 15200 cabal files
+Processed 15600 cabal files
+Processed 16000 cabal files
+Processed 16400 cabal files
+Processed 16800 cabal files
+Processed 17200 cabal files
+Processed 17600 cabal files
+Processed 18000 cabal files
+Processed 18400 cabal files
+Processed 18800 cabal files
+Processed 19200 cabal files
+Processed 19600 cabal files
+Processed 20000 cabal files
+Processed 20400 cabal files
+Processed 20800 cabal files
+Processed 21200 cabal files
+Processed 21600 cabal files
+Processed 22000 cabal files
+Processed 22400 cabal files
+Processed 22800 cabal files
+Processed 23200 cabal files
+Processed 23600 cabal files
+Processed 24000 cabal files
+Processed 24400 cabal files
+Processed 24800 cabal files
+Processed 25200 cabal files
+Processed 25600 cabal files
+Processed 26000 cabal files
+Processed 26400 cabal files
+Processed 26800 cabal files
+Processed 27200 cabal files
+Processed 27600 cabal files
+Processed 28000 cabal files
+Processed 28400 cabal files
+Processed 28800 cabal files
+Processed 29200 cabal files
+Processed 29600 cabal files
+Processed 30000 cabal files
+Processed 30400 cabal files
+Processed 30800 cabal files
+Processed 31200 cabal files
+Processed 31600 cabal files
+Processed 32000 cabal files
+Processed 32400 cabal files
+Processed 32800 cabal files
+Processed 33200 cabal files
+Processed 33600 cabal files
+Processed 34000 cabal files
+Processed 34400 cabal files
+Processed 34800 cabal files
+Processed 35200 cabal files
+Processed 35600 cabal files
+Processed 36000 cabal files
+Processed 36400 cabal files
+Processed 36800 cabal files
+Processed 37200 cabal files
+Processed 37600 cabal files
+Processed 38000 cabal files
+Processed 38400 cabal files
+Processed 38800 cabal files
+Processed 39200 cabal files
+Processed 39600 cabal files
+Processed 40000 cabal files
+Processed 40400 cabal files
+Processed 40800 cabal files
+Processed 41200 cabal files
+Processed 41600 cabal files
+Processed 42000 cabal files
+Processed 42400 cabal files
+Processed 42800 cabal files
+Processed 43200 cabal files
+Processed 43600 cabal files
+Processed 44000 cabal files
+Processed 44400 cabal files
+Processed 44800 cabal files
+Processed 45200 cabal files
+Processed 45600 cabal files
+Processed 46000 cabal files
+Processed 46400 cabal files
+Processed 46800 cabal files
+Processed 47200 cabal files
+Processed 47600 cabal files
+Processed 48000 cabal files
+Processed 48400 cabal files
+Processed 48800 cabal files
+Processed 49200 cabal files
+Processed 49600 cabal files
+Processed 50000 cabal files
+Processed 50400 cabal files
+Processed 50800 cabal files
+Processed 51200 cabal files
+Processed 51600 cabal files
+Processed 52000 cabal files
+Processed 52400 cabal files
+Processed 52800 cabal files
+Processed 53200 cabal files
+Processed 53600 cabal files
+Processed 54000 cabal files
+Processed 54400 cabal files
+Processed 54800 cabal files
+Processed 55200 cabal files
+Processed 55600 cabal files
+Processed 56000 cabal files
+Processed 56400 cabal files
+Processed 56800 cabal files
+Processed 57200 cabal files
+Processed 57600 cabal files
+Processed 58000 cabal files
+Processed 58400 cabal files
+Processed 58800 cabal files
+Processed 59200 cabal files
+Processed 59600 cabal files
+Processed 60000 cabal files
+Processed 60400 cabal files
+Processed 60800 cabal files
+Processed 61200 cabal files
+Processed 61600 cabal files
+Processed 62000 cabal files
+Processed 62400 cabal files
+Processed 62800 cabal files
+Processed 63200 cabal files
+Processed 63600 cabal files
+Processed 64000 cabal files
+Processed 64400 cabal files
+Processed 64800 cabal files
+Processed 65200 cabal files
+Processed 65600 cabal files
+Processed 66000 cabal files
+Processed 66400 cabal files
+Processed 66800 cabal files
+Processed 67200 cabal files
+Processed 67600 cabal files
+Processed 68000 cabal files
+Processed 68400 cabal files
+Processed 68800 cabal files
+Processed 69200 cabal files
+Processed 69600 cabal files
+Processed 70000 cabal files
+Processed 70400 cabal files
+Processed 70800 cabal files
+Processed 71200 cabal files
+Processed 71600 cabal files
+Processed 72000 cabal files
+Processed 72400 cabal files
+Processed 72800 cabal files
+Processed 73200 cabal files
+Processed 73600 cabal files
+Processed 74000 cabal files
+Processed 74400 cabal files
+Processed 74800 cabal files
+Processed 75200 cabal files
+Processed 75600 cabal files
+Processed 76000 cabal files
+Processed 76400 cabal files
+Processed 76800 cabal files
+Processed 77200 cabal files
+Processed 77600 cabal files
+Processed 78000 cabal files
+Processed 78400 cabal files
+Processed 78800 cabal files
+Processed 79200 cabal files
+Processed 79600 cabal files
+Processed 80000 cabal files
+Processed 80400 cabal files
+Processed 80800 cabal files
+Processed 81200 cabal files
+Processed 81600 cabal files
+Processed 82000 cabal files
+Processed 82400 cabal files
+Processed 82800 cabal files
+Processed 83200 cabal files
+Processed 83600 cabal files
+Processed 84000 cabal files
+Processed 84400 cabal files
+Processed 84800 cabal files
+Processed 85200 cabal files
+Processed 85600 cabal files
+Processed 86000 cabal files
+Processed 86400 cabal files
+Processed 86800 cabal files
+Processed 87200 cabal files
+Processed 87600 cabal files
+Processed 88000 cabal files
+Processed 88400 cabal files
+Processed 88800 cabal files
+Processed 89200 cabal files
+Processed 89600 cabal files
+Processed 90000 cabal files
+Processed 90400 cabal files
+Processed 90800 cabal files
+Processed 91200 cabal files
+Processed 91600 cabal files
+Processed 92000 cabal files
+Processed 92400 cabal files
+Processed 92800 cabal files
+Processed 93200 cabal files
+Processed 93600 cabal files
+Processed 94000 cabal files
+Processed 94400 cabal files
+Processed 94800 cabal files
+Processed 95200 cabal files
+Processed 95600 cabal files
+Processed 96000 cabal files
+Processed 96400 cabal files
+Processed 96800 cabal files
+Processed 97200 cabal files
+Processed 97600 cabal files
+Processed 98000 cabal files
+Processed 98400 cabal files
+Processed 98800 cabal files
+Processed 99200 cabal files
+Processed 99600 cabal files
+Processed 100000 cabal files
+Processed 100400 cabal files
+Processed 100800 cabal files
+Processed 101200 cabal files
+Processed 101600 cabal files
+Processed 102000 cabal files
+Processed 102400 cabal files
+Processed 102800 cabal files
+Processed 103200 cabal files
+Processed 103600 cabal files
+Processed 104000 cabal files
+Processed 104400 cabal files
+Processed 104800 cabal files
+Processed 105200 cabal files
+Processed 105600 cabal files
+Processed 106000 cabal files
+Processed 106400 cabal files
+Processed 106800 cabal files
+Processed 107200 cabal files
+Processed 107600 cabal files
+Processed 108000 cabal files
+Processed 108400 cabal files
+Processed 108800 cabal files
+Processed 109200 cabal files
+Processed 109600 cabal files
+Processed 110000 cabal files
+Processed 110400 cabal files
+Processed 110800 cabal files
+Processed 111200 cabal files
+Processed 111600 cabal files
+Processed 112000 cabal files
+Processed 112400 cabal files
+Processed 112800 cabal files
+Processed 113200 cabal files
+Processed 113600 cabal files
+Processed 114000 cabal files
+Processed 114400 cabal files
+Processed 114800 cabal files
+Processed 115200 cabal files
+Processed 115600 cabal files
+Processed 116000 cabal files
+Processed 116400 cabal files
+Processed 116800 cabal files
+Processed 117200 cabal files
+Processed 117600 cabal files
+Processed 118000 cabal files
+Processed 118400 cabal files
+Processed 118800 cabal files
+Processed 119200 cabal files
+Processed 119600 cabal files
+Processed 120000 cabal files
+Processed 120400 cabal files
+Processed 120800 cabal files
+Processed 121200 cabal files
+Processed 121600 cabal files
+Processed 122000 cabal files
+Processed 122400 cabal files
+Processed 122800 cabal files
+Processed 123200 cabal files
+Processed 123600 cabal files
+Processed 124000 cabal files
+Processed 124400 cabal files
+Processed 124800 cabal files
+Processed 125200 cabal files
+Processed 125600 cabal files
+Processed 126000 cabal files
+Processed 126400 cabal files
+Processed 126800 cabal files
+Processed 127200 cabal files
+Processed 127600 cabal files
+Processed 128000 cabal files
+Processed 128400 cabal files
+Processed 128800 cabal files
+Processed 129200 cabal files
+Processed 129600 cabal files
+Processed 130000 cabal files
+Processed 130400 cabal files
+Processed 130800 cabal files
+Processed 131200 cabal files
+Processed 131600 cabal files
+Processed 132000 cabal files
+Processed 132400 cabal files
+Processed 132800 cabal files
+Processed 133200 cabal files
+Processed 133600 cabal files
+Processed 134000 cabal files
+Processed 134400 cabal files
+Processed 134800 cabal files
+Processed 135200 cabal files
+Processed 135600 cabal files
+Processed 136000 cabal files
+Processed 136400 cabal files
+Processed 136800 cabal files
+Processed 137200 cabal files
+Processed 137600 cabal files
+Processed 138000 cabal files
+Processed 138400 cabal files
+Processed 138800 cabal files
+Processed 139200 cabal files
+Processed 139600 cabal files
+Processed 140000 cabal files
+Processed 140400 cabal files
+Processed 140800 cabal files
+Processed 141200 cabal files
+Processed 141600 cabal files
+Processed 142000 cabal files
+Processed 142400 cabal files
+Processed 142800 cabal files
+Processed 143200 cabal files
+Processed 143600 cabal files
+Processed 144000 cabal files
+Processed 144400 cabal files
+Processed 144800 cabal files
+Processed 145200 cabal files
+Processed 145600 cabal files
+Processed 146000 cabal files
+Processed 146400 cabal files
+Processed 146800 cabal files
+Processed 147200 cabal files
+Processed 147600 cabal files
+Processed 148000 cabal files
+Processed 148400 cabal files
+Processed 148800 cabal files
+Processed 149200 cabal files
+Processed 149600 cabal files
+Processed 150000 cabal files
+Processed 150400 cabal files
+Processed 150800 cabal files
+Processed 151200 cabal files
+Processed 151600 cabal files
+Processed 152000 cabal files
+Processed 152400 cabal files
+Processed 152800 cabal files
+Processed 153200 cabal files
+Processed 153600 cabal files
+Processed 154000 cabal files
+Processed 154400 cabal files
+Processed 154800 cabal files
+Processed 155200 cabal files
+Processed 155600 cabal files
+Processed 156000 cabal files
+Processed 156400 cabal files
+Processed 156800 cabal files
+Processed 157200 cabal files
+Processed 157600 cabal files
+Processed 158000 cabal files
+Processed 158400 cabal files
+Processed 158800 cabal files
+Processed 159200 cabal files
+Processed 159600 cabal files
+Processed 160000 cabal files
+Processed 160400 cabal files
+Processed 160800 cabal files
+Processed 161200 cabal files
+Processed 161600 cabal files
+Processed 162000 cabal files
+Processed 162400 cabal files
+Processed 162800 cabal files
+Processed 163200 cabal files
+Processed 163600 cabal files
+Processed 164000 cabal files
+Processed 164400 cabal files
+Processed 164800 cabal files
+Processed 165200 cabal files
+Processed 165600 cabal files
+Processed 166000 cabal files
+Processed 166400 cabal files
+Processed 166800 cabal files
+Processed 167200 cabal files
+Processed 167600 cabal files
+Processed 168000 cabal files
+Processed 168400 cabal files
+Processed 168800 cabal files
+Processed 169200 cabal files
+Processed 169600 cabal files
+Processed 170000 cabal files
+Processed 170400 cabal files
+Processed 170800 cabal files
+Processed 171200 cabal files
+Processed 171600 cabal files
+Processed 172000 cabal files
+Processed 172400 cabal files
+Processed 172800 cabal files
+Processed 173200 cabal files
+Processed 173600 cabal files
+Processed 174000 cabal files
+Processed 174400 cabal files
+Processed 174800 cabal files
+Processed 175200 cabal files
+Processed 175600 cabal files
+Processed 176000 cabal files
+Processed 176400 cabal files
+Processed 176800 cabal files
+Processed 177200 cabal files
+Processed 177600 cabal files
+Processed 178000 cabal files
+Processed 178400 cabal files
+Processed 178800 cabal files
+Processed 179200 cabal files
+Processed 179600 cabal files
+Processed 180000 cabal files
+Processed 180400 cabal files
+Processed 180800 cabal files
+Processed 181200 cabal files
+Processed 181600 cabal files
+Processed 182000 cabal files
+Processed 182400 cabal files
+Processed 182800 cabal files
+Processed 183200 cabal files
+Processed 183600 cabal files
+Processed 184000 cabal files
+Processed 184400 cabal files
+Processed 184800 cabal files
+Processed 185200 cabal files
+Processed 185600 cabal files
+Processed 186000 cabal files
+Processed 186400 cabal files
+Processed 186800 cabal files
+Processed 187200 cabal files
+Processed 187600 cabal files
+Processed 188000 cabal files
+Processed 188400 cabal files
+Processed 188800 cabal files
+Processed 189200 cabal files
+Processed 189600 cabal files
+Processed 190000 cabal files
+Processed 190400 cabal files
+Processed 190800 cabal files
+Processed 191200 cabal files
+Processed 191600 cabal files
+Processed 192000 cabal files
+Processed 192400 cabal files
+Processed 192800 cabal files
+Processed 193200 cabal files
+Processed 193600 cabal files
+Processed 194000 cabal files
+Processed 194400 cabal files
+Processed 194800 cabal files
+Processed 195200 cabal files
+Processed 195600 cabal files
+Processed 196000 cabal files
+Processed 196400 cabal files
+Processed 196800 cabal files
+Processed 197200 cabal files
+Processed 197600 cabal files
+Processed 198000 cabal files
+Processed 198400 cabal files
+Processed 198800 cabal files
+Processed 199200 cabal files
+Processed 199600 cabal files
+Processed 200000 cabal files
+Processed 200400 cabal files
+Processed 200800 cabal files
+Processed 201200 cabal files
+Processed 201600 cabal files
+Processed 202000 cabal files
+Processed 202400 cabal files
+Processed 202800 cabal files
+Processed 203200 cabal files
+Processed 203600 cabal files
+Processed 204000 cabal files
+Package index cache populated
+Preparing to install GHC (tinfo6) to an isolated location.
+This will not interfere with any system-level installation.
+Preparing to download ghc-tinfo6-8.6.5 ...
+ghc-tinfo6-8.6.5: download has begun
+ghc-tinfo6-8.6.5:   21.61 MiB / 180.58 MiB ( 11.97%) downloaded...
+ghc-tinfo6-8.6.5:   43.37 MiB / 180.58 MiB ( 24.02%) downloaded...
+ghc-tinfo6-8.6.5:   65.33 MiB / 180.58 MiB ( 36.18%) downloaded...
+ghc-tinfo6-8.6.5:   87.00 MiB / 180.58 MiB ( 48.18%) downloaded...
+ghc-tinfo6-8.6.5:  108.31 MiB / 180.58 MiB ( 59.98%) downloaded...
+ghc-tinfo6-8.6.5:  130.17 MiB / 180.58 MiB ( 72.08%) downloaded...
+ghc-tinfo6-8.6.5:  151.98 MiB / 180.58 MiB ( 84.16%) downloaded...
+ghc-tinfo6-8.6.5:  173.54 MiB / 180.58 MiB ( 96.10%) downloaded...
+ghc-tinfo6-8.6.5:  180.58 MiB / 180.58 MiB (100.00%) downloaded...
+Downloaded ghc-tinfo6-8.6.5.
+Unpacking GHC into /tmp/path-context-stack/programs/x86_64-linux/ghc-tinfo6-8.6.5.temp/ ...
+Configuring GHC ...
+Installing GHC ...
+rts-1.0: Warning: .:464:1: The field "hugs-options" is deprecated. hugs isn't supported anymore
+Installed GHC.
+[1 of 2] Compiling Main             ( /tmp/path-context-stack/setup-exe-src/setup-mPHDZzAJ.hs, /tmp/path-context-stack/setup-exe-src/setup-mPHDZzAJ.o )
+[2 of 2] Compiling StackSetupShim   ( /tmp/path-context-stack/setup-exe-src/setup-shim-mPHDZzAJ.hs, /tmp/path-context-stack/setup-exe-src/setup-shim-mPHDZzAJ.o )
+Linking /tmp/path-context-stack/setup-exe-cache/x86_64-linux-tinfo6/tmp-Cabal-simple_mPHDZzAJ_2.4.0.1_ghc-8.6.5 ...
+alex                > configure
+alex                > Configuring alex-3.2.4...
+alex                > build
+dlist               > configure
+alex                > Preprocessing executable 'alex' for alex-3.2.4..
+alex                > Building executable 'alex' for alex-3.2.4..
+alex                > [ 1 of 22] Compiling Data.Ranged.Boundaries
+dlist               > Configuring dlist-0.8.0.7...
+dlist               > build
+dlist               > Preprocessing library for dlist-0.8.0.7..
+dlist               > Building library for dlist-0.8.0.7..
+dlist               > [1 of 1] Compiling Data.DList
+alex                > [ 2 of 22] Compiling Data.Ranged.Ranges
+alex                > [ 3 of 22] Compiling Data.Ranged.RangedSet
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Data/Ranged/RangedSet.hs:31:1: warning: [-Wunused-imports]
+alex                >     The import of `Data.Semigroup' is redundant
+alex                >       except perhaps to import instances from `Data.Semigroup'
+alex                >     To import instances alone, use: import Data.Semigroup()
+alex                >    |
+alex                > 31 | import Data.Semigroup
+alex                >    | ^^^^^^^^^^^^^^^^^^^^^
+alex                > [ 4 of 22] Compiling Data.Ranged
+alex                > [ 5 of 22] Compiling Map
+alex                > [ 6 of 22] Compiling Paths_alex
+alex                > [ 7 of 22] Compiling Set
+alex                > [ 8 of 22] Compiling DFS
+alex                > [ 9 of 22] Compiling Sort
+alex                > [10 of 22] Compiling UTF8
+alex                > [11 of 22] Compiling CharSet
+dlist               > copy/register
+dlist               > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/dlist-0.8.0.7-62vR0IWGKydvDRbWJTrKt
+dlist               > Registering library for dlist-0.8.0.7..
+alex                > [12 of 22] Compiling Util
+alex                > [13 of 22] Compiling AbsSyn
+fail                > configure
+fail                > Configuring fail-4.9.0.0...
+fail                > build
+fail                > Preprocessing library for fail-4.9.0.0..
+fail                > Building library for fail-4.9.0.0..
+fail                > copy/register
+fail                > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/fail-4.9.0.0-BAHmj60kS5K7NVhhKpm9J5
+fail                > Registering library for fail-4.9.0.0..
+alex                > [14 of 22] Compiling ParseMonad
+alex                > [15 of 22] Compiling Scan
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:17:1: warning: [-Wunused-imports]
+alex                >     The import of `Data.Char' is redundant
+alex                >       except perhaps to import instances from `Data.Char'
+alex                >     To import instances alone, use: import Data.Char()
+alex                >    |
+alex                > 17 | import Data.Char (ord)
+alex                >    | ^^^^^^^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:40:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alex_accept :: Array Int (AlexAcc Action Any)
+alex                >    |
+alex                > 40 | alex_accept = listArray (0::Int,174) [AlexAccNone,AlexAcc (alex_action_25),AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccNone,AlexAccSkip,AlexAcc (alex_action_0),AlexAcc (alex_action_0),AlexAcc (alex_action_1),AlexAcc (alex_action_2),AlexAcc (alex_action_2),AlexAccPred  (alex_action_3) (alexRightContext 131)(AlexAcc (alex_action_4)),AlexAcc (alex_action_4),AlexAcc (alex_action_4),AlexAcc (alex_action_4),AlexAcc (alex_action_5),AlexAcc (alex_action_6),AlexAcc (alex_action_7),AlexAcc (alex_action_8),AlexAcc (alex_action_9),AlexAcc (alex_action_10),AlexAcc (alex_action_11),AlexAcc (alex_action_12),AlexAcc (alex_action_13),AlexAcc (alex_action_13),AlexAcc (alex_action_13),AlexAcc (alex_action_14),AlexAcc (alex_action_14),AlexAcc (alex_action_14),AlexAcc (alex_action_14),AlexAcc (alex_action_14),AlexAcc (alex_action_14),AlexAcc (alex_action_15),AlexAcc (alex_action_15),AlexAcc (alex_action_16),AlexAcc (alex_action_16),AlexAcc (alex_action_17),AlexAcc (alex_action_17),AlexAcc (alex_action_18),AlexAcc (alex_action_18),AlexAcc (alex_action_19),AlexAcc (alex_action_20),AlexAcc (alex_action_21),AlexAcc (alex_action_22),AlexAcc (alex_action_23),AlexAcc (alex_action_24)]
+alex                >    | ^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:361:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexIndexInt32OffAddr :: AlexAddr -> Int# -> Int#
+alex                >     |
+alex                > 361 | alexIndexInt32OffAddr (AlexA# arr) off = 
+alex                >     | ^^^^^^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:386:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       quickIndex :: Array Int (AlexAcc Action Any)
+alex                >                     -> Int -> AlexAcc Action Any
+alex                >     |
+alex                > 386 | quickIndex = unsafeAt
+alex                >     | ^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:402:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexScan :: AlexInput -> Int -> AlexReturn Action
+alex                >     |
+alex                > 402 | alexScan input (I# (sc))
+alex                >     | ^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:405:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexScanUser :: Any -> AlexInput -> Int -> AlexReturn Action
+alex                >     |
+alex                > 405 | alexScanUser user input (I# (sc))
+alex                >     | ^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:407:1: warning: [-Wtabs]
+alex                >     Tab character found here, and in 59 further locations.
+alex                >     Please use spaces instead.
+alex                >     |
+alex                > 407 |         (AlexNone, input') ->
+alex                >     | ^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:436:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alex_scan_tkn :: Any
+alex                >                        -> AlexInput
+alex                >                        -> Int#
+alex                >                        -> AlexInput
+alex                >                        -> Int#
+alex                >                        -> AlexLastAcc Action
+alex                >                        -> (AlexLastAcc Action,
+alex                >                            (AlexPosn, Char, [ParseMonad.Byte], String))
+alex                >     |
+alex                > 436 | alex_scan_tkn user orig_input len input s last_acc =
+alex                >     | ^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:489:10: warning: [-Wunused-matches]
+alex                >     Defined but not used: `f'
+alex                >     |
+alex                > 489 |     fmap f AlexNone = AlexNone
+alex                >     |          ^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:491:10: warning: [-Wunused-matches]
+alex                >     Defined but not used: `f'
+alex                >     |
+alex                > 491 |     fmap f (AlexLastSkip x y) = AlexLastSkip x y
+alex                >     |          ^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:506:1: warning: [-Wunused-top-binds]
+alex                >     Defined but not used: `alexAndPred'
+alex                >     |
+alex                > 506 | alexAndPred p1 p2 user in1 len in2
+alex                >     | ^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:506:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexAndPred :: (t1 -> t2 -> t3 -> t4 -> Bool)
+alex                >                      -> (t1 -> t2 -> t3 -> t4 -> Bool) -> t1 -> t2 -> t3 -> t4 -> Bool
+alex                >     |
+alex                > 506 | alexAndPred p1 p2 user in1 len in2
+alex                >     | ^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:510:1: warning: [-Wunused-top-binds]
+alex                >     Defined but not used: `alexPrevCharIs'
+alex                >     |
+alex                > 510 | alexPrevCharIs c _ input _ _ = c == alexInputPrevChar input
+alex                >     | ^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:510:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexPrevCharIs :: Char -> p1 -> AlexInput -> p2 -> p3 -> Bool
+alex                >     |
+alex                > 510 | alexPrevCharIs c _ input _ _ = c == alexInputPrevChar input
+alex                >     | ^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:512:1: warning: [-Wunused-top-binds]
+alex                >     Defined but not used: `alexPrevCharMatches'
+alex                >     |
+alex                > 512 | alexPrevCharMatches f _ input _ _ = f (alexInputPrevChar input)
+alex                >     | ^^^^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:512:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexPrevCharMatches :: (Char -> t)
+alex                >                              -> p1 -> AlexInput -> p2 -> p3 -> t
+alex                >     |
+alex                > 512 | alexPrevCharMatches f _ input _ _ = f (alexInputPrevChar input)
+alex                >     | ^^^^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:515:1: warning: [-Wunused-top-binds]
+alex                >     Defined but not used: `alexPrevCharIsOneOf'
+alex                >     |
+alex                > 515 | alexPrevCharIsOneOf arr _ input _ _ = arr ! alexInputPrevChar input
+alex                >     | ^^^^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:515:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexPrevCharIsOneOf :: Array Char e
+alex                >                              -> p1 -> AlexInput -> p2 -> p3 -> e
+alex                >     |
+alex                > 515 | alexPrevCharIsOneOf arr _ input _ _ = arr ! alexInputPrevChar input
+alex                >     | ^^^^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:518:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexRightContext :: Int -> AlexAccPred Any
+alex                >     |
+alex                > 518 | alexRightContext (I# (sc)) user _ _ input = 
+alex                >     | ^^^^^^^^^^^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:528:1: warning: [-Wunused-top-binds]
+alex                >     Defined but not used: `iUnbox'
+alex                >     |
+alex                > 528 | iUnbox (I# (i)) = i
+alex                >     | ^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.hs:528:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: iUnbox :: Int -> Int#
+alex                >     |
+alex                > 528 | iUnbox (I# (i)) = i
+alex                >     | ^^^^^^
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:85:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       tokPosn :: Token -> AlexPosn
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:249:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_0 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:250:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_1 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:251:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_2 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:252:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_3 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:253:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_4 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:254:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_5 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:255:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_6 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:256:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_7 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:257:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_8 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:258:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_9 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:259:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_10 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:260:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_11 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:261:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_12 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:262:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_13 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:263:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_14 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:264:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_15 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:265:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_16 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:266:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_17 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:267:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_18 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:268:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_19 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:269:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_20 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:270:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_21 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:271:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_22 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:272:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_23 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:273:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_24 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/src/Scan.x:274:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature: alex_action_25 :: Action
+alex                > 
+alex                > /tmp/stack-50c1ff0747a653a0/alex-3.2.4/templates/GenericTemplate.hs:60:1: warning: [-Wmissing-signatures]
+alex                >     Top-level binding with no type signature:
+alex                >       alexIndexInt16OffAddr :: AlexAddr -> Int# -> Int#
+alex                >    |
+alex                > 60 | alexIndexInt16OffAddr (AlexA# arr) off =
+alex                >    | ^^^^^^^^^^^^^^^^^^^^^
+happy               > configure
+alex                > [16 of 22] Compiling Parser
+happy               > Configuring happy-1.19.12...
+happy               > build
+happy               > Preprocessing executable 'happy' for happy-1.19.12..
+happy               > Building executable 'happy' for happy-1.19.12..
+happy               > [ 1 of 19] Compiling AbsSyn
+happy               > [ 2 of 19] Compiling GenUtils
+happy               > [ 3 of 19] Compiling NameSet
+happy               > [ 4 of 19] Compiling ParamRules
+alex                > [17 of 22] Compiling Output
+happy               > [ 5 of 19] Compiling ParseMonad
+happy               > [ 6 of 19] Compiling Lexer
+happy               > [ 7 of 19] Compiling AttrGrammar
+happy               > [ 8 of 19] Compiling AttrGrammarParser
+happy               > [ 9 of 19] Compiling Grammar
+alex                > [18 of 22] Compiling NFA
+alex                > [19 of 22] Compiling Info
+alex                > [20 of 22] Compiling DFAMin
+alex                > [21 of 22] Compiling DFA
+alex                > [22 of 22] Compiling Main
+happy               > [10 of 19] Compiling LALR
+alex                > Linking .stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/build/alex/alex ...
+happy               > [11 of 19] Compiling First
+alex                > copy/register
+alex                > Installing executable alex in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/bin
+happy               > [12 of 19] Compiling Parser
+hashable            > configure
+hashable            > Configuring hashable-1.2.7.0...
+happy               > [13 of 19] Compiling Paths_happy
+hashable            > build
+happy               > [14 of 19] Compiling Info
+hashable            > Preprocessing library for hashable-1.2.7.0..
+hashable            > Building library for hashable-1.2.7.0..
+hashable            > [1 of 4] Compiling Data.Hashable.Class
+happy               > [15 of 19] Compiling PrettyGrammar
+happy               > [16 of 19] Compiling ProduceGLRCode
+hashable            > [2 of 4] Compiling Data.Hashable.Generic
+hashable            > [3 of 4] Compiling Data.Hashable
+hashable            > [4 of 4] Compiling Data.Hashable.Lifted
+happy               > [17 of 19] Compiling Target
+happy               > [18 of 19] Compiling ProduceCode
+hashable            > copy/register
+hashable            > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/hashable-1.2.7.0-2SI038axTEd7AEZJ275kpi
+hashable            > Registering library for hashable-1.2.7.0..
+integer-logarithms  > configure
+integer-logarithms  > Configuring integer-logarithms-1.0.3...
+integer-logarithms  > build
+integer-logarithms  > Preprocessing library for integer-logarithms-1.0.3..
+integer-logarithms  > Building library for integer-logarithms-1.0.3..
+integer-logarithms  > [1 of 4] Compiling GHC.Integer.Logarithms.Compat
+integer-logarithms  > [2 of 4] Compiling Math.NumberTheory.Logarithms
+integer-logarithms  > [3 of 4] Compiling Math.NumberTheory.Powers.Integer
+integer-logarithms  > [4 of 4] Compiling Math.NumberTheory.Powers.Natural
+integer-logarithms  > copy/register
+integer-logarithms  > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/integer-logarithms-1.0.3-4fjS4bKV0939VXcQKK2I7B
+integer-logarithms  > Registering library for integer-logarithms-1.0.3..
+parsec              > configure
+parsec              > Configuring parsec-3.1.14.0...
+parsec              > build
+parsec              > Preprocessing library for parsec-3.1.14.0..
+parsec              > Building library for parsec-3.1.14.0..
+parsec              > [ 1 of 25] Compiling Text.Parsec.Pos
+parsec              > [ 2 of 25] Compiling Text.Parsec.Error
+parsec              > [ 3 of 25] Compiling Text.Parsec.Prim
+happy               > [19 of 19] Compiling Main
+parsec              > [ 4 of 25] Compiling Text.Parsec.Combinator
+happy               > Linking .stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/build/happy/happy ...
+happy               > copy/register
+happy               > Installing executable happy in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/bin
+parsec              > [ 5 of 25] Compiling Text.Parsec.Expr
+prettyprinter       > configure
+prettyprinter       > Configuring prettyprinter-1.2.1.1...
+parsec              > [ 6 of 25] Compiling Text.Parsec.Char
+prettyprinter       > build
+prettyprinter       > Preprocessing library for prettyprinter-1.2.1.1..
+prettyprinter       > Building library for prettyprinter-1.2.1.1..
+parsec              > [ 7 of 25] Compiling Text.Parsec.ByteString.Lazy
+parsec              > [ 8 of 25] Compiling Text.Parsec.ByteString
+parsec              > [ 9 of 25] Compiling Text.Parsec
+prettyprinter       > [ 1 of 14] Compiling Data.Text.Prettyprint.Doc.Render.Util.Panic
+parsec              > [10 of 25] Compiling Text.Parsec.Perm
+prettyprinter       > [ 2 of 14] Compiling Data.Text.Prettyprint.Doc.Internal
+parsec              > [11 of 25] Compiling Text.Parsec.String
+parsec              > [12 of 25] Compiling Text.Parsec.Text
+parsec              > [13 of 25] Compiling Text.Parsec.Text.Lazy
+parsec              > [14 of 25] Compiling Text.Parsec.Token
+parsec              > [15 of 25] Compiling Text.Parsec.Language
+parsec              > [16 of 25] Compiling Text.ParserCombinators.Parsec.Char
+parsec              > [17 of 25] Compiling Text.ParserCombinators.Parsec.Combinator
+parsec              > [18 of 25] Compiling Text.ParserCombinators.Parsec.Error
+parsec              > [19 of 25] Compiling Text.ParserCombinators.Parsec.Language
+parsec              > [20 of 25] Compiling Text.ParserCombinators.Parsec.Perm
+parsec              > [21 of 25] Compiling Text.ParserCombinators.Parsec.Pos
+parsec              > [22 of 25] Compiling Text.ParserCombinators.Parsec.Prim
+parsec              > [23 of 25] Compiling Text.ParserCombinators.Parsec
+parsec              > [24 of 25] Compiling Text.ParserCombinators.Parsec.Expr
+parsec              > [25 of 25] Compiling Text.ParserCombinators.Parsec.Token
+parsec              > copy/register
+parsec              > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/parsec-3.1.14.0-8t8UKeFouAo5hdmomuIjPj
+parsec              > Registering library for parsec-3.1.14.0..
+prettyprinter       > [ 3 of 14] Compiling Data.Text.Prettyprint.Doc.Render.String
+prettyprinter       > [ 4 of 14] Compiling Data.Text.Prettyprint.Doc.Render.ShowS
+prettyprinter       > [ 5 of 14] Compiling Data.Text.Prettyprint.Doc.Internal.Type
+prettyprinter       > [ 6 of 14] Compiling Data.Text.Prettyprint.Doc.Symbols.Ascii
+prettyprinter       > [ 7 of 14] Compiling Data.Text.Prettyprint.Doc
+prettyprinter       > 
+prettyprinter       > /tmp/stack-50c1ff0747a653a0/prettyprinter-1.2.1.1/src/Data/Text/Prettyprint/Doc.hs:290:1: warning: [-Wunused-imports]
+prettyprinter       >     The import of `Data.Semigroup' is redundant
+prettyprinter       >       except perhaps to import instances from `Data.Semigroup'
+prettyprinter       >     To import instances alone, use: import Data.Semigroup()
+prettyprinter       >     |
+prettyprinter       > 290 | import Data.Semigroup
+prettyprinter       >     | ^^^^^^^^^^^^^^^^^^^^^
+prettyprinter       > [ 8 of 14] Compiling Data.Text.Prettyprint.Doc.Render.Util.StackMachine
+prettyprinter       > 
+prettyprinter       > /tmp/stack-50c1ff0747a653a0/prettyprinter-1.2.1.1/src/Data/Text/Prettyprint/Doc/Render/Util/StackMachine.hs:37:1: warning: [-Wunused-imports]
+prettyprinter       >     The import of `Data.Monoid' is redundant
+prettyprinter       >       except perhaps to import instances from `Data.Monoid'
+prettyprinter       >     To import instances alone, use: import Data.Monoid()
+prettyprinter       >    |
+prettyprinter       > 37 | import           Data.Monoid
+prettyprinter       >    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+prettyprinter       > [ 9 of 14] Compiling Data.Text.Prettyprint.Doc.Render.Util.SimpleDocTree
+Cabal               > configure
+Cabal               > Configuring Cabal-2.4.1.0...
+Cabal               > build
+Cabal               > Preprocessing library for Cabal-2.4.1.0..
+Cabal               > Building library for Cabal-2.4.1.0..
+Cabal               > [  1 of 220] Compiling Distribution.Compat.Binary
+Cabal               > [  2 of 220] Compiling Distribution.Compat.Directory
+Cabal               > [  3 of 220] Compiling Distribution.Compat.Exception
+Cabal               > [  4 of 220] Compiling Distribution.Compat.Internal.TempFile
+prettyprinter       > [10 of 14] Compiling Data.Text.Prettyprint.Doc.Render.Tutorials.TreeRenderingTutorial
+prettyprinter       > 
+prettyprinter       > /tmp/stack-50c1ff0747a653a0/prettyprinter-1.2.1.1/src/Data/Text/Prettyprint/Doc/Render/Tutorials/TreeRenderingTutorial.hs:23:1: warning: [-Wunused-imports]
+prettyprinter       >     The import of `Data.Semigroup' is redundant
+prettyprinter       >       except perhaps to import instances from `Data.Semigroup'
+prettyprinter       >     To import instances alone, use: import Data.Semigroup()
+prettyprinter       >    |
+prettyprinter       > 23 | import           Data.Semigroup
+prettyprinter       >    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Cabal               > [  5 of 220] Compiling Distribution.Compat.MonadFail
+Cabal               > [  6 of 220] Compiling Distribution.Compat.Newtype
+Cabal               > [  7 of 220] Compiling Distribution.Compat.Semigroup
+Cabal               > [  8 of 220] Compiling Distribution.Compat.Stack
+Cabal               > [  9 of 220] Compiling Distribution.Compat.Prelude
+prettyprinter       > [11 of 14] Compiling Data.Text.Prettyprint.Doc.Render.Tutorials.StackMachineTutorial
+Cabal               > [ 10 of 220] Compiling Distribution.Compat.SnocList
+Cabal               > [ 11 of 220] Compiling Distribution.Compat.ReadP
+Cabal               > [ 12 of 220] Compiling Distribution.Compat.Prelude.Internal
+Cabal               > [ 13 of 220] Compiling Distribution.Compat.Parsing
+prettyprinter       > [12 of 14] Compiling Data.Text.Prettyprint.Doc.Render.Text
+prettyprinter       > [13 of 14] Compiling Data.Text.Prettyprint.Doc.Symbols.Unicode
+prettyprinter       > [14 of 14] Compiling Data.Text.Prettyprint.Doc.Util
+Cabal               > [ 14 of 220] Compiling Distribution.Compat.Graph
+prettyprinter       > copy/register
+prettyprinter       > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/prettyprinter-1.2.1.1-G1ohLXOgHGIVWiPQmSHwO
+prettyprinter       > Registering library for prettyprinter-1.2.1.1..
+primitive           > configure
+Cabal               > [ 15 of 220] Compiling Distribution.Compat.GetShortPathName
+Cabal               > [ 16 of 220] Compiling Distribution.Compat.DList
+Cabal               > [ 17 of 220] Compiling Distribution.Compat.Lens
+Cabal               > [ 18 of 220] Compiling Distribution.Compat.CopyFile
+primitive           > Configuring primitive-0.6.4.0...
+Cabal               > [ 19 of 220] Compiling Distribution.Compat.CharParsing
+primitive           > build
+primitive           > Preprocessing library for primitive-0.6.4.0..
+primitive           > Building library for primitive-0.6.4.0..
+primitive           > [ 1 of 15] Compiling Control.Monad.Primitive
+primitive           > [ 2 of 15] Compiling Data.Primitive.Internal.Compat
+Cabal               > [ 20 of 220] Compiling Distribution.CabalSpecVersion
+primitive           > [ 3 of 15] Compiling Data.Primitive.Array
+Cabal               > [ 21 of 220] Compiling Distribution.Compat.Environment
+Cabal               > [ 22 of 220] Compiling Distribution.Compat.CreatePipe
+Cabal               > [ 23 of 220] Compiling Distribution.GetOpt
+Cabal               > [ 24 of 220] Compiling Distribution.Lex
+Cabal               > [ 25 of 220] Compiling Distribution.PackageDescription.Quirks
+primitive           > [ 4 of 15] Compiling Data.Primitive.MVar
+primitive           > [ 5 of 15] Compiling Data.Primitive.MachDeps
+primitive           > [ 6 of 15] Compiling Data.Primitive.Internal.Operations
+Cabal               > [ 26 of 220] Compiling Distribution.PackageDescription.Utils
+Cabal               > [ 27 of 220] Compiling Distribution.Parsec.Common
+primitive           > [ 7 of 15] Compiling Data.Primitive.MutVar
+primitive           > [ 8 of 15] Compiling Data.Primitive.SmallArray
+Cabal               > [ 28 of 220] Compiling Distribution.Parsec.Field
+primitive           > [ 9 of 15] Compiling Data.Primitive.Types
+Cabal               > [ 29 of 220] Compiling Distribution.Parsec.LexerMonad
+Cabal               > [ 30 of 220] Compiling Distribution.Parsec.Lexer
+Cabal               > [ 31 of 220] Compiling Distribution.Parsec.Parser
+primitive           > [10 of 15] Compiling Data.Primitive.ByteArray
+Cabal               > [ 32 of 220] Compiling Distribution.Pretty
+primitive           > [11 of 15] Compiling Data.Primitive.PrimArray
+Cabal               > [ 33 of 220] Compiling Distribution.SPDX.LicenseListVersion
+Cabal               > [ 34 of 220] Compiling Distribution.Simple.CCompiler
+Cabal               > [ 35 of 220] Compiling Distribution.Simple.Flag
+Cabal               > [ 36 of 220] Compiling Distribution.Simple.PreProcess.Unlit
+Cabal               > [ 37 of 220] Compiling Distribution.Simple.Program.Internal
+Cabal               > [ 38 of 220] Compiling Distribution.TestSuite
+Cabal               > [ 39 of 220] Compiling Distribution.Types.Condition
+primitive           > [12 of 15] Compiling Data.Primitive.Ptr
+primitive           > [13 of 15] Compiling Data.Primitive.Addr
+primitive           > [14 of 15] Compiling Data.Primitive.UnliftedArray
+Cabal               > [ 40 of 220] Compiling Distribution.Types.CondTree
+primitive           > [15 of 15] Compiling Data.Primitive
+primitive           > copy/register
+primitive           > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/primitive-0.6.4.0-ILgywxtLpvnAOlEISPpP5b
+primitive           > Registering library for primitive-0.6.4.0..
+random              > configure
+random              > Warning: random.cabal:15:2: Tabs used as indentation at 15:2, 16:2, 17:2
+Cabal               > [ 41 of 220] Compiling Distribution.Utils.Base62
+Cabal               > [ 42 of 220] Compiling Distribution.Utils.IOData
+Cabal               > [ 43 of 220] Compiling Distribution.Utils.MapAccum
+Cabal               > [ 44 of 220] Compiling Distribution.Utils.Progress
+random              > Configuring random-1.1...
+Cabal               > [ 45 of 220] Compiling Distribution.Utils.String
+random              > build
+Cabal               > [ 46 of 220] Compiling Distribution.Utils.ShortText
+random              > Preprocessing library for random-1.1..
+random              > Building library for random-1.1..
+random              > [1 of 1] Compiling System.Random
+Cabal               > [ 47 of 220] Compiling Distribution.Utils.Generic
+random              > 
+random              > /tmp/stack-50c1ff0747a653a0/random-1.1/System/Random.hs:43:1: warning: [-Wtabs]
+random              >     Tab character found here, and in 74 further locations.
+random              >     Please use spaces instead.
+random              >    |
+random              > 43 |         (
+random              >    | ^^^^^^^^
+Cabal               > [ 48 of 220] Compiling Distribution.Parsec.FieldLineStream
+Cabal               > [ 49 of 220] Compiling Distribution.Parsec.Class
+Cabal               > [ 50 of 220] Compiling Distribution.Text
+Cabal               > [ 51 of 220] Compiling Distribution.Types.Version
+Cabal               > [ 52 of 220] Compiling Distribution.Types.VersionRange
+random              > copy/register
+random              > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/random-1.1-3ypV4EIycgb35PKjTYYr5q
+random              > Registering library for random-1.1..
+scientific          > configure
+scientific          > Configuring scientific-0.3.6.2...
+scientific          > build
+scientific          > Preprocessing library for scientific-0.3.6.2..
+scientific          > Building library for scientific-0.3.6.2..
+scientific          > [1 of 5] Compiling GHC.Integer.Compat
+scientific          > [2 of 5] Compiling Utils
+scientific          > [3 of 5] Compiling Data.Scientific
+Cabal               > [ 53 of 220] Compiling Distribution.Types.VersionInterval
+Cabal               > [ 54 of 220] Compiling Distribution.Types.SourceRepo
+scientific          > [4 of 5] Compiling Data.Text.Lazy.Builder.Scientific
+Cabal               > [ 55 of 220] Compiling Distribution.Types.SourceRepo.Lens
+Cabal               > [ 56 of 220] Compiling Distribution.Types.PkgconfigName
+scientific          > [5 of 5] Compiling Data.ByteString.Builder.Scientific
+Cabal               > [ 57 of 220] Compiling Distribution.Types.ForeignLibType
+Cabal               > [ 58 of 220] Compiling Distribution.Types.ForeignLibOption
+Cabal               > [ 59 of 220] Compiling Distribution.Types.ExecutableScope
+scientific          > copy/register
+scientific          > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/scientific-0.3.6.2-BboXwnuKby4BtCVtfss4TP
+scientific          > Registering library for scientific-0.3.6.2..
+Cabal               > [ 60 of 220] Compiling Distribution.Types.ComponentId
+Cabal               > [ 61 of 220] Compiling Distribution.Types.BuildType
+attoparsec          > configure
+Cabal               > [ 62 of 220] Compiling Distribution.Types.AbiHash
+attoparsec          > Configuring attoparsec-0.13.2.3...
+Cabal               > [ 63 of 220] Compiling Distribution.System
+attoparsec          > build
+attoparsec          > Preprocessing library for attoparsec-0.13.2.3..
+attoparsec          > Building library for attoparsec-0.13.2.3..
+attoparsec          > [ 1 of 21] Compiling Data.Attoparsec.ByteString.FastSet
+attoparsec          > [ 2 of 21] Compiling Data.Attoparsec.Internal.Fhthagn
+attoparsec          > [ 3 of 21] Compiling Data.Attoparsec.ByteString.Buffer
+attoparsec          > [ 4 of 21] Compiling Data.Attoparsec.Number
+attoparsec          > [ 5 of 21] Compiling Data.Attoparsec.Text.Buffer
+attoparsec          > [ 6 of 21] Compiling Data.Attoparsec.Internal.Types
+attoparsec          > [ 7 of 21] Compiling Data.Attoparsec.Internal
+attoparsec          > [ 8 of 21] Compiling Data.Attoparsec.Text.FastSet
+attoparsec          > [ 9 of 21] Compiling Data.Attoparsec.Types
+attoparsec          > [10 of 21] Compiling Data.Attoparsec.Zepto
+Cabal               > [ 64 of 220] Compiling Distribution.SPDX.LicenseReference
+attoparsec          > [11 of 21] Compiling Data.Attoparsec.Combinator
+Cabal               > [ 65 of 220] Compiling Distribution.SPDX.LicenseId
+attoparsec          > [12 of 21] Compiling Data.Attoparsec.Text.Internal
+attoparsec          > [13 of 21] Compiling Data.Attoparsec.Text
+attoparsec          > [14 of 21] Compiling Data.Attoparsec.Text.Lazy
+attoparsec          > [15 of 21] Compiling Data.Attoparsec.ByteString.Internal
+attoparsec          > [16 of 21] Compiling Data.Attoparsec.ByteString
+attoparsec          > [17 of 21] Compiling Data.Attoparsec.ByteString.Lazy
+attoparsec          > [18 of 21] Compiling Data.Attoparsec.Lazy
+attoparsec          > [19 of 21] Compiling Data.Attoparsec.ByteString.Char8
+attoparsec          > [20 of 21] Compiling Data.Attoparsec.Char8
+attoparsec          > [21 of 21] Compiling Data.Attoparsec
+attoparsec          > copy/register
+attoparsec          > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/attoparsec-0.13.2.3-GA4ycFABWuC8tgunM2kJRL
+attoparsec          > Registering library for attoparsec-0.13.2.3..
+split               > configure
+Cabal               > [ 66 of 220] Compiling Distribution.SPDX.LicenseExceptionId
+split               > Configuring split-0.2.3.3...
+split               > build
+split               > Preprocessing library for split-0.2.3.3..
+split               > Building library for split-0.2.3.3..
+split               > [1 of 2] Compiling Data.List.Split.Internals
+split               > [2 of 2] Compiling Data.List.Split
+split               > copy/register
+split               > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/split-0.2.3.3-6n1iQ0JLFvkeXvJXsAqQc
+Cabal               > [ 67 of 220] Compiling Distribution.SPDX.LicenseExpression
+split               > Registering library for split-0.2.3.3..
+syb                 > configure
+syb                 > Configuring syb-0.7.1...
+syb                 > build
+syb                 > Preprocessing library for syb-0.7.1..
+syb                 > Building library for syb-0.7.1..
+syb                 > [ 1 of 16] Compiling Data.Generics.Aliases
+syb                 > [ 2 of 16] Compiling Data.Generics.Basics
+syb                 > [ 3 of 16] Compiling Data.Generics.Builders
+syb                 > [ 4 of 16] Compiling Data.Generics.Instances
+Cabal               > [ 68 of 220] Compiling Distribution.SPDX.License
+Cabal               > [ 69 of 220] Compiling Distribution.SPDX
+Cabal               > [ 70 of 220] Compiling Distribution.ReadE
+Cabal               > [ 71 of 220] Compiling Distribution.ModuleName
+syb                 > [ 5 of 16] Compiling Data.Generics.Schemes
+syb                 > [ 6 of 16] Compiling Data.Generics.Text
+syb                 > [ 7 of 16] Compiling Data.Generics.Twins
+Cabal               > [ 72 of 220] Compiling Distribution.Types.ModuleRenaming
+syb                 > [ 8 of 16] Compiling Data.Generics
+syb                 > [ 9 of 16] Compiling Generics.SYB
+syb                 > [10 of 16] Compiling Generics.SYB.Aliases
+syb                 > [11 of 16] Compiling Generics.SYB.Basics
+syb                 > [12 of 16] Compiling Generics.SYB.Builders
+syb                 > [13 of 16] Compiling Generics.SYB.Instances
+syb                 > [14 of 16] Compiling Generics.SYB.Schemes
+syb                 > [15 of 16] Compiling Generics.SYB.Text
+syb                 > [16 of 16] Compiling Generics.SYB.Twins
+syb                 > copy/register
+syb                 > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/syb-0.7.1-1gO4OjQOULM8usUjWwwEyW
+syb                 > Registering library for syb-0.7.1..
+Cabal               > [ 73 of 220] Compiling Distribution.Types.IncludeRenaming
+language-c          > configure
+Cabal               > [ 74 of 220] Compiling Distribution.FieldGrammar.Class
+Cabal               > [ 75 of 220] Compiling Distribution.Utils.UnionFind
+language-c          > Configuring language-c-0.8.3...
+Cabal               > [ 76 of 220] Compiling Distribution.Verbosity
+language-c          > build
+language-c          > Preprocessing library for language-c-0.8.3..
+Cabal               > [ 77 of 220] Compiling Distribution.Version
+Cabal               > [ 78 of 220] Compiling Distribution.Types.TestType
+language-c          > Building library for language-c-0.8.3..
+Cabal               > [ 79 of 220] Compiling Distribution.Types.TestSuiteInterface
+language-c          > [ 1 of 39] Compiling Language.C.Analysis.NameSpaceMap
+language-c          > [ 2 of 39] Compiling Language.C.Data.InputStream
+language-c          > [ 3 of 39] Compiling Language.C.Data.Name
+Cabal               > [ 80 of 220] Compiling Distribution.Types.PkgconfigDependency
+language-c          > [ 4 of 39] Compiling Language.C.Data.Position
+Cabal               > [ 81 of 220] Compiling Distribution.Types.BenchmarkType
+Cabal               > [ 82 of 220] Compiling Distribution.Types.BenchmarkInterface
+language-c          > [ 5 of 39] Compiling Language.C.Data.Node
+Cabal               > [ 83 of 220] Compiling Distribution.License
+language-c          > [ 6 of 39] Compiling Language.C.Data.Ident
+language-c          > [ 7 of 39] Compiling Language.C.Data.Error
+language-c          > [ 8 of 39] Compiling Language.C.Data
+language-c          > [ 9 of 39] Compiling Language.C.Data.RList
+language-c          > [10 of 39] Compiling Language.C.Parser.Builtin
+language-c          > [11 of 39] Compiling Language.C.Syntax.Constants
+Cabal               > [ 84 of 220] Compiling Language.Haskell.Extension
+language-c          > [12 of 39] Compiling Language.C.Parser.Tokens
+language-c          > [13 of 39] Compiling Language.C.Parser.ParserMonad
+language-c          > [14 of 39] Compiling Language.C.Parser.Lexer
+language-c          > [15 of 39] Compiling Language.C.Syntax.Ops
+language-c          > [16 of 39] Compiling Language.C.Syntax.AST
+Cabal               > [ 85 of 220] Compiling Distribution.Compiler
+Cabal               > [ 86 of 220] Compiling Distribution.Parsec.Newtypes
+Cabal               > [ 87 of 220] Compiling Distribution.ParseUtils
+Cabal               > [ 88 of 220] Compiling Distribution.Types.PackageName
+Cabal               > [ 89 of 220] Compiling Distribution.Types.UnqualComponentName
+Cabal               > [ 90 of 220] Compiling Distribution.Types.ComponentName
+Cabal               > [ 91 of 220] Compiling Distribution.Types.PackageId
+Cabal               > [ 92 of 220] Compiling Distribution.Types.UnitId
+Cabal               > [ 93 of 220] Compiling Distribution.Types.Module
+Cabal               > [ 94 of 220] Compiling Distribution.Backpack
+Cabal               > [ 95 of 220] Compiling Distribution.Backpack.ModSubst
+Cabal               > [ 96 of 220] Compiling Distribution.Backpack.FullUnitId
+Cabal               > [ 97 of 220] Compiling Distribution.Types.PackageId.Lens
+Cabal               > [ 98 of 220] Compiling Distribution.Types.ModuleReexport
+Cabal               > [ 99 of 220] Compiling Distribution.Types.Mixin
+Cabal               > [100 of 220] Compiling Distribution.Types.ExeDependency
+Cabal               > [101 of 220] Compiling Distribution.Types.Dependency
+Cabal               > [102 of 220] Compiling Distribution.Types.SetupBuildInfo
+Cabal               > [103 of 220] Compiling Distribution.Types.SetupBuildInfo.Lens
+Cabal               > [104 of 220] Compiling Distribution.Types.DependencyMap
+Cabal               > [105 of 220] Compiling Distribution.Backpack.ModuleScope
+Cabal               > [106 of 220] Compiling Distribution.Types.MungedPackageName
+Cabal               > [107 of 220] Compiling Distribution.Types.MungedPackageId
+Cabal               > [108 of 220] Compiling Distribution.Package
+Cabal               > [109 of 220] Compiling Distribution.Types.AnnotatedId
+Cabal               > [110 of 220] Compiling Distribution.Types.ComponentInclude
+Cabal               > [111 of 220] Compiling Distribution.Types.AbiDependency
+Cabal               > [112 of 220] Compiling Distribution.Simple.InstallDirs
+Cabal               > [113 of 220] Compiling Distribution.Types.LegacyExeDependency
+Cabal               > [114 of 220] Compiling Distribution.Types.BuildInfo
+language-c          > [17 of 39] Compiling Language.C.Syntax
+language-c          > [18 of 39] Compiling Language.C.Pretty
+language-c          > [19 of 39] Compiling Language.C.Parser.Parser
+Cabal               > [115 of 220] Compiling Distribution.Types.HookedBuildInfo
+Cabal               > [116 of 220] Compiling Distribution.Types.BuildInfo.Lens
+Cabal               > [117 of 220] Compiling Distribution.Types.TestSuite
+Cabal               > [118 of 220] Compiling Distribution.Types.TestSuite.Lens
+Cabal               > [119 of 220] Compiling Distribution.Types.Library
+Cabal               > [120 of 220] Compiling Distribution.Types.Library.Lens
+Cabal               > [121 of 220] Compiling Distribution.Types.ForeignLib
+Cabal               > [122 of 220] Compiling Distribution.Types.ForeignLib.Lens
+Cabal               > [123 of 220] Compiling Distribution.Types.Executable
+Cabal               > [124 of 220] Compiling Distribution.Types.Executable.Lens
+Cabal               > [125 of 220] Compiling Distribution.Types.Benchmark
+Cabal               > [126 of 220] Compiling Distribution.Types.Component
+language-c          > [20 of 39] Compiling Language.C.Parser
+language-c          > [21 of 39] Compiling Language.C.Analysis.SemRep
+Cabal               > [127 of 220] Compiling Distribution.Types.ComponentRequestedSpec
+Cabal               > [128 of 220] Compiling Distribution.Types.PackageDescription
+Cabal               > [129 of 220] Compiling Distribution.Types.GenericPackageDescription
+language-c          > [22 of 39] Compiling Language.C.Analysis.TypeConversions
+language-c          > [23 of 39] Compiling Language.C.Analysis.SemError
+language-c          > [24 of 39] Compiling Language.C.Analysis.DefTable
+language-c          > [25 of 39] Compiling Language.C.Analysis.TypeUtils
+language-c          > [26 of 39] Compiling Language.C.Analysis.Builtins
+language-c          > [27 of 39] Compiling Language.C.Analysis.TravMonad
+Cabal               > [130 of 220] Compiling Distribution.Types.GenericPackageDescription.Lens
+Cabal               > [131 of 220] Compiling Distribution.Types.Benchmark.Lens
+Cabal               > [132 of 220] Compiling Distribution.Types.PackageDescription.Lens
+language-c          > [28 of 39] Compiling Language.C.Analysis.Export
+Cabal               > [133 of 220] Compiling Distribution.Types.Lens
+Cabal               > [134 of 220] Compiling Distribution.PackageDescription
+Cabal               > [135 of 220] Compiling Distribution.Simple.BuildToolDepends
+language-c          > [29 of 39] Compiling Language.C.Analysis.Debug
+Cabal               > [136 of 220] Compiling Distribution.Types.ExposedModule
+Cabal               > [137 of 220] Compiling Distribution.Types.InstalledPackageInfo
+language-c          > [30 of 39] Compiling Language.C.Analysis.AstAnalysis[boot]
+language-c          > [31 of 39] Compiling Language.C.Analysis.DeclAnalysis
+language-c          > [32 of 39] Compiling Language.C.Analysis.ConstEval
+language-c          > [33 of 39] Compiling Language.C.Analysis.TypeCheck
+Cabal               > [138 of 220] Compiling Distribution.Types.InstalledPackageInfo.Lens
+Cabal               > [139 of 220] Compiling Distribution.PrettyUtils
+Cabal               > [140 of 220] Compiling Paths_Cabal
+Cabal               > [141 of 220] Compiling Distribution.Simple.Utils
+language-c          > [34 of 39] Compiling Language.C.Syntax.Utils
+language-c          > [35 of 39] Compiling Language.C.Analysis.AstAnalysis
+Cabal               > [142 of 220] Compiling Distribution.Utils.NubList
+Cabal               > [143 of 220] Compiling Distribution.Utils.LogProgress
+Cabal               > [144 of 220] Compiling Distribution.Simple.Program.ResponseFile
+Cabal               > [145 of 220] Compiling Distribution.Simple.Program.Find
+language-c          > [36 of 39] Compiling Language.C.Analysis
+Cabal               > [146 of 220] Compiling Distribution.Simple.Program.Types
+language-c          > [37 of 39] Compiling Language.C.System.Preprocess
+language-c          > [38 of 39] Compiling Language.C.System.GCC
+language-c          > [39 of 39] Compiling Language.C
+language-c          > copy/register
+language-c          > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/language-c-0.8.3-Eg2QQBsNMMm7RvA5CN6tdu
+Cabal               > [147 of 220] Compiling Distribution.Simple.Program.Run
+language-c          > Registering library for language-c-0.8.3..
+Cabal               > [148 of 220] Compiling Distribution.Simple.Program.Script
+Cabal               > [149 of 220] Compiling Distribution.Simple.Program.Hpc
+Cabal               > [150 of 220] Compiling Distribution.Simple.Glob
+c2hs                > configure
+Cabal               > [151 of 220] Compiling Distribution.Simple.Compiler
+c2hs                > Configuring c2hs-0.28.6...
+c2hs                > build
+c2hs                > Preprocessing executable 'c2hs' for c2hs-0.28.6..
+c2hs                > Building executable 'c2hs' for c2hs-0.28.6..
+c2hs                > 
+c2hs                > <no location info>: warning: [-Wmissing-home-modules]
+c2hs                >     These modules are needed for compilation but not listed in your .cabal file's other-modules: 
+c2hs                >         Paths_c2hs
+c2hs                > [ 1 of 26] Compiling C2HS.C.Info
+c2hs                > [ 2 of 26] Compiling C2HS.Config
+c2hs                > [ 3 of 26] Compiling C2HS.Switches
+c2hs                > [ 4 of 26] Compiling Control.StateTrans
+c2hs                > 
+c2hs                > /tmp/stack-50c1ff0747a653a0/c2hs-0.28.6/src/Control/StateTrans.hs:80:1: warning: [-Wdodgy-imports]
+c2hs                >     Module `Prelude' does not export `catch'
+c2hs                >    |
+c2hs                > 80 | import Prelude hiding (catch)
+c2hs                >    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+c2hs                > [ 5 of 26] Compiling Data.Errors
+c2hs                > [ 6 of 26] Compiling Data.Attributes
+c2hs                > [ 7 of 26] Compiling Control.StateBase
+c2hs                > [ 8 of 26] Compiling Data.NameSpaces
+c2hs                > [ 9 of 26] Compiling C2HS.C.Attrs
+c2hs                > [10 of 26] Compiling C2HS.C.Builtin
+c2hs                > [11 of 26] Compiling Paths_c2hs
+c2hs                > [12 of 26] Compiling C2HS.Version
+c2hs                > [13 of 26] Compiling System.CIO
+c2hs                > [14 of 26] Compiling Control.State
+Cabal               > [152 of 220] Compiling Distribution.Simple.GHC.ImplInfo
+Cabal               > [153 of 220] Compiling Distribution.Simple.Program.GHC
+c2hs                > [15 of 26] Compiling C2HS.State
+c2hs                > [16 of 26] Compiling C2HS.C.Trav
+c2hs                > [17 of 26] Compiling C2HS.C.Names
+c2hs                > [18 of 26] Compiling C2HS.C
+c2hs                > [19 of 26] Compiling Text.Lexers
+c2hs                > [20 of 26] Compiling C2HS.CHS.Lexer
+c2hs                > [21 of 26] Compiling C2HS.CHS
+Cabal               > [154 of 220] Compiling Distribution.Simple.Program.Builtin
+Cabal               > [155 of 220] Compiling Distribution.Simple.Program.Db
+Cabal               > [156 of 220] Compiling Distribution.Simple.Program
+Cabal               > [157 of 220] Compiling Distribution.Simple.Program.Strip
+Cabal               > [158 of 220] Compiling Distribution.Simple.Command
+Cabal               > [159 of 220] Compiling Distribution.Simple.Setup
+c2hs                > [22 of 26] Compiling C2HS.Gen.Monad
+c2hs                > [23 of 26] Compiling C2HS.Gen.Wrapper
+c2hs                > [24 of 26] Compiling C2HS.Gen.Header
+c2hs                > [25 of 26] Compiling C2HS.Gen.Bind
+c2hs                > [26 of 26] Compiling Main
+c2hs                > 
+c2hs                > <no location info>: warning: [-Wmissing-home-modules]
+c2hs                >     These modules are needed for compilation but not listed in your .cabal file's other-modules: 
+c2hs                >         Paths_c2hs
+c2hs                > Linking .stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/build/c2hs/c2hs ...
+c2hs                > copy/register
+c2hs                > Installing executable c2hs in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/bin
+set-extra           > configure
+set-extra           > Configuring set-extra-1.4.1...
+set-extra           > build
+set-extra           > Preprocessing library for set-extra-1.4.1..
+set-extra           > Building library for set-extra-1.4.1..
+set-extra           > [1 of 2] Compiling Data.Set.ExtraG
+set-extra           > [2 of 2] Compiling Data.Set.Extra
+set-extra           > 
+set-extra           > /tmp/stack-50c1ff0747a653a0/set-extra-1.4.1/Data/Set/Extra.hs:22:7: warning: [-Wduplicate-exports]
+set-extra           >     `cartesianProduct' is exported by `cartesianProduct' and `module Set'
+set-extra           >    |
+set-extra           > 22 |     , cartesianProduct
+set-extra           >    |       ^^^^^^^^^^^^^^^^
+set-extra           > copy/register
+set-extra           > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/set-extra-1.4.1-JTcRbYmg96uBcrJGRuRTWh
+set-extra           > Registering library for set-extra-1.4.1..
+transformers-compat > configure
+transformers-compat > Configuring transformers-compat-0.6.5...
+transformers-compat > build
+transformers-compat > Preprocessing library for transformers-compat-0.6.5..
+transformers-compat > Building library for transformers-compat-0.6.5..
+transformers-compat > [1 of 4] Compiling Control.Monad.Trans.Instances
+transformers-compat > [2 of 4] Compiling Data.Functor.Classes.Generic.Internal
+Cabal               > [160 of 220] Compiling Distribution.Parsec.ParseResult
+Cabal               > [161 of 220] Compiling Distribution.Parsec.ConfVar
+transformers-compat > [3 of 4] Compiling Data.Functor.Classes.Generic
+transformers-compat > [4 of 4] Compiling Paths_transformers_compat
+transformers-compat > copy/register
+transformers-compat > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/transformers-compat-0.6.5-9e4biiR1CNSADVloF4o7Bd
+transformers-compat > Registering library for transformers-compat-0.6.5..
+Cabal               > [162 of 220] Compiling Distribution.PackageDescription.Configuration
+exceptions          > configure
+exceptions          > Configuring exceptions-0.10.3...
+exceptions          > build
+exceptions          > Preprocessing library for exceptions-0.10.3..
+exceptions          > Building library for exceptions-0.10.3..
+exceptions          > [1 of 2] Compiling Control.Monad.Catch
+Cabal               > [163 of 220] Compiling Distribution.Make
+Cabal               > [164 of 220] Compiling Distribution.FieldGrammar.Pretty
+Cabal               > [165 of 220] Compiling Distribution.FieldGrammar.Parsec
+exceptions          > [2 of 2] Compiling Control.Monad.Catch.Pure
+Cabal               > [166 of 220] Compiling Distribution.FieldGrammar
+Cabal               > [167 of 220] Compiling Distribution.PackageDescription.FieldGrammar
+exceptions          > copy/register
+exceptions          > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/exceptions-0.10.3-E9jnqBFMcMW6cBEyBoWxPi
+exceptions          > Registering library for exceptions-0.10.3..
+temporary           > configure
+temporary           > Configuring temporary-1.3...
+temporary           > build
+temporary           > Preprocessing library for temporary-1.3..
+temporary           > Building library for temporary-1.3..
+temporary           > [1 of 1] Compiling System.IO.Temp
+temporary           > copy/register
+temporary           > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/temporary-1.3-D5m7D56K5ufHMiVDJGp2II
+temporary           > Registering library for temporary-1.3..
+boolector           > configure
+boolector           > Configuring boolector-0.0.0.11...
+boolector           > build
+boolector           > Preprocessing library for boolector-0.0.0.11..
+boolector           > Building library for boolector-0.0.0.11..
+boolector           > [1 of 2] Compiling Boolector.Foreign
+boolector           > [2 of 2] Compiling Boolector
+Cabal               > [168 of 220] Compiling Distribution.PackageDescription.PrettyPrint
+Cabal               > [169 of 220] Compiling Distribution.PackageDescription.Parsec
+boolector           > copy/register
+boolector           > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/boolector-0.0.0.11-5Hnp6rR51D4LO6YxIB64Bw
+boolector           > Registering library for boolector-0.0.0.11..
+unix-compat         > configure
+unix-compat         > Configuring unix-compat-0.5.2...
+unix-compat         > build
+unix-compat         > Preprocessing library for unix-compat-0.5.2..
+unix-compat         > Building library for unix-compat-0.5.2..
+unix-compat         > [1 of 8] Compiling System.PosixCompat.Files
+unix-compat         > [2 of 8] Compiling System.PosixCompat.Temp
+unix-compat         > [3 of 8] Compiling System.PosixCompat.Time
+unix-compat         > [4 of 8] Compiling System.PosixCompat.Types
+unix-compat         > [5 of 8] Compiling System.PosixCompat.Extensions
+unix-compat         > [6 of 8] Compiling System.PosixCompat.Unistd
+unix-compat         > [7 of 8] Compiling System.PosixCompat.User
+unix-compat         > [8 of 8] Compiling System.PosixCompat
+unix-compat         > copy/register
+unix-compat         > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/unix-compat-0.5.2-5CtkYVRMw4V15TQn19NMXa
+unix-compat         > Registering library for unix-compat-0.5.2..
+filemanip           > configure
+filemanip           > Configuring filemanip-0.3.6.3...
+filemanip           > build
+filemanip           > Preprocessing library for filemanip-0.3.6.3..
+filemanip           > Building library for filemanip-0.3.6.3..
+filemanip           > [1 of 4] Compiling System.FilePath.GlobPattern
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/GlobPattern.hs:149:22: warning: [-Wname-shadowing]
+filemanip           >     This binding for `g' shadows the existing binding
+filemanip           >       bound at System/FilePath/GlobPattern.hs:148:24
+filemanip           >     |
+filemanip           > 149 |     where matchGroup g = matchTerms (MatchLiteral g : ts) cs
+filemanip           >     |                      ^
+filemanip           > [2 of 4] Compiling System.FilePath.Glob
+Cabal               > [170 of 220] Compiling Distribution.FieldGrammar.FieldDescrs
+filemanip           > [3 of 4] Compiling System.FilePath.Find
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:227:20: warning: [-Wname-shadowing]
+filemanip           >     This binding for `depth' shadows the existing binding
+filemanip           >       defined at System/FilePath/Find.hs:195:1
+filemanip           >     |
+filemanip           > 227 |   where visit path depth st =
+filemanip           >     |                    ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:231:9: warning: [-Wname-shadowing]
+filemanip           >     This binding for `traverse' shadows the existing binding
+filemanip           >       imported from `Prelude' at System/FilePath/Find.hs:39:8-27
+filemanip           >       (and originally defined in `Data.Traversable')
+filemanip           >     |
+filemanip           > 231 |         traverse dir depth dirSt = do
+filemanip           >     |         ^^^^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:231:22: warning: [-Wname-shadowing]
+filemanip           >     This binding for `depth' shadows the existing binding
+filemanip           >       defined at System/FilePath/Find.hs:195:1
+filemanip           >     |
+filemanip           > 231 |         traverse dir depth dirSt = do
+filemanip           >     |                      ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:238:25: warning: [-Wname-shadowing]
+filemanip           >     This binding for `depth' shadows the existing binding
+filemanip           >       defined at System/FilePath/Find.hs:195:1
+filemanip           >     |
+filemanip           > 238 |         filterPath path depth st result =
+filemanip           >     |                         ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:274:15: warning: [-Wname-shadowing]
+filemanip           >     This binding for `state' shadows the existing binding
+filemanip           >       bound at System/FilePath/Find.hs:271:38
+filemanip           >     |
+filemanip           > 274 |   where visit state path depth st =
+filemanip           >     |               ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:274:21: warning: [-Wname-shadowing]
+filemanip           >     This binding for `path' shadows the existing binding
+filemanip           >       bound at System/FilePath/Find.hs:271:44
+filemanip           >     |
+filemanip           > 274 |   where visit state path depth st =
+filemanip           >     |                     ^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:274:26: warning: [-Wname-shadowing]
+filemanip           >     This binding for `depth' shadows the existing binding
+filemanip           >       defined at System/FilePath/Find.hs:195:1
+filemanip           >     |
+filemanip           > 274 |   where visit state path depth st =
+filemanip           >     |                          ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:279:9: warning: [-Wname-shadowing]
+filemanip           >     This binding for `traverse' shadows the existing binding
+filemanip           >       imported from `Prelude' at System/FilePath/Find.hs:39:8-27
+filemanip           >       (and originally defined in `Data.Traversable')
+filemanip           >     |
+filemanip           > 279 |         traverse state dir depth dirSt = handle (errHandler dir state) $
+filemanip           >     |         ^^^^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:279:18: warning: [-Wname-shadowing]
+filemanip           >     This binding for `state' shadows the existing binding
+filemanip           >       bound at System/FilePath/Find.hs:271:38
+filemanip           >     |
+filemanip           > 279 |         traverse state dir depth dirSt = handle (errHandler dir state) $
+filemanip           >     |                  ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:279:28: warning: [-Wname-shadowing]
+filemanip           >     This binding for `depth' shadows the existing binding
+filemanip           >       defined at System/FilePath/Find.hs:195:1
+filemanip           >     |
+filemanip           > 279 |         traverse state dir depth dirSt = handle (errHandler dir state) $
+filemanip           >     |                            ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:282:53: warning: [-Wname-shadowing]
+filemanip           >     This binding for `state' shadows the existing binding
+filemanip           >       bound at System/FilePath/Find.hs:279:18
+filemanip           >     |
+filemanip           > 282 |                 in state' `seq` flip foldM state' (\state name ->
+filemanip           >     |                                                     ^^^^^
+filemanip           > 
+filemanip           > /tmp/stack-50c1ff0747a653a0/filemanip-0.3.6.3/System/FilePath/Find.hs:284:25: warning: [-Wname-shadowing]
+filemanip           >     This binding for `path' shadows the existing binding
+filemanip           >       bound at System/FilePath/Find.hs:271:44
+filemanip           >     |
+filemanip           > 284 |                     let path = dir </> name
+filemanip           >     |                         ^^^^
+Cabal               > [171 of 220] Compiling Distribution.Types.InstalledPackageInfo.FieldGrammar
+filemanip           > [4 of 4] Compiling System.FilePath.Manip
+filemanip           > copy/register
+filemanip           > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/filemanip-0.3.6.3-Is8F4wDYK5wIAlQ82islNe
+filemanip           > Registering library for filemanip-0.3.6.3..
+unordered-containers> configure
+unordered-containers> Configuring unordered-containers-0.2.10.0...
+unordered-containers> build
+unordered-containers> Preprocessing library for unordered-containers-0.2.10.0..
+unordered-containers> Building library for unordered-containers-0.2.10.0..
+unordered-containers> [ 1 of 10] Compiling Data.HashMap.List
+unordered-containers> [ 2 of 10] Compiling Data.HashMap.Unsafe
+unordered-containers> [ 3 of 10] Compiling Data.HashMap.Array
+unordered-containers> [ 4 of 10] Compiling Data.HashMap.UnsafeShift
+unordered-containers> [ 5 of 10] Compiling Data.HashMap.Base
+Cabal               > [172 of 220] Compiling Distribution.InstalledPackageInfo
+Cabal               > [173 of 220] Compiling Distribution.Types.ComponentLocalBuildInfo
+Cabal               > [174 of 220] Compiling Distribution.Types.TargetInfo
+Cabal               > [175 of 220] Compiling Distribution.Simple.Program.HcPkg
+Cabal               > [176 of 220] Compiling Distribution.Simple.PackageIndex
+Cabal               > [177 of 220] Compiling Distribution.Types.LocalBuildInfo
+unordered-containers> [ 6 of 10] Compiling Data.HashMap.Strict.Base
+unordered-containers> [ 7 of 10] Compiling Data.HashSet.Base
+Cabal               > [178 of 220] Compiling Distribution.Simple.LocalBuildInfo
+Cabal               > [179 of 220] Compiling Distribution.Simple.Test.Log
+Cabal               > [180 of 220] Compiling Distribution.Simple.Program.Ld
+unordered-containers> [ 8 of 10] Compiling Data.HashSet
+unordered-containers> [ 9 of 10] Compiling Data.HashMap.Strict
+unordered-containers> [10 of 10] Compiling Data.HashMap.Lazy
+Cabal               > [181 of 220] Compiling Distribution.Simple.Program.Ar
+unordered-containers> copy/register
+Cabal               > [182 of 220] Compiling Distribution.Simple.Hpc
+unordered-containers> Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/unordered-containers-0.2.10.0-LgoTL3wbBEY5bZIDJiyxW4
+unordered-containers> Registering library for unordered-containers-0.2.10.0..
+llvm-hs-pure        > configure
+Cabal               > [183 of 220] Compiling Distribution.Simple.BuildTarget
+llvm-hs-pure        > Configuring llvm-hs-pure-9.0.0...
+llvm-hs-pure        > build
+llvm-hs-pure        > Preprocessing library for llvm-hs-pure-9.0.0..
+llvm-hs-pure        > Building library for llvm-hs-pure-9.0.0..
+llvm-hs-pure        > [ 1 of 32] Compiling LLVM.Prelude
+llvm-hs-pure        > [ 2 of 32] Compiling LLVM.IRBuilder.Internal.SnocList
+llvm-hs-pure        > [ 3 of 32] Compiling LLVM.AST.Visibility
+llvm-hs-pure        > [ 4 of 32] Compiling LLVM.AST.ThreadLocalStorage
+llvm-hs-pure        > [ 5 of 32] Compiling LLVM.AST.RMWOperation
+llvm-hs-pure        > [ 6 of 32] Compiling LLVM.AST.ParameterAttribute
+llvm-hs-pure        > [ 7 of 32] Compiling LLVM.AST.Name
+llvm-hs-pure        > [ 8 of 32] Compiling LLVM.AST.Linkage
+Cabal               > [184 of 220] Compiling Distribution.Simple.BuildPaths
+llvm-hs-pure        > [ 9 of 32] Compiling LLVM.AST.IntegerPredicate
+Cabal               > [185 of 220] Compiling Distribution.Simple.UHC
+llvm-hs-pure        > [10 of 32] Compiling LLVM.AST.FunctionAttribute
+Cabal               > [186 of 220] Compiling Distribution.PackageDescription.Check
+llvm-hs-pure        > [11 of 32] Compiling LLVM.AST.Attribute
+llvm-hs-pure        > [12 of 32] Compiling LLVM.AST.FloatingPointPredicate
+llvm-hs-pure        > [13 of 32] Compiling LLVM.AST.Float
+llvm-hs-pure        > [14 of 32] Compiling LLVM.AST.DLL
+llvm-hs-pure        > [15 of 32] Compiling LLVM.AST.CallingConvention
+llvm-hs-pure        > [16 of 32] Compiling LLVM.AST.COMDAT
+llvm-hs-pure        > [17 of 32] Compiling LLVM.AST.AddrSpace
+llvm-hs-pure        > [18 of 32] Compiling LLVM.AST.Type
+llvm-hs-pure        > [19 of 32] Compiling LLVM.AST.InlineAssembly
+llvm-hs-pure        > [20 of 32] Compiling LLVM.AST.DataLayout
+Cabal               > [187 of 220] Compiling Distribution.Simple.Build.PathsModule
+Cabal               > [188 of 220] Compiling Distribution.Simple.Test.LibV09
+Cabal               > [189 of 220] Compiling Distribution.Simple.Test.ExeV10
+Cabal               > [190 of 220] Compiling Distribution.Simple.Build.Macros
+Cabal               > [191 of 220] Compiling Distribution.Backpack.Id
+Cabal               > [192 of 220] Compiling Distribution.Backpack.ConfiguredComponent
+llvm-hs-pure        > [21 of 32] Compiling LLVM.DataLayout
+Cabal               > [193 of 220] Compiling Distribution.Backpack.ComponentsGraph
+Cabal               > [194 of 220] Compiling Distribution.Simple.HaskellSuite
+Cabal               > [195 of 220] Compiling Distribution.Simple.GHC.Internal
+llvm-hs-pure        > [22 of 32] Compiling LLVM.AST.Constant
+Cabal               > [196 of 220] Compiling Distribution.Simple.GHCJS
+Cabal               > [197 of 220] Compiling Distribution.Simple.GHC.EnvironmentParser
+Cabal               > [198 of 220] Compiling Distribution.Simple.GHC
+llvm-hs-pure        > [23 of 32] Compiling LLVM.AST.Operand
+Cabal               > [199 of 220] Compiling Distribution.Simple.Install
+Cabal               > [200 of 220] Compiling Distribution.Backpack.ModuleShape
+Cabal               > [201 of 220] Compiling Distribution.Backpack.UnifyM
+Cabal               > [202 of 220] Compiling Distribution.Backpack.MixLink
+Cabal               > [203 of 220] Compiling Distribution.Backpack.PreModuleShape
+Cabal               > [204 of 220] Compiling Distribution.Backpack.PreExistingComponent
+Cabal               > [205 of 220] Compiling Distribution.Backpack.LinkedComponent
+Cabal               > [206 of 220] Compiling Distribution.Compat.Time
+Cabal               > [207 of 220] Compiling Distribution.Backpack.ReadyComponent
+Cabal               > [208 of 220] Compiling Distribution.Backpack.Configure
+Cabal               > [209 of 220] Compiling Distribution.Backpack.DescribeUnitId
+Cabal               > [210 of 220] Compiling Distribution.Simple.Register
+Cabal               > [211 of 220] Compiling Distribution.Simple.PreProcess
+Cabal               > [212 of 220] Compiling Distribution.Simple.UserHooks
+Cabal               > [213 of 220] Compiling Distribution.Simple.Test
+Cabal               > [214 of 220] Compiling Distribution.Simple.Bench
+Cabal               > [215 of 220] Compiling Distribution.Simple.SrcDist
+Cabal               > [216 of 220] Compiling Distribution.Simple.Configure
+Cabal               > [217 of 220] Compiling Distribution.Simple.Build
+Cabal               > [218 of 220] Compiling Distribution.Simple.Haddock
+Cabal               > [219 of 220] Compiling Distribution.Simple.Doctest
+Cabal               > [220 of 220] Compiling Distribution.Simple
+Cabal               > copy/register
+Cabal               > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/Cabal-2.4.1.0-3JC906oWQ73Ah7bYkIcI4J
+llvm-hs-pure        > [24 of 32] Compiling LLVM.AST.Instruction
+Cabal               > Registering library for Cabal-2.4.1.0..
+threads             > configure
+threads             > [1 of 2] Compiling Main             ( /tmp/stack-50c1ff0747a653a0/threads-0.5.1.6/Setup.hs, /tmp/stack-50c1ff0747a653a0/threads-0.5.1.6/.stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/setup/Main.o )
+threads             > [2 of 2] Compiling StackSetupShim   ( /tmp/path-context-stack/setup-exe-src/setup-shim-mPHDZzAJ.hs, /tmp/stack-50c1ff0747a653a0/threads-0.5.1.6/.stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/setup/StackSetupShim.o )
+threads             > Linking /tmp/stack-50c1ff0747a653a0/threads-0.5.1.6/.stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/setup/setup ...
+threads             > Configuring threads-0.5.1.6...
+threads             > build
+threads             > Preprocessing library for threads-0.5.1.6..
+threads             > Building library for threads-0.5.1.6..
+threads             > [1 of 3] Compiling Control.Concurrent.Raw
+threads             > [2 of 3] Compiling Control.Concurrent.Thread
+threads             > [3 of 3] Compiling Control.Concurrent.Thread.Group
+threads             > copy/register
+threads             > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/threads-0.5.1.6-Jgj7ar6lHUZCMU0QPqs4qO
+threads             > Registering library for threads-0.5.1.6..
+utf8-string         > configure
+utf8-string         > Configuring utf8-string-1.0.1.1...
+utf8-string         > build
+utf8-string         > Preprocessing library for utf8-string-1.0.1.1..
+utf8-string         > Building library for utf8-string-1.0.1.1..
+utf8-string         > [1 of 5] Compiling Codec.Binary.UTF8.String
+utf8-string         > [2 of 5] Compiling Codec.Binary.UTF8.Generic
+utf8-string         > [3 of 5] Compiling Data.ByteString.Lazy.UTF8
+utf8-string         > [4 of 5] Compiling Data.ByteString.UTF8
+utf8-string         > [5 of 5] Compiling Data.String.UTF8
+utf8-string         > copy/register
+utf8-string         > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/utf8-string-1.0.1.1-Geq8jdOv4Q3LkcQoEOWDVv
+utf8-string         > Registering library for utf8-string-1.0.1.1..
+llvm-hs-pure        > [25 of 32] Compiling LLVM.AST.Global
+llvm-hs-pure        > [26 of 32] Compiling LLVM.AST
+llvm-hs-pure        > [27 of 32] Compiling LLVM.IRBuilder.Monad
+llvm-hs-pure        > 
+llvm-hs-pure        > /tmp/stack-50c1ff0747a653a0/llvm-hs-pure-9.0.0/src/LLVM/IRBuilder/Monad.hs:288:46: warning: [-Wdeprecations]
+llvm-hs-pure        >     In the use of type constructor or class `ListT'
+llvm-hs-pure        >     (imported from Control.Monad.List, but defined in Control.Monad.Trans.List):
+llvm-hs-pure        >     Deprecated: "This transformer is invalid on most monads"
+llvm-hs-pure        >     |
+llvm-hs-pure        > 288 | instance MonadIRBuilder m => MonadIRBuilder (ListT m)
+llvm-hs-pure        >     |                                              ^^^^^
+llvm-hs-pure        > [28 of 32] Compiling LLVM.IRBuilder.Module
+llvm-hs-pure        > 
+llvm-hs-pure        > /tmp/stack-50c1ff0747a653a0/llvm-hs-pure-9.0.0/src/LLVM/IRBuilder/Module.hs:237:54: warning: [-Wdeprecations]
+llvm-hs-pure        >     In the use of type constructor or class `ListT'
+llvm-hs-pure        >     (imported from Control.Monad.List, but defined in Control.Monad.Trans.List):
+llvm-hs-pure        >     Deprecated: "This transformer is invalid on most monads"
+llvm-hs-pure        >     |
+llvm-hs-pure        > 237 | instance MonadModuleBuilder m => MonadModuleBuilder (ListT m)
+llvm-hs-pure        >     |                                                      ^^^^^
+llvm-hs-pure        > [29 of 32] Compiling LLVM.AST.Typed
+llvm-hs-pure        > [30 of 32] Compiling LLVM.IRBuilder.Instruction
+llvm-hs-pure        > 
+llvm-hs-pure        > /tmp/stack-50c1ff0747a653a0/llvm-hs-pure-9.0.0/src/LLVM/IRBuilder/Instruction.hs:307:7: warning: [-Wunused-local-binds]
+llvm-hs-pure        >     Defined but not used: `charStar'
+llvm-hs-pure        >     |
+llvm-hs-pure        > 307 |       charStar  = ptr char
+llvm-hs-pure        >     |       ^^^^^^^^
+llvm-hs-pure        > [31 of 32] Compiling LLVM.IRBuilder.Constant
+llvm-hs-pure        > [32 of 32] Compiling LLVM.IRBuilder
+llvm-hs-pure        > copy/register
+llvm-hs-pure        > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY
+llvm-hs-pure        > Registering library for llvm-hs-pure-9.0.0..
+llvm-hs             > configure
+llvm-hs             > [1 of 2] Compiling Main             ( /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/Setup.hs, /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/.stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/setup/Main.o )
+llvm-hs             > [2 of 2] Compiling StackSetupShim   ( /tmp/path-context-stack/setup-exe-src/setup-shim-mPHDZzAJ.hs, /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/.stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/setup/StackSetupShim.o )
+llvm-hs             > Linking /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/.stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/setup/setup ...
+llvm-hs             > Configuring llvm-hs-9.0.1...
+llvm-hs             > build
+llvm-hs-pretty      > configure
+llvm-hs             > Preprocessing library for llvm-hs-9.0.1..
+llvm-hs-pretty      > Configuring llvm-hs-pretty-0.9.0.0...
+llvm-hs-pretty      > build
+llvm-hs-pretty      > Preprocessing library for llvm-hs-pretty-0.9.0.0..
+llvm-hs-pretty      > Building library for llvm-hs-pretty-0.9.0.0..
+llvm-hs-pretty      > [1 of 1] Compiling LLVM.Pretty
+llvm-hs             > Building library for llvm-hs-9.0.1..
+llvm-hs             > [  1 of 114] Compiling Control.Monad.Trans.AnyCont
+llvm-hs             > [  2 of 114] Compiling Control.Monad.AnyCont.Class
+llvm-hs             > [  3 of 114] Compiling Control.Monad.AnyCont
+llvm-hs-pretty      > 
+llvm-hs-pretty      > /tmp/stack-50c1ff0747a653a0/llvm-hs-pretty-0.9.0.0/src/LLVM/Pretty.hs:1290:7: warning: [-Wincomplete-uni-patterns]
+llvm-hs-pretty      >     Pattern match(es) are non-exhaustive
+llvm-hs-pretty      >     In a pattern binding:
+llvm-hs-pretty      >         Patterns not matched:
+llvm-hs-pretty      >             VoidType
+llvm-hs-pretty      >             (IntegerType _)
+llvm-hs-pretty      >             (PointerType _ _)
+llvm-hs-pretty      >             (FloatingPointType _)
+llvm-hs-pretty      >             ...
+llvm-hs-pretty      >      |
+llvm-hs-pretty      > 1290 |       (functionType@FunctionType {..}) = case (referencedType (typeOf f)) of
+llvm-hs-pretty      >      |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^...
+llvm-hs-pretty      > 
+llvm-hs-pretty      > /tmp/stack-50c1ff0747a653a0/llvm-hs-pretty-0.9.0.0/src/LLVM/Pretty.hs:1332:7: warning: [-Wincomplete-uni-patterns]
+llvm-hs-pretty      >     Pattern match(es) are non-exhaustive
+llvm-hs-pretty      >     In a pattern binding:
+llvm-hs-pretty      >         Patterns not matched:
+llvm-hs-pretty      >             VoidType
+llvm-hs-pretty      >             (IntegerType _)
+llvm-hs-pretty      >             (PointerType _ _)
+llvm-hs-pretty      >             (FloatingPointType _)
+llvm-hs-pretty      >             ...
+llvm-hs-pretty      >      |
+llvm-hs-pretty      > 1332 |       (functionType@FunctionType {..}) =
+llvm-hs-pretty      >      |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^...
+llvm-hs             > [  4 of 114] Compiling LLVM.CodeGenOpt
+llvm-hs             > [  5 of 114] Compiling LLVM.CodeModel
+llvm-hs             > [  6 of 114] Compiling LLVM.Diagnostic
+llvm-hs             > [  7 of 114] Compiling LLVM.Exception
+llvm-hs             > [  8 of 114] Compiling LLVM.Internal.FFI.ByteRangeCallback
+llvm-hs             > [  9 of 114] Compiling LLVM.Internal.FFI.CommandLine
+llvm-hs             > [ 10 of 114] Compiling LLVM.Internal.FFI.Context
+llvm-hs             > [ 11 of 114] Compiling LLVM.Internal.Context
+llvm-hs             > [ 12 of 114] Compiling LLVM.Context
+llvm-hs             > [ 13 of 114] Compiling LLVM.Internal.FFI.Iterate
+llvm-hs             > [ 14 of 114] Compiling LLVM.Internal.FFI.LLVMCTypes
+llvm-hs-pretty      > copy/register
+llvm-hs-pretty      > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/llvm-hs-pretty-0.9.0.0-DnLxeCtWdDpyi1vLZUwk1
+llvm-hs-pretty      > Registering library for llvm-hs-pretty-0.9.0.0..
+llvm-hs             > [ 15 of 114] Compiling LLVM.Internal.FFI.InstructionDefs
+llvm-hs             > [ 16 of 114] Compiling LLVM.Internal.FFI.DynamicLibrary
+llvm-hs             > [ 17 of 114] Compiling LLVM.Internal.FFI.Attribute
+llvm-hs             > [ 18 of 114] Compiling LLVM.Internal.Coding
+llvm-hs             > [ 19 of 114] Compiling LLVM.Internal.CallingConvention
+llvm-hs             > [ 20 of 114] Compiling LLVM.Internal.Atomicity
+llvm-hs             > [ 21 of 114] Compiling LLVM.Internal.FFI.MemoryBuffer
+llvm-hs             > [ 22 of 114] Compiling LLVM.Internal.FFI.ObjectFile
+llvm-hs             > [ 23 of 114] Compiling LLVM.Internal.FFI.PtrHierarchy
+llvm-hs             > [ 24 of 114] Compiling LLVM.Internal.FFI.Metadata
+llvm-hs             > [ 25 of 114] Compiling LLVM.Internal.FFI.Instruction
+llvm-hs             > [ 26 of 114] Compiling LLVM.Internal.FFI.InlineAssembly
+llvm-hs             > [ 27 of 114] Compiling LLVM.Internal.FFI.GlobalVariable
+llvm-hs             > [ 28 of 114] Compiling LLVM.Internal.FFI.GlobalValue
+llvm-hs             > [ 29 of 114] Compiling LLVM.Internal.FFI.GlobalAlias
+llvm-hs             > [ 30 of 114] Compiling LLVM.Internal.FFI.Function
+llvm-hs             > [ 31 of 114] Compiling LLVM.Internal.FFI.DataLayout
+llvm-hs             > [ 32 of 114] Compiling LLVM.Internal.FFI.OrcJIT
+llvm-hs             > [ 33 of 114] Compiling LLVM.Internal.FFI.OrcJIT.LinkingLayer
+llvm-hs             > [ 34 of 114] Compiling LLVM.Internal.FFI.Cleanup
+llvm-hs             > [ 35 of 114] Compiling LLVM.Internal.FFI.BinaryOperator
+llvm-hs             > [ 36 of 114] Compiling LLVM.Internal.FFI.BasicBlock
+llvm-hs             > [ 37 of 114] Compiling LLVM.Internal.FFI.RTDyldMemoryManager
+llvm-hs             > [ 38 of 114] Compiling LLVM.Internal.FFI.RawOStream
+llvm-hs             > [ 39 of 114] Compiling LLVM.Internal.FFI.SMDiagnostic
+llvm-hs             > [ 40 of 114] Compiling LLVM.Internal.FFI.ShortByteString
+llvm-hs             > [ 41 of 114] Compiling LLVM.Internal.FFI.Threading
+llvm-hs             > [ 42 of 114] Compiling LLVM.Internal.FFI.Transforms
+llvm-hs             > [ 43 of 114] Compiling LLVM.Internal.FFI.Type
+llvm-hs             > [ 44 of 114] Compiling LLVM.Internal.FFI.Module
+llvm-hs             > [ 45 of 114] Compiling LLVM.Internal.FFI.Target
+llvm-hs             > [ 46 of 114] Compiling LLVM.Internal.FFI.OrcJIT.CompileLayer
+llvm-hs             > [ 47 of 114] Compiling LLVM.Internal.FFI.OrcJIT.IRTransformLayer
+llvm-hs             > [ 48 of 114] Compiling LLVM.Internal.FFI.OrcJIT.IRCompileLayer
+llvm-hs             > [ 49 of 114] Compiling LLVM.Internal.FFI.OrcJIT.CompileOnDemandLayer
+llvm-hs             > [ 50 of 114] Compiling LLVM.Internal.FFI.ExecutionEngine
+llvm-hs             > [ 51 of 114] Compiling LLVM.Internal.FFI.Bitcode
+llvm-hs             > [ 52 of 114] Compiling LLVM.Internal.FFI.Assembly
+llvm-hs             > [ 53 of 114] Compiling LLVM.Internal.FFI.Analysis
+llvm-hs             > [ 54 of 114] Compiling LLVM.Internal.FFI.User
+llvm-hs             > [ 55 of 114] Compiling LLVM.Internal.FFI.Value
+llvm-hs             > [ 56 of 114] Compiling LLVM.Internal.FloatingPointPredicate
+llvm-hs             > [ 57 of 114] Compiling LLVM.Internal.InstructionDefs
+llvm-hs             > [ 58 of 114] Compiling LLVM.Internal.FFI.Constant
+llvm-hs             > [ 59 of 114] Compiling LLVM.Internal.FFI.Builder
+llvm-hs             > [ 60 of 114] Compiling LLVM.Internal.IntegerPredicate
+llvm-hs             > [ 61 of 114] Compiling LLVM.Internal.LibraryFunction
+llvm-hs             > [ 62 of 114] Compiling LLVM.Internal.RMWOperation
+llvm-hs             > [ 63 of 114] Compiling LLVM.Internal.String
+llvm-hs             > [ 64 of 114] Compiling LLVM.Internal.RawOStream
+llvm-hs             > [ 65 of 114] Compiling LLVM.Internal.MemoryBuffer
+llvm-hs             > [ 66 of 114] Compiling LLVM.Internal.ObjectFile
+llvm-hs             > [ 67 of 114] Compiling LLVM.Internal.EncodeAST
+llvm-hs             > [ 68 of 114] Compiling LLVM.Internal.FastMathFlags
+llvm-hs             > [ 69 of 114] Compiling LLVM.Internal.Diagnostic
+llvm-hs             > [ 70 of 114] Compiling LLVM.Internal.DecodeAST
+llvm-hs             > [ 71 of 114] Compiling LLVM.Internal.Global
+llvm-hs             > [ 72 of 114] Compiling LLVM.Internal.Attribute
+llvm-hs             > [ 73 of 114] Compiling LLVM.Internal.DataLayout
+llvm-hs             > [ 74 of 114] Compiling LLVM.Internal.CommandLine
+llvm-hs             > [ 75 of 114] Compiling LLVM.CommandLine
+llvm-hs             > [ 76 of 114] Compiling LLVM.Internal.TailCallKind
+llvm-hs             > [ 77 of 114] Compiling LLVM.Internal.Threading
+llvm-hs             > [ 78 of 114] Compiling LLVM.Internal.Type
+llvm-hs             > [ 79 of 114] Compiling LLVM.Internal.Value
+llvm-hs             > [ 80 of 114] Compiling LLVM.Internal.Metadata
+llvm-hs             > [ 81 of 114] Compiling LLVM.Internal.InlineAssembly
+llvm-hs             > [ 82 of 114] Compiling LLVM.Internal.Constant
+llvm-hs             > [ 83 of 114] Compiling LLVM.Internal.Operand
+llvm-hs             > [ 84 of 114] Compiling LLVM.Internal.Instruction
+llvm-hs             > [ 85 of 114] Compiling LLVM.Internal.BasicBlock
+llvm-hs             > [ 86 of 114] Compiling LLVM.Internal.Function
+llvm-hs             > [ 87 of 114] Compiling LLVM.Relocation
+llvm-hs             > [ 88 of 114] Compiling LLVM.Target.LibraryFunction
+llvm-hs             > [ 89 of 114] Compiling LLVM.Target.Options
+llvm-hs             > [ 90 of 114] Compiling LLVM.Internal.Target
+llvm-hs             > [ 91 of 114] Compiling LLVM.Target
+llvm-hs             > [ 92 of 114] Compiling LLVM.Internal.OrcJIT
+llvm-hs             > [ 93 of 114] Compiling LLVM.Internal.OrcJIT.LinkingLayer
+llvm-hs             > [ 94 of 114] Compiling LLVM.OrcJIT.LinkingLayer
+llvm-hs             > [ 95 of 114] Compiling LLVM.Internal.Linking
+llvm-hs             > [ 96 of 114] Compiling LLVM.Linking
+llvm-hs             > [ 97 of 114] Compiling LLVM.Internal.Module
+llvm-hs             > [ 98 of 114] Compiling LLVM.Module
+llvm-hs             > [ 99 of 114] Compiling LLVM
+llvm-hs             > [100 of 114] Compiling LLVM.Internal.OrcJIT.CompileLayer
+llvm-hs             > [101 of 114] Compiling LLVM.OrcJIT.CompileLayer
+llvm-hs             > [102 of 114] Compiling LLVM.Internal.OrcJIT.IRTransformLayer
+llvm-hs             > [103 of 114] Compiling LLVM.Internal.OrcJIT.IRCompileLayer
+llvm-hs             > [104 of 114] Compiling LLVM.Internal.OrcJIT.CompileOnDemandLayer
+llvm-hs             > [105 of 114] Compiling LLVM.OrcJIT
+llvm-hs             > [106 of 114] Compiling LLVM.Internal.Analysis
+llvm-hs             > [107 of 114] Compiling LLVM.Analysis
+llvm-hs             > [108 of 114] Compiling LLVM.Internal.ExecutionEngine
+llvm-hs             > [109 of 114] Compiling LLVM.ExecutionEngine
+llvm-hs             > [110 of 114] Compiling LLVM.Threading
+llvm-hs             > [111 of 114] Compiling LLVM.Transforms
+llvm-hs             > [112 of 114] Compiling LLVM.Internal.FFI.PassManager
+llvm-hs             > [113 of 114] Compiling LLVM.Internal.PassManager
+llvm-hs             > [114 of 114] Compiling LLVM.PassManager
+llvm-hs             > In file included from /usr/lib/llvm-9/include/llvm/Support/Host.h:16,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/Hashing.h:48,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/ArrayRef.h:12,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/StringExtras.h:16,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/Support/Error.h:19,
+llvm-hs             > 
+llvm-hs             >                  /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/from src/LLVM/Internal/FFI/OrcJITC.cpp:5:0: error:
+llvm-hs             >     
+llvm-hs             > In constructor 'llvm::StringMapEntry<ValueTy>::StringMapEntry(size_t, InitTy&& ...) [with InitTy = {llvm::JITEvaluatedSymbol}; ValueTy = llvm::JITEvaluatedSymbol]',
+llvm-hs             >     inlined from 'static llvm::StringMapEntry<ValueTy>* llvm::StringMapEntry<ValueTy>::Create(llvm::StringRef, AllocatorTy&, InitTy&& ...) [with AllocatorTy = llvm::MallocAllocator; InitTy = {llvm::JITEvaluatedSymbol}; ValueTy = llvm::JITEvaluatedSymbol]' at /usr/lib/llvm-9/include/llvm/ADT/StringMap.h:169:5,
+llvm-hs             >     inlined from 'std::pair<llvm::StringMapIterator<ValueTy>, bool> llvm::StringMap<ValueTy, AllocatorTy>::try_emplace(llvm::StringRef, ArgsTy&& ...) [with ArgsTy = {llvm::JITEvaluatedSymbol}; ValueTy = llvm::JITEvaluatedSymbol; AllocatorTy = llvm::MallocAllocator]' at /usr/lib/llvm-9/include/llvm/ADT/StringMap.h:408:32,
+llvm-hs             >     inlined from 'std::pair<llvm::StringMapIterator<ValueTy>, bool> llvm::StringMap<ValueTy, AllocatorTy>::insert(std::pair<llvm::StringRef, ValueTy>) [with ValueTy = llvm::JITEvaluatedSymbol; AllocatorTy = llvm::MallocAllocator]' at /usr/lib/llvm-9/include/llvm/ADT/StringMap.h:391:23,
+llvm-hs             >     inlined from 'void llvm::orc::LegacyRTDyldObjectLinkingLayer::ConcreteLinkedObject<MemoryManagerPtrT>::buildInitialSymbolTable(const OwnedObject&) [with MemoryManagerPtrT = std::shared_ptr<llvm::RuntimeDyld::MemoryManager>]' at /usr/lib/llvm-9/include/llvm/ExecutionEngine/Orc/RTDyldObjectLinkingLayer.h:306:27:
+llvm-hs             > 
+llvm-hs             > /usr/include/llvm-9/llvm/ADT/StringMap.h:133:77: error:
+llvm-hs             >      warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+llvm-hs             >       133 |       : StringMapEntryBase(strLen), second(std::forward<InitTy>(InitVals)...) {}
+llvm-hs             >           |                                                                             ^
+llvm-hs             >     |
+llvm-hs             > 133 |       : StringMapEntryBase(strLen), second(std::forward<InitTy>(InitVals)...) {}
+llvm-hs             >     |                                                                             ^
+llvm-hs             > In file included from /usr/lib/llvm-9/include/llvm/ADT/SmallVector.h:20,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/STLExtras.h:20,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/Support/Error.h:17,
+llvm-hs             > 
+llvm-hs             >                  /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/from src/LLVM/Internal/FFI/OrcJITC.cpp:5:0: error:
+llvm-hs             >     
+llvm-hs             > /usr/lib/llvm-9/include/llvm/Support/MemAlloc.h: In member function 'void llvm::orc::LegacyRTDyldObjectLinkingLayer::ConcreteLinkedObject<MemoryManagerPtrT>::buildInitialSymbolTable(const OwnedObject&) [with MemoryManagerPtrT = std::shared_ptr<llvm::RuntimeDyld::MemoryManager>]':
+llvm-hs             > 
+llvm-hs             > /usr/include/llvm-9/llvm/Support/MemAlloc.h:26:29: error:
+llvm-hs             >      note: at offset 17 to an object with size 0 allocated by 'malloc' here
+llvm-hs             >        26 |   void *Result = std::malloc(Sz);
+llvm-hs             >           |                  ~~~~~~~~~~~^~~~
+llvm-hs             >    |
+llvm-hs             > 26 |   void *Result = std::malloc(Sz);
+llvm-hs             >    |                             ^
+llvm-hs             > In file included from /usr/lib/llvm-9/include/llvm/Support/Host.h:16,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/Hashing.h:48,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/ArrayRef.h:12,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/StringExtras.h:16,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/Support/Error.h:19,
+llvm-hs             > 
+llvm-hs             >                  /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/from src/LLVM/Internal/FFI/OrcJITC.cpp:5:0: error:
+llvm-hs             >     
+llvm-hs             > In constructor 'llvm::StringMapEntry<ValueTy>::StringMapEntry(size_t, InitTy&& ...) [with InitTy = {llvm::JITEvaluatedSymbol}; ValueTy = llvm::JITEvaluatedSymbol]',
+llvm-hs             >     inlined from 'static llvm::StringMapEntry<ValueTy>* llvm::StringMapEntry<ValueTy>::Create(llvm::StringRef, AllocatorTy&, InitTy&& ...) [with AllocatorTy = llvm::MallocAllocator; InitTy = {llvm::JITEvaluatedSymbol}; ValueTy = llvm::JITEvaluatedSymbol]' at /usr/lib/llvm-9/include/llvm/ADT/StringMap.h:169:5,
+llvm-hs             >     inlined from 'std::pair<llvm::StringMapIterator<ValueTy>, bool> llvm::StringMap<ValueTy, AllocatorTy>::try_emplace(llvm::StringRef, ArgsTy&& ...) [with ArgsTy = {llvm::JITEvaluatedSymbol}; ValueTy = llvm::JITEvaluatedSymbol; AllocatorTy = llvm::MallocAllocator]' at /usr/lib/llvm-9/include/llvm/ADT/StringMap.h:408:32,
+llvm-hs             >     inlined from 'std::pair<llvm::StringMapIterator<ValueTy>, bool> llvm::StringMap<ValueTy, AllocatorTy>::insert(std::pair<llvm::StringRef, ValueTy>) [with ValueTy = llvm::JITEvaluatedSymbol; AllocatorTy = llvm::MallocAllocator]' at /usr/lib/llvm-9/include/llvm/ADT/StringMap.h:391:23,
+llvm-hs             >     inlined from 'void llvm::orc::LegacyRTDyldObjectLinkingLayer::ConcreteLinkedObject<MemoryManagerPtrT>::buildInitialSymbolTable(const OwnedObject&) [with MemoryManagerPtrT = std::shared_ptr<llvm::RuntimeDyld::MemoryManager>]' at /usr/lib/llvm-9/include/llvm/ExecutionEngine/Orc/RTDyldObjectLinkingLayer.h:306:27:
+llvm-hs             > 
+llvm-hs             > /usr/include/llvm-9/llvm/ADT/StringMap.h:133:77: error:
+llvm-hs             >      warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+llvm-hs             >       133 |       : StringMapEntryBase(strLen), second(std::forward<InitTy>(InitVals)...) {}
+llvm-hs             >           |                                                                             ^
+llvm-hs             >     |
+llvm-hs             > 133 |       : StringMapEntryBase(strLen), second(std::forward<InitTy>(InitVals)...) {}
+llvm-hs             >     |                                                                             ^
+llvm-hs             > In file included from /usr/lib/llvm-9/include/llvm/ADT/SmallVector.h:20,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/ADT/STLExtras.h:20,
+llvm-hs             >                  from /usr/lib/llvm-9/include/llvm/Support/Error.h:17,
+llvm-hs             > 
+llvm-hs             >                  /tmp/stack-50c1ff0747a653a0/llvm-hs-9.0.1/from src/LLVM/Internal/FFI/OrcJITC.cpp:5:0: error:
+llvm-hs             >     
+llvm-hs             > /usr/lib/llvm-9/include/llvm/Support/MemAlloc.h: In member function 'void llvm::orc::LegacyRTDyldObjectLinkingLayer::ConcreteLinkedObject<MemoryManagerPtrT>::buildInitialSymbolTable(const OwnedObject&) [with MemoryManagerPtrT = std::shared_ptr<llvm::RuntimeDyld::MemoryManager>]':
+llvm-hs             > 
+llvm-hs             > /usr/include/llvm-9/llvm/Support/MemAlloc.h:26:29: error:
+llvm-hs             >      note: at offset 17 to an object with size 0 allocated by 'malloc' here
+llvm-hs             >        26 |   void *Result = std::malloc(Sz);
+llvm-hs             >           |                  ~~~~~~~~~~~^~~~
+llvm-hs             >    |
+llvm-hs             > 26 |   void *Result = std::malloc(Sz);
+llvm-hs             >    |                             ^
+llvm-hs             > copy/register
+llvm-hs             > Installing library in /tmp/path-context-stack/snapshots/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/llvm-hs-9.0.1-GdcY7lIsVQ6GWzw7sPUMKI
+llvm-hs             > Registering library for llvm-hs-9.0.1..
+Building all executables for `adverse' once. After a successful build of all of them, only specified executables will be rebuilt.
+adverse             > configure (lib + exe)
+Configuring adverse-0.0.0.1...
+adverse             > build (lib + exe)
+Preprocessing library for adverse-0.0.0.1..
+Building library for adverse-0.0.0.1..
+[ 1 of 49] Compiling Control.Log
+[ 2 of 49] Compiling LLVMAST.ASTInterface
+[ 3 of 49] Compiling LLVMAST.ConstantInterface
+[ 4 of 49] Compiling LLVMAST.OperandInterface
+[ 5 of 49] Compiling LLVMAST.OrdInstances
+[ 6 of 49] Compiling LLVMAST.RenameVariables
+[ 7 of 49] Compiling InternalIR.ModuleInfo
+[ 8 of 49] Compiling LLVMAST.TypeInterface
+[ 9 of 49] Compiling LLVMAST.Interface
+[10 of 49] Compiling InternalIR.SimplePath
+[11 of 49] Compiling InternalIR.SSA
+[12 of 49] Compiling InternalIR.PathExpand
+[13 of 49] Compiling InternalIR.PathExpand.Refinements.EnterCall
+[14 of 49] Compiling InternalIR.PathInfo
+[15 of 49] Compiling Paths_adverse
+[16 of 49] Compiling Static.CheckerState
+[17 of 49] Compiling Static.CheckerConfigDef
+[18 of 49] Compiling Static.Check
+[19 of 49] Compiling Checkers.Utils.StaticUtils
+[20 of 49] Compiling Checkers.UserInputStatic
+[21 of 49] Compiling Checkers.UninitStatic
+[22 of 49] Compiling Checkers.HeapOOBStatic
+[23 of 49] Compiling Checkers.ConcreteOOBStatic
+[24 of 49] Compiling Static.Kildall
+[25 of 49] Compiling Symex.Symex.Boolector
+[26 of 49] Compiling Symex.Symex.Utils
+[27 of 49] Compiling Symex.Symex.SymexState
+[28 of 49] Compiling Symex.Symex.Variable
+[29 of 49] Compiling Symex.Symex.Memory
+[30 of 49] Compiling Symex.Symex.Operations
+[31 of 49] Compiling Symex.Symex.Symex
+[32 of 49] Compiling Symex.Name
+[33 of 49] Compiling Symex.IntegerPredicate
+[34 of 49] Compiling Symex.Constant
+[35 of 49] Compiling Symex.Operand
+[36 of 49] Compiling Checkers.Utils.SymexUtils
+[37 of 49] Compiling Checkers.UserInputSymbolic
+[38 of 49] Compiling Checkers.ConcreteOOBSymbolic
+[39 of 49] Compiling Checkers.Attack
+[40 of 49] Compiling Symex.CheckerConfigDef
+[41 of 49] Compiling Symex.Symex
+[42 of 49] Compiling Checkers.UninitSymbolic
+[43 of 49] Compiling Checkers.UAFSymbolic
+[44 of 49] Compiling Checkers.UAFStatic
+[45 of 49] Compiling Checkers.StaticConfigs.CheckerConfigs
+[46 of 49] Compiling Checkers.HeapOOBSymbolic
+[47 of 49] Compiling Checkers.SymexConfigs.CheckerConfigs
+[48 of 49] Compiling Utils
+[49 of 49] Compiling Lib
+Preprocessing executable 'sys' for adverse-0.0.0.1..
+Building executable 'sys' for adverse-0.0.0.1..
+[1 of 2] Compiling Main
+[2 of 2] Compiling Paths_adverse
+Linking .stack-work/dist/x86_64-linux-tinfo6/Cabal-2.4.0.1/build/sys/sys ...
+adverse             > copy/register
+Installing library in /__w/path-context/path-context/upstream/.stack-work/install/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/lib/x86_64-linux-ghc-8.6.5/adverse-0.0.0.1-8OpQWnI8CptBIFknhXSwPz
+Installing executable sys in /__w/path-context/path-context/upstream/.stack-work/install/x86_64-linux-tinfo6/82a7dec9bdac2dba16ec448e6655f3c9d4e0eb71513169c7193d57c4b1b249ca/8.6.5/bin
+Registering library for adverse-0.0.0.1..
+Completed 31 action(s).

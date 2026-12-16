@@ -1,0 +1,187 @@
+{
+  "path": "test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+  "source_label": "released_bug_regression",
+  "bound": 6,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+    "6",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 0.9682332840000072,
+  "observation": {
+    "driver_completed": false,
+    "fully_resolved": false,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+        "static_block_bound": 6,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 5
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 5,
+        "elapsed_ns": 93040361
+      }
+    ],
+    "execution_errors": [
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)"
+    ],
+    "driver_failures": [],
+    "candidate_count": 5,
+    "result_count": 5,
+    "counts": {
+      "sat": 4,
+      "unsat": 1,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+          "function": "Name \"ures_getStringByKeyWithFallback_63\"",
+          "instruction_index": 1,
+          "variable": "Name \"ures_getStringByKeyWithFallback_63_6\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 11",
+            "UnName 21",
+            "UnName 25"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9581900
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+          "function": "Name \"ures_getStringByKeyWithFallback_63\"",
+          "instruction_index": 1,
+          "variable": "Name \"ures_getStringByKeyWithFallback_63_6\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 21",
+            "UnName 25"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 397229952
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+          "function": "Name \"ures_getUTF8String_63\"",
+          "instruction_index": 2,
+          "variable": "Name \"ures_getUTF8String_63_6\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 5",
+            "UnName 9",
+            "UnName 12",
+            "UnName 14",
+            "UnName 22"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 23231011
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+          "function": "Name \"ures_getUTF8String_63\"",
+          "instruction_index": 2,
+          "variable": "Name \"ures_getUTF8String_63_6\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 5",
+            "UnName 9",
+            "UnName 22"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 20352249
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p",
+          "function": "Name \"ures_getUTF8String_63\"",
+          "instruction_index": 2,
+          "variable": "Name \"ures_getUTF8String_63_6\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 5",
+            "UnName 22"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 18649624
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "08-b6.stdout": "0e176a071aecf1e0d5be0d440db0a3fabc1464fb7fcff0bfc5b247b520c5b9f1",
+    "08-b6.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

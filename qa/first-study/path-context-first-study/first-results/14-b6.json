@@ -1,0 +1,140 @@
+{
+  "path": "test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 6,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+    "6",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 0.5171905479999168,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+        "static_block_bound": 6,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 3
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 3,
+        "elapsed_ns": 140077761
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 3,
+    "result_count": 3,
+    "counts": {
+      "sat": 0,
+      "unsat": 3,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+          "function": "Name \"ps_unicodes_init\"",
+          "instruction_index": 5,
+          "variable": "Name \"ps_unicodes_init_130\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 21",
+            "UnName 106",
+            "UnName 128"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8649086
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+          "function": "Name \"ps_unicodes_init\"",
+          "instruction_index": 5,
+          "variable": "Name \"ps_unicodes_init_141\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 21",
+            "UnName 106",
+            "UnName 134",
+            "UnName 139"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8186468
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/psnames.ll-O2_p",
+          "function": "Name \"ps_unicodes_init\"",
+          "instruction_index": 5,
+          "variable": "Name \"ps_unicodes_init_152\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 21",
+            "UnName 106",
+            "UnName 134",
+            "UnName 145",
+            "UnName 150"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8471233
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "14-b6.stdout": "59f850a9635559a318286c471b5a4642d886e611f345c84bce8306d9d62807af",
+    "14-b6.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

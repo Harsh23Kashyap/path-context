@@ -1,0 +1,154 @@
+{
+  "paper_physical_pages": 19,
+  "layout_lines": 1222,
+  "read_ranges": [
+    [
+      1,
+      235
+    ],
+    [
+      236,
+      475
+    ],
+    [
+      476,
+      720
+    ],
+    [
+      721,
+      965
+    ],
+    [
+      966,
+      1222
+    ],
+    [
+      1060,
+      1150
+    ],
+    [
+      966,
+      1059
+    ],
+    [
+      1151,
+      1222
+    ]
+  ],
+  "all_text_read": true,
+  "all_figures_visually_inspected": true,
+  "source_code_read": false,
+  "paper_date": 2020,
+  "not_represented_as_current2026paper": true,
+  "study_protocol": "not_designed_or_frozen",
+  "actual_study_results": "not_run",
+  "selection": "AuthorlistedcurrentStanfordfaculty;2020Sys mostrecentDBLPindexedchecked, differentfromexistingDeianCargoScanproject. Historicalpersonalpagerecruitingstatement nottakenascurrent.",
+  "numbered_figures": 11,
+  "visual_physical_pages": [
+    3,
+    4,
+    5,
+    7,
+    10,
+    12,
+    14
+  ],
+  "source_head": "d28277b592dab6c28a649caa3fa78c364012945b",
+  "paper_named_commit_unavailable": "26d7c7af GitHubcommitAPI422",
+  "source_read_complete": [
+    "README.md",
+    "community/Dockerfile",
+    "stack.yaml",
+    "package.yaml",
+    "src/Checkers/StaticConfigs/CheckerConfigs.hs",
+    "src/Checkers/SymexConfigs/CheckerConfigs.hs",
+    "src/Checkers/UninitStatic.hs185lines",
+    "src/Checkers/UninitSymbolic.hs177lines",
+    "src/Symex/CheckerConfigDef.hs55lines",
+    "src/Lib.hs318lines including gap240\u2013318 reread",
+    "app/Main.hs79lines",
+    "test/Spec.hs13lines",
+    "test/AllTests.hs39lines",
+    "test/Regression.hs253lines",
+    "src/Utils.hs148lines (131\u2013148 tail completed)",
+    "test/BenchUtils.hs38lines EOF verified",
+    "src/InternalIR/PathInfo.hs EOF from fullretrieval beforetruncationboundary; getHeapBound tailread",
+    "src/Static/CheckerConfigDef.hs EOF; truncatedmiddle15\u201345 recovered",
+    "src/InternalIR/ModuleInfo.hs EOF after102\u2013tail read",
+    "src/Static/Check.hs EOF105lines read",
+    "src/Symex/Symex/Symex.hs exportmodule EOF"
+  ],
+  "source_read_partial": [
+    "OtherStatic/Symex/pathengine implementations and allLLVMcorpus bodies remain unread",
+    "src/Symex/Symex.hs1\u2013165, fullsource notread; executionsetup60\u201382 reread",
+    "src/Static/CheckerState.hs1\u201380",
+    "src/Symex/Symex/SymexState.hs434\u2013492 resultdefinition/solve block referenced but not fullyread"
+  ],
+  "platform_preflight": {
+    "run": 49699998819,
+    "repository": "https://github.com/Harsh23Kashyap/path-context",
+    "head": "85a0d76",
+    "state": "dispatched_not_yet_passed",
+    "scope": "Build and empty authoredLLVMstartup only; regressioncorpus not run",
+    "debian_amd64_digest": "sha256:c0a2ad73611131275b0e9a2e7544cfe3725f4268d4085d8c6f61fdd55aef7917",
+    "boolector_head": "0884f3ef0a8f47fa98e3df36e8466916584c8302"
+  },
+  "source_limits": [
+    "Released defaults differ from printedpaper bounds/timeouts",
+    "CLI catches/prints exceptions and prints only SAT; zeroexit/noreports not proofnegative",
+    "Publishedoriginalbugreports not newdiscoveries",
+    "No fullChromeFirefox1TiBexperiment claimed"
+  ],
+  "platform_attempts": [
+    {
+      "run": 49699998819,
+      "head": "85a0d76",
+      "state": "failed_before_compilation",
+      "reason": "Live Debian security repository package404s",
+      "evidence": "qa/platform-first/failed-job.log",
+      "artifact": "none; checkout had not started"
+    },
+    {
+      "run": 49700360425,
+      "head": "281e87c",
+      "state": "failed_before_Sys_compilation",
+      "correction": "Official Debian archive with package signatures retained; missinglibcdevartifactverifiedHEAD200, identicalsource/solver/fixture",
+      "reason": "Solverbuilt/installed; obsoleteS3Hackage mirror rootdocument notJSON",
+      "evidence": "qa/platform-second/sys-build.txt"
+    },
+    {
+      "run": 49700715748,
+      "head": "8ba17aa",
+      "state": "failed_before_Sys_compilation",
+      "correction": "Official Hackage server and published currentrootkeys, threshold3/expiryfalseignore, signatures retained",
+      "reason": "Officialindexvalidated/GHC8.6.5installed; retiredcasa.fpcomplete.com cache DNSmissing",
+      "evidence": "qa/platform-third/sys-build.txt"
+    },
+    {
+      "run": 49701305805,
+      "head": "bc9bf24",
+      "state": "failed_during_dependency_compilation",
+      "correction": "Documentedcasa.stackage.orgreplacement and installedLLVM9toolPATH, source/solver/fixtureunchanged",
+      "reason": "Boolectorbindingcouldnotfindinstalledheader/librarypaths",
+      "evidence": "qa/platform-fourth/sys-build.txt"
+    },
+    {
+      "run": 49702681174,
+      "head": "ea464b4",
+      "state": "attempt1_failed_dependencyHTTP502_beforeSysready",
+      "correction": "Explicitinstalledsolverinclude/libpaths; currentworkflowaddspreparedauthoredparitychecksafteroriginalstartup; scientificcorpusstillnotrun",
+      "evidence": "qa/platform-fifth/sys-build.txt",
+      "scientific_corpus_run": false
+    },
+    {
+      "run": 49702681174,
+      "run_attempt": 2,
+      "head": "ea464b4",
+      "state": "unchanged_setup_retry_dispatched",
+      "reason": "TerminalHTTP502in dependencyservice; onlyoneunchangedinfrastructureretry, no code/checker/fixtures/resultschange",
+      "scientific_corpus_run": false
+    }
+  ],
+  "design_correction_before_scientific_outputs": "pathLength is memoryallocationbound input, not executedpath truncation. Freeze must holdpathLength5 andvaryonlystatic6/12/24.",
+  "instrumentation_state": "PrivateownStudyDriver.hs/instrument_source.py/parse_driver.py/authoredfixturesprepared; notcloudcompiled/parityvalidated, scientificcorpusnotrun"
+}

@@ -1,0 +1,1225 @@
+{
+  "path": "test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 12,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+    "12",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 1.6223492059998534,
+  "observation": {
+    "driver_completed": false,
+    "fully_resolved": false,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+        "static_block_bound": 12,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 41
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 41,
+        "elapsed_ns": 336198710
+      }
+    ],
+    "execution_errors": [
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)"
+    ],
+    "driver_failures": [],
+    "candidate_count": 41,
+    "result_count": 41,
+    "counts": {
+      "sat": 10,
+      "unsat": 31,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 21",
+            "UnName 59",
+            "UnName 63",
+            "UnName 86",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9741774
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 24772448
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5069739
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 21534224
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5351478
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 22229508
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 6,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 6,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5249838
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 7,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 7,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 21490682
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 8,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 8,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5303929
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 9,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 9,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 22357719
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 10,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 20",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 10,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5976250
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 11,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 11,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 22116917
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 12,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 12,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5693811
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 13,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 13,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 21908946
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 14,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 14,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5760515
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 15,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 15,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 31608170
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 16,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 16,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5549169
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 17,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 17,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 22321591
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 18,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 18,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5742682
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 19,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 19,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 22306222
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 20,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 17",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 20,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5986380
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 21,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 21,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 25705959
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 22,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 22,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 11065977
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 23,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 23,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 26111450
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 24,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 24,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 11056129
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 25,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 25,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 26186040
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 26,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 26,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 11552580
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 27,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 27,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 40425286
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 28,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 28,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 10888213
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 29,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 29,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 24828554
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 30,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 14",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 30,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 11573240
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 31,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 31,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 24528130
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 32,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 179",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 32,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 27873675
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 33,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 33,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 24691496
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 34,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 180",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 34,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 27903962
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 35,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 35,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 24939290
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 36,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 181",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 36,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 27912107
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 37,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 37,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 25540719
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 38,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 182",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 38,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 28514638
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 39,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 192",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 39,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 26120576
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 40,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Firefox/Unified_c_nrappkit0.ll-O2_p",
+          "function": "Name \"nr_reg_register_callback\"",
+          "instruction_index": 2,
+          "variable": "Name \"nr_reg_register_callback_7\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = NamedTypeReference (Name \"struct.r_assoc_\"), pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 172",
+            "UnName 183",
+            "UnName 188",
+            "UnName 209"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 40,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 30051020
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "17-b12.stdout": "b76669256c2cfb58aa29aec316b8f400c4aa14f8cd4dbf46621e3e8866d398e2",
+    "17-b12.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

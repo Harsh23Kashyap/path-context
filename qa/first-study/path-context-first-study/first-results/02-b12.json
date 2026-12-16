@@ -1,0 +1,275 @@
+{
+  "path": "test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+  "source_label": "released_bug_regression",
+  "bound": 12,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+    "12",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 0.3660639600000195,
+  "observation": {
+    "driver_completed": false,
+    "fully_resolved": false,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+        "static_block_bound": 12,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 7
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 7,
+        "elapsed_ns": 57440473
+      }
+    ],
+    "execution_errors": [
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)",
+      "Expecting aggregate type. (Malformed AST)"
+    ],
+    "driver_failures": [],
+    "candidate_count": 7,
+    "result_count": 7,
+    "counts": {
+      "sat": 1,
+      "unsat": 6,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 4747703
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.end.i\"",
+            "Name \"if.else.i\"",
+            "Name \"if.end51.i\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 2920567
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.end.i\"",
+            "Name \"if.else.i\"",
+            "Name \"if.end51.i\"",
+            "Name \"if.then55.i\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 3547192
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.end.i\"",
+            "Name \"if.else.i\"",
+            "Name \"if.end51.i\"",
+            "Name \"if.then55.i\"",
+            "Name \"if.end63.i\"",
+            "Name \"xdrmbuf_inline.exit\"",
+            "Name \"xdrmbuf_inline.exit.if.else_crit_edge\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5257659
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.end.i\"",
+            "Name \"if.then1.i\"",
+            "Name \"cond.end44.i\"",
+            "Name \"if.end51.i\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 3289679
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.end.i\"",
+            "Name \"if.then1.i\"",
+            "Name \"cond.end44.i\"",
+            "Name \"if.end51.i\"",
+            "Name \"if.then55.i\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 3761023
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 6,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/BSD/xdr_mbuf.ll-O2_p",
+          "function": "Name \"xdrmbuf_getlong\"",
+          "instruction_index": 0,
+          "variable": "Name \"xdrmbuf_getlong_t\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "Name \"entry\"",
+            "Name \"if.end.i\"",
+            "Name \"if.then1.i\"",
+            "Name \"land.lhs.true.i\"",
+            "Name \"cond.false32.i\"",
+            "Name \"cond.end39.i\"",
+            "Name \"cond.end44.i\"",
+            "Name \"if.end51.i\"",
+            "Name \"if.else\"",
+            "Name \"while.body.i\"",
+            "Name \"if.end.loopexit\"",
+            "Name \"if.end\""
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 6,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 5774599
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "02-b12.stdout": "0d5241b5146ad7e2a587c10288cbceaf484e4e15cd9f2fef983ff1eb778f0aa9",
+    "02-b12.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

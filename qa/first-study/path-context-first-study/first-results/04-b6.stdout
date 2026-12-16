@@ -1,0 +1,5 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":1,"elapsed_ns":228912797}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p","function":"Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"","instruction_index":18,"variable":"Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}","path":["UnName 13","UnName 69","UnName 77","UnName 189","UnName 210"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"sat","detail":"","elapsed_ns":40858150}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":1}

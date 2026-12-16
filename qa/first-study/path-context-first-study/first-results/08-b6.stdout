@@ -1,0 +1,25 @@
+PATH_CONTEXT_JSON	{"event":"start","file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p","static_block_bound":6,"symbolic_path_length":5}
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_EXECUTION_ERROR	Expecting aggregate type. (Malformed AST)
+CallStack (from HasCallStack):
+  error, called at src/LLVM/AST/Typed.hs:103:25 in llvm-hs-pure-9.0.0-D4O0t3Y6EQtd2ztJeqnSY:LLVM.AST.Typed
+PATH_CONTEXT_JSON	{"event":"static_finished","candidates":5,"elapsed_ns":93040361}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":0,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p","function":"Name \"ures_getStringByKeyWithFallback_63\"","instruction_index":1,"variable":"Name \"ures_getStringByKeyWithFallback_63_6\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 4","UnName 11","UnName 21","UnName 25"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":0,"state":"unsat","detail":"","elapsed_ns":9581900}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":1,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p","function":"Name \"ures_getStringByKeyWithFallback_63\"","instruction_index":1,"variable":"Name \"ures_getStringByKeyWithFallback_63_6\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 4","UnName 21","UnName 25"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":1,"state":"sat","detail":"","elapsed_ns":397229952}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":2,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p","function":"Name \"ures_getUTF8String_63\"","instruction_index":2,"variable":"Name \"ures_getUTF8String_63_6\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 5","UnName 9","UnName 12","UnName 14","UnName 22"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":2,"state":"sat","detail":"","elapsed_ns":23231011}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":3,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p","function":"Name \"ures_getUTF8String_63\"","instruction_index":2,"variable":"Name \"ures_getUTF8String_63_6\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 5","UnName 9","UnName 22"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":3,"state":"sat","detail":"","elapsed_ns":20352249}
+PATH_CONTEXT_JSON	{"event":"candidate","candidate_id":4,"file":"/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/uresbund.ll-O2_p","function":"Name \"ures_getUTF8String_63\"","instruction_index":2,"variable":"Name \"ures_getUTF8String_63_6\"","variable_type":"PointerType {pointerReferent = IntegerType {typeBits = 32}, pointerAddrSpace = AddrSpace 0}","path":["UnName 5","UnName 22"]}
+PATH_CONTEXT_JSON	{"event":"result","candidate_id":4,"state":"sat","detail":"","elapsed_ns":18649624}
+PATH_CONTEXT_JSON	{"event":"terminal","candidates":5}

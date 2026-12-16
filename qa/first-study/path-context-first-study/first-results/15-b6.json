@@ -1,0 +1,169 @@
+{
+  "path": "test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+  "source_label": "released_false_report_example",
+  "bound": 6,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+    "6",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 40.56073287999993,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+        "static_block_bound": 6,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 4
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 4,
+        "elapsed_ns": 58152882
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 4,
+    "result_count": 4,
+    "counts": {
+      "sat": 0,
+      "unsat": 4,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = FloatingPointType {floatingPointType = FloatFP}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 17",
+            "UnName 23",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 2868593153
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 2,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_85\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 16}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 17",
+            "UnName 23",
+            "UnName 67",
+            "UnName 88",
+            "UnName 116"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 2849423250
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim\"",
+          "instruction_index": 6,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIfE18InitializeIfNeededEiim_72\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 64}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 17",
+            "UnName 23",
+            "UnName 67",
+            "UnName 88",
+            "UnName 93"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 17438544884
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/False/Chrome/push_resampler.ll-O2_p",
+          "function": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim\"",
+          "instruction_index": 6,
+          "variable": "Name \"_ZN6webrtc13PushResamplerIsE18InitializeIfNeededEiim_72\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 64}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 4",
+            "UnName 17",
+            "UnName 23",
+            "UnName 67",
+            "UnName 88",
+            "UnName 93"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 16914287739
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "15-b6.stdout": "519c48d6db448a647e89e4c9c68dabf678e4f1aa0c419c3f706b20a366878792",
+    "15-b6.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "path": "test/Bugs/Uninit/Firefox/client.ll-O2_p",
+  "source_label": "released_bug_regression",
+  "bound": 24,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+    "24",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 2.1722322919999897,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+        "static_block_bound": 24,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 8
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 8,
+        "elapsed_ns": 42356463
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 8,
+    "result_count": 8,
+    "counts": {
+      "sat": 2,
+      "unsat": 6,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 15",
+            "UnName 85",
+            "UnName 90",
+            "UnName 91",
+            "UnName 96",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 29738273
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 15",
+            "UnName 85",
+            "UnName 90",
+            "UnName 91",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 33828657
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 15",
+            "UnName 85",
+            "UnName 91",
+            "UnName 96",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 23036232
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 15",
+            "UnName 85",
+            "UnName 91",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 944146063
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 85",
+            "UnName 90",
+            "UnName 91",
+            "UnName 96",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 27316881
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 85",
+            "UnName 90",
+            "UnName 91",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 35687784
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 6,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 85",
+            "UnName 91",
+            "UnName 96",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 6,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 20221392
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 7,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Firefox/client.ll-O2_p",
+          "function": "Name \"PrioClient_encode\"",
+          "instruction_index": 7,
+          "variable": "Name \"PrioClient_encode_102\"",
+          "variable_type": "PointerType {pointerReferent = PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 6",
+            "UnName 85",
+            "UnName 91",
+            "UnName 97",
+            "UnName 100"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 7,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 715627598
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "20-b24.stdout": "8b944b2c75c302e322b7d37eeb98d5b12d212ba4a37a47324331008ac25a0ac3",
+    "20-b24.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

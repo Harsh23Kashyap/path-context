@@ -1,0 +1,11 @@
+# Path Context — a bounded-check review queue
+
+The useful task is to inspect an incomplete symbolic-check result without confusing unknown with safe. Opening: all69jobsattempted,57fullyresolved,strictprimaryincomplete. Show17/23completefiles and12incompletejobs as a ledger, not a newbug/speedup result. Observed28longsites/27retained/1lost remain diagnostic with the incompleteness caveat attached.
+
+Signature: a three-stop static-context rail,6→12→24, showing the registered replay route, full completion and all statuses. This is static reverse-block context, not the symbolicheapboundpathLength5. Audience can filter all23releasedfiles by incomplete/observedlost, inspect every bound's candidate events and full path, seeSAT/UNSAT/unresolved with exact raw-event provenance, and export a source-bound follow-up note. File labels are release provenance, not per-site truth.
+
+Visualdirection: technical workbench with pale limestone#f2f1ed, graphitetext#323833, mutedolive#626c4b andslate#57687a, amber#8a6337onlyforincomplete; no neon/darkhackerlook. Georgia headings, Verdana body, monospace onlyforactualfunction/path names. Broad leftfilequeue and rightcontext-inspector, collapsephone withselectablefilebuttons andsinglecolumn; no truncatedfixedheight buttons.4/8pxspacing,44pxtargets, visiblefocus, overflowlocalforlongrawtext. All numbers bind to terminal saved outputs.
+
+All23files×3bounds69jobs visible. Boundselector/candidate-resultfilter/indexinput, exactfirst/last cases, empty state withreset, fullpathlist andrawcandidate/result JSONdisclosure. A path-stop animation is finite/usertriggered, Stop/offscreen/hidden/reducedmotion; no fabricatedsolverexecution oranimatedaccuracy. NoteslocalclearUndo, actualMarkdown/JSONexports withprimarynull, limits, rawhashes andselectedcandidate. Missing/tamperedfileblocksreview/exports withRetry; no last-good record under a newlabel.
+
+No original LLVMsource/paperfigures republished inruntime; sourcecommit+filehash/links preserve provenance. GPLsource/driver/license obligations retained inrepo.304scientificsealsunchanged. Validateall23/69/candidateprojections. Nativefullflows/responsive/200%/recovery/editorCancelbeforepublication, exactheadCI/actualartifact/hostedbytes/nativehosted proof. Manualreader/realdevice/OSmotion/contrast/performancegapsexplicit. Nooutreach.

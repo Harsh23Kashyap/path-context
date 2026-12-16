@@ -1,0 +1,10 @@
+ThreadId 7 :: Checking file... /__w/path-context/path-context/fixtures/uninitialized.ll
+Stack uninit bug
+Name "example_x"
+in
+Name "example"
+[Name "entry"]
+"/__w/path-context/path-context/fixtures/uninitialized.ll"
+on line
+2
+

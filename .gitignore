@@ -1,4 +1,3 @@
-upstream/
-boolector/
-platform-evidence/
 __pycache__/
+_site/
+.DS_Store

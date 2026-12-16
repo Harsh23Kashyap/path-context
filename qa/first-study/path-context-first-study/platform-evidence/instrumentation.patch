@@ -1,0 +1,77 @@
+diff --git a/package.yaml b/package.yaml
+index 799a61e..71be617 100644
+--- a/package.yaml
++++ b/package.yaml
+@@ -64,6 +64,18 @@ executables:
+     - llvm-hs >= 6.2.0	
+     - llvm-hs-pure >= 6.2.0
+ 
++  path-context:
++    main: StudyDriver.hs
++    source-dirs: measurement
++    ghc-options:
++    - -threaded
++    - -rtsopts
++    dependencies:
++    - adverse
++    - containers
++    - llvm-hs
++    - llvm-hs-pure
++
+ tests:
+   adverse-test:
+     main:                Spec.hs
+diff --git a/src/Lib.hs b/src/Lib.hs
+index 4556a8c..e7653ca 100644
+--- a/src/Lib.hs
++++ b/src/Lib.hs
+@@ -272,7 +272,7 @@ checkFile resultQueue fileGroup ckConfig path = do
+         forM_ (getFunctionDefns mod) $ \defn -> do
+           when (cfgShouldCheckFunction ckConfig defn) $ void $ forkIO fileGroup $ do
+             L.log L.DEBUG $ unwords $ ["Checking function...", show $ getFunctionName' defn]
+-            staticCheckFunctionAsync resultQueue fileGroup path modInfo defn ckConfig
++            E.catch (staticCheckFunctionAsync resultQueue fileGroup path modInfo defn ckConfig) (\exception -> recordUnexpected exception >> E.throwIO (exception :: E.SomeException))
+     where getFunctionDefns :: Module -> [Definition]
+           getFunctionDefns = filter isFunction . moduleDefinitions
+ 
+@@ -315,4 +315,11 @@ makeModuleInfo path = do
+    handler e = error $ show e
+ 
+ printHandler :: E.SomeException -> IO ()
+-printHandler = print
++printHandler exception = recordUnexpected exception >> print exception
++
++recordUnexpected :: E.SomeException -> IO ()
++recordUnexpected exception = case E.fromException exception of
++  Just E.ThreadKilled -> return ()
++  _ -> putStrLn ("PATH_CONTEXT_EXECUTION_ERROR\t" ++ show exception)
++
++
+diff --git a/src/Static/Check.hs b/src/Static/Check.hs
+index 7f94608..bc0c879 100644
+--- a/src/Static/Check.hs
++++ b/src/Static/Check.hs
+@@ -11,6 +11,7 @@ checkPaths automatically applies the user's static checker to each path in the f
+ -}
+ module Static.Check (staticCheckFunctionAsync) where
+ 
++import qualified Control.Exception as E
+ import           Control.Concurrent.STM.TQueue
+ import           Control.Concurrent.Thread.Group
+ import           Control.Monad.State.Strict      (forM_, unless, void)
+@@ -74,7 +75,14 @@ checkPaths config = do
+ fork :: Checker a b () -> Checker a b ()
+ fork act = do
+   s0 <- get
+-  void $ liftIO $ forkIO (curTGroup s0) $ evalChecker act s0
++  void $ liftIO $ forkIO (curTGroup s0) $ E.catch (evalChecker act s0) (\exception -> recordUnexpected exception >> E.throwIO (exception :: E.SomeException))
+ 
+ occurs :: Eq a => a -> [a] -> Int
+ occurs x = length . filter (x==)
++
++
++recordUnexpected :: E.SomeException -> IO ()
++recordUnexpected exception = case E.fromException exception of
++  Just E.ThreadKilled -> return ()
++  _ -> putStrLn ("PATH_CONTEXT_EXECUTION_ERROR\t" ++ show exception)
++

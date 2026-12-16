@@ -1,0 +1,1353 @@
+{
+  "path": "test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+  "source_label": "released_bug_regression",
+  "bound": 12,
+  "command": [
+    "stack",
+    "exec",
+    "path-context",
+    "--",
+    "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+    "12",
+    "+RTS",
+    "-N2",
+    "-M3G",
+    "-RTS"
+  ],
+  "returncode": 0,
+  "whole_job_timeout": false,
+  "runner_error": null,
+  "wall_seconds": 2.6202894539999306,
+  "observation": {
+    "driver_completed": true,
+    "fully_resolved": true,
+    "returncode": 0,
+    "start": [
+      {
+        "event": "start",
+        "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+        "static_block_bound": 12,
+        "symbolic_path_length": 5
+      }
+    ],
+    "terminal": [
+      {
+        "event": "terminal",
+        "candidates": 42
+      }
+    ],
+    "static": [
+      {
+        "event": "static_finished",
+        "candidates": 42,
+        "elapsed_ns": 600808011
+      }
+    ],
+    "execution_errors": [],
+    "driver_failures": [],
+    "candidate_count": 42,
+    "result_count": 42,
+    "counts": {
+      "sat": 5,
+      "unsat": 37,
+      "solver_failed": 0,
+      "exception": 0,
+      "driver_timeout": 0
+    },
+    "candidates": [
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 0,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_476\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 105",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 474"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 0,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11142387
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 1,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_476\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 247",
+            "UnName 365",
+            "UnName 367",
+            "UnName 369",
+            "UnName 373",
+            "UnName 468",
+            "UnName 474"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 1,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 62320088
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 2,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_476\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 247",
+            "UnName 365",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 474"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 2,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 53407443
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 3,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_476\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 255",
+            "UnName 348",
+            "UnName 365",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 474"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 3,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 62319297
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 4,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_476\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 373",
+            "UnName 468",
+            "UnName 474"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 4,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 14817039
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 5,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_476\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 474"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 5,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11944622
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 6,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 5,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_742\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 509",
+            "UnName 545",
+            "UnName 682",
+            "UnName 684",
+            "UnName 734",
+            "UnName 740"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 6,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 18030014
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 7,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 6,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_491\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 247",
+            "UnName 365",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 484",
+            "UnName 488"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 7,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 18081921
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 8,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 6,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_491\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 373",
+            "UnName 468",
+            "UnName 484",
+            "UnName 488"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 8,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 52284608
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 9,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 6,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_491\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 484",
+            "UnName 488"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 9,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 36723994
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 10,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 97",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 10,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 8539856
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 11,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 11,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12937815
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 12,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 12,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 15934915
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 13,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 13,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13834886
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 14,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 14,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 82109232
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 15,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 15,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 15091474
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 16,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 16,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 9623018
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 17,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 17,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 67938236
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 18,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 105",
+            "UnName 195",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 18,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13568427
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 19,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 97",
+            "UnName 97",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 19,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 23616501
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 20,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 97",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 20,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13206638
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 21,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 21,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12596645
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 22,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 22,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 19131610
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 23,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 195",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 23,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 15030719
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 24,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 24,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 10406377
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 25,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 25,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 16867525
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 26,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 105",
+            "UnName 195",
+            "UnName 195",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 26,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13908144
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 27,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 116",
+            "UnName 127",
+            "UnName 129",
+            "UnName 170",
+            "UnName 187",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 27,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 32777613
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 28,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 116",
+            "UnName 170",
+            "UnName 173",
+            "UnName 173",
+            "UnName 187",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 28,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 16118389
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 29,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 116",
+            "UnName 170",
+            "UnName 173",
+            "UnName 187",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 29,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 47694740
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 30,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 116",
+            "UnName 170",
+            "UnName 187",
+            "UnName 91",
+            "UnName 105",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 30,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12176947
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 31,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 116",
+            "UnName 170",
+            "UnName 187",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 31,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 11446127
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 32,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 18,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_78\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 210"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 32,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 39386618
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 33,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 97",
+            "UnName 105",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 33,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 17309243
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 34,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 105",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 34,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 12385127
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 35,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 91",
+            "UnName 105",
+            "UnName 195",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 35,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 77975377
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 36,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 88",
+            "UnName 108",
+            "UnName 91",
+            "UnName 105",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 36,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13808864
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 37,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 247",
+            "UnName 365",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 37,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 71189584
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 38,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 255",
+            "UnName 348",
+            "UnName 365",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 38,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 107510078
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 39,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 373",
+            "UnName 468",
+            "UnName 484",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 39,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 15889738
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 40,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 369",
+            "UnName 468",
+            "UnName 484",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 40,
+          "state": "unsat",
+          "detail": "",
+          "elapsed_ns": 13649966
+        }
+      },
+      {
+        "candidate": {
+          "event": "candidate",
+          "candidate_id": 41,
+          "file": "/__w/path-context/path-context/upstream/test/Bugs/Uninit/Chrome/SkScan_AAAPath.ll-O2_p",
+          "function": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb\"",
+          "instruction_index": 21,
+          "variable": "Name \"_ZL22blit_aaa_trapezoid_rowP15AdditiveBlitteriiiiiiihPhbbb_533\"",
+          "variable_type": "PointerType {pointerReferent = IntegerType {typeBits = 8}, pointerAddrSpace = AddrSpace 0}",
+          "path": [
+            "UnName 13",
+            "UnName 69",
+            "UnName 77",
+            "UnName 189",
+            "UnName 237",
+            "UnName 367",
+            "UnName 509",
+            "UnName 513"
+          ]
+        },
+        "result": {
+          "event": "result",
+          "candidate_id": 41,
+          "state": "sat",
+          "detail": "",
+          "elapsed_ns": 61396995
+        }
+      }
+    ],
+    "interpretation": "Completion is bounded enumeration with original suppression semantics, not absence of bugs. SAT needs review; UNSAT is path/assumption-specific; failed outcomes remain inconclusive."
+  },
+  "raw": {
+    "04-b12.stdout": "ca889dedc629d227a3902b48d1ba93394bb2194b252bb485f7f53485940042ca",
+    "04-b12.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
