@@ -11,3 +11,5 @@ Upstream source: [PLSysSec/sys](https://github.com/PLSysSec/sys/tree/d28277b592d
 Independent work by Harsh Kashyap. No affiliation or endorsement implied.
 
 The first compatibility attempt (`49699998819`) stopped before compilation because Bullseye security packages had moved off the live Debian mirror. Its failed log is retained. The follow-up uses Debian's official archive, with package signature verification retained. The source pin, solver pin and authored fixture remain unchanged.
+
+The second attempt (`49700360425`) built and installed the pinned solver, then stopped when Stack's obsolete S3 mirror returned a non-JSON root document. The next environment correction selects the official Hackage server and its published current root keys, retaining signature and expiry checks. No source, checker, fixture or scientific data changes.

@@ -53,6 +53,9 @@ jobs:
           LLVM_CONFIG: /usr/bin/llvm-config-9
         run: |
           set -euo pipefail
+          mkdir -p "$STACK_ROOT"
+          cp stack-index.yaml "$STACK_ROOT/config.yaml"
+          cp stack-index.yaml platform-evidence/stack-index.yaml
           cd upstream
           stack build --jobs 2 --no-terminal > ../platform-evidence/sys-build.txt 2>&1
           stack path --local-install-root > ../platform-evidence/local-install-root.txt
