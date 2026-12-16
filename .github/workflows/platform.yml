@@ -1,0 +1,68 @@
+name: Build released Sys in pinned Linux environment
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    container:
+      image: debian@sha256:c0a2ad73611131275b0e9a2e7544cfe3725f4268d4085d8c6f61fdd55aef7917
+    env:
+      DEBIAN_FRONTEND: noninteractive
+      STACK_ROOT: /tmp/path-context-stack
+    steps:
+      - name: Install container build dependencies
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates git build-essential cmake curl wget python3 llvm-9 llvm-9-dev libclang-9-dev haskell-stack libgmp-dev libtinfo5 zlib1g-dev libffi-dev pkg-config
+      - uses: actions/checkout@v4
+      - name: Record environment and pinned sources
+        run: |
+          mkdir -p platform-evidence
+          uname -a > platform-evidence/platform.txt
+          dpkg-query -W > platform-evidence/installed-packages.txt
+          stack --version > platform-evidence/stack-version.txt
+          git clone https://github.com/PLSysSec/sys.git upstream
+          git -C upstream checkout d28277b592dab6c28a649caa3fa78c364012945b
+          git -C upstream rev-parse HEAD > platform-evidence/source-head.txt
+          cp upstream/LICENSE platform-evidence/SYS_LICENSE.txt
+          git clone https://github.com/Boolector/boolector.git boolector
+          git -C boolector checkout 0884f3ef0a8f47fa98e3df36e8466916584c8302
+          git -C boolector rev-parse HEAD > platform-evidence/solver-head.txt
+          cp boolector/COPYING platform-evidence/BOOLECTOR_COPYING.txt
+      - name: Build pinned solver and source-selected SAT dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd boolector
+          ./contrib/setup-btor2tools.sh > ../platform-evidence/btor-build.txt 2>&1
+          ./contrib/setup-lingeling.sh > ../platform-evidence/lingeling-build.txt 2>&1
+          ./configure.sh --shared --prefix /usr/local > ../platform-evidence/solver-configure.txt 2>&1
+          cmake --build build --parallel 2 > ../platform-evidence/solver-build.txt 2>&1
+          cmake --install build > ../platform-evidence/solver-install.txt 2>&1
+          ldconfig
+      - name: Build Sys without executing research tests
+        shell: bash
+        env:
+          LLVM_CONFIG: /usr/bin/llvm-config-9
+        run: |
+          set -euo pipefail
+          cd upstream
+          stack build --jobs 2 --no-terminal > ../platform-evidence/sys-build.txt 2>&1
+          stack path --local-install-root > ../platform-evidence/local-install-root.txt
+          stack exec -- which sys > ../platform-evidence/executable.txt
+      - name: Start only the authored empty-function fixture
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd upstream
+          timeout 60 stack exec sys -- -c uninit -e ll -d ../smoke.ll +RTS -N2 -RTS > ../platform-evidence/startup.stdout 2> ../platform-evidence/startup.stderr
+          printf '%s\n' 'Build and authored startup fixture completed. Research corpus not executed.' > ../platform-evidence/compatibility-complete.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sys-platform-compatibility
+          retention-days: 90
+          path: platform-evidence/

@@ -1,0 +1,4 @@
+upstream/
+boolector/
+platform-evidence/
+__pycache__/

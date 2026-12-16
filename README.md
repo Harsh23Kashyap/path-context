@@ -1,0 +1,11 @@
+# Path Context
+
+Work in progress: a study of checking bounds and skipped-code assumptions in [Sys](https://www.usenix.org/conference/usenixsecurity20/presentation/brown), by Fraser Brown, Deian Stefan and Dawson Engler (USENIX Security 2020).
+
+The first workflow only checks whether the released tool can be built and started in a pinned Linux environment. It does not run the paper regression corpus, reproduce browser-wide results or establish any improvement. There is no deployed application yet.
+
+The proposed application will help reviewers distinguish a reported bug, a rejected candidate and an inconclusive check. Its research protocol and workload will be frozen before measurements. Full paper text and all eleven numbered figures were reviewed; relevant checker and configuration sources were inspected, with remaining coverage recorded separately.
+
+Upstream source: [PLSysSec/sys](https://github.com/PLSysSec/sys/tree/d28277b592dab6c28a649caa3fa78c364012945b), GPL-2.0. The workflow downloads upstream code and retains its license. It does not distribute a modified checker or claim to reproduce the paper's unavailable `26d7c7af` revision. The released defaults differ from some printed paper settings; those differences will remain explicit.
+
+Independent work by Harsh Kashyap. No affiliation or endorsement implied.
